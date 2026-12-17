@@ -1,0 +1,5086 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ISO/IEC 27001:2022 Master Audit Checklist — รายการเอกสารที่จำเป็น บันทึก/หลักฐานการปฏิบัติงาน และเอกสารเสริม (Clauses 4–10, Annex A 93 Controls, Amd 1:2024 Climate Action) สำหรับศูนย์เทคโนโลยีสารสนเทศ องค์กรทั่วไป และหน่วยงานภาครัฐ/CII" />
+  <title>ISO/IEC 27001:2022 Master Audit Checklist — รายการเอกสารและหลักฐานตรวจประเมิน</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f2744'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11.5' stroke='%2334d399' stroke-width='3.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-canvas: #f5f7fb;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f8fafc;
+      --border-default: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+
+      --navy-900: #0f2744;
+      --navy-800: #163459;
+      --navy-700: #1d4473;
+
+      --t1-main: #1d4ed8;
+      --t1-dark: #1e40af;
+      --t1-soft: #eff6ff;
+      --t1-border: #bfdbfe;
+
+      --t2-main: #047857;
+      --t2-dark: #065f46;
+      --t2-soft: #ecfdf5;
+      --t2-border: #a7f3d0;
+
+      --t3-main: #6d28d9;
+      --t3-dark: #5b21b6;
+      --t3-soft: #f5f3ff;
+      --t3-border: #ddd6fe;
+
+      --t4-main: #b45309;
+      --t4-dark: #92400e;
+      --t4-amber-bar: #f59e0b;
+      --t4-soft: #fffbeb;
+      --t4-border: #fde68a;
+
+      --new2022-text: #047857;
+      --new2022-bg: #ecfdf5;
+      --new2022-border: #a7f3d0;
+
+      --highlight-bg: #fef08a;
+      --highlight-fg: #0f172a;
+
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 4px 14px rgba(15, 23, 42, 0.07);
+      --shadow-lg: 0 12px 28px rgba(15, 23, 42, 0.14);
+      --radius-md: 10px;
+      --radius-lg: 14px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-canvas);
+      color: var(--text-primary);
+      font-family: 'Sarabun', 'Noto Sans Thai', 'Thonburi', 'Leelawadee UI', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Header Banner */
+    .hero {
+      background: linear-gradient(135deg, var(--navy-900) 0%, var(--navy-800) 58%, var(--navy-700) 100%);
+      color: #ffffff;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .hero-inner {
+      padding: 26px 0 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .hero-copy {
+      flex: 1 1 560px;
+      min-width: 0;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: #cbd5e1;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .hero-title {
+      margin: 0 0 8px;
+      font-size: clamp(22px, 3vw, 30px);
+      font-weight: 700;
+      line-height: 1.28;
+      letter-spacing: -0.01em;
+      color: #ffffff;
+    }
+
+    .hero-subtitle {
+      margin: 0;
+      font-size: 15px;
+      color: #dbeafe;
+      max-width: 78ch;
+      line-height: 1.6;
+    }
+
+    .hero-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      margin-top: 12px;
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+
+    .hero-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      padding-top: 4px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.3;
+      padding: 9px 15px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+      white-space: nowrap;
+      text-decoration: none;
+    }
+
+    .btn:focus-visible {
+      outline: 2px solid #93c5fd;
+      outline-offset: 2px;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-hero-primary {
+      background-color: #ffffff;
+      color: var(--navy-900);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-hero-primary:hover {
+      background-color: #f1f5f9;
+    }
+
+    .btn-hero-secondary {
+      background-color: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.28);
+    }
+
+    .btn-hero-secondary:hover {
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .btn-table-action {
+      background-color: #ffffff;
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+      font-size: 13.5px;
+      padding: 7px 13px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-table-action:hover {
+      background-color: #f8fafc;
+      border-color: #94a3b8;
+    }
+
+    .btn-table-copy-t1 {
+      background-color: var(--t1-main);
+      color: #ffffff;
+      border-color: var(--t1-main);
+    }
+    .btn-table-copy-t1:hover { background-color: var(--t1-dark); border-color: var(--t1-dark); }
+
+    .btn-table-copy-t2 {
+      background-color: var(--t2-main);
+      color: #ffffff;
+      border-color: var(--t2-main);
+    }
+    .btn-table-copy-t2:hover { background-color: var(--t2-dark); border-color: var(--t2-dark); }
+
+    .btn-table-copy-t3 {
+      background-color: var(--t3-main);
+      color: #ffffff;
+      border-color: var(--t3-main);
+    }
+    .btn-table-copy-t3:hover { background-color: var(--t3-dark); border-color: var(--t3-dark); }
+
+    .btn-table-copy-t4 {
+      background-color: var(--t4-main);
+      color: #ffffff;
+      border-color: var(--t4-main);
+    }
+    .btn-table-copy-t4:hover { background-color: var(--t4-dark); border-color: var(--t4-dark); }
+
+    /* Main Workspace */
+    .main {
+      padding: 22px 0 56px;
+    }
+
+    /* Summary Cards */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .summary-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-lg);
+      padding: 15px 16px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      text-align: left;
+      font-family: inherit;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .summary-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+    }
+
+    .summary-card.card-t1::before { background-color: var(--t1-main); }
+    .summary-card.card-t2::before { background-color: var(--t2-main); }
+    .summary-card.card-t3::before { background-color: var(--t3-main); }
+    .summary-card.card-t4::before { background-color: var(--t4-amber-bar); }
+
+    .summary-card:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-1px);
+      border-color: var(--border-strong);
+    }
+
+    .summary-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      width: 100%;
+    }
+
+    .summary-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 6px;
+    }
+
+    .card-t1 .summary-tag { background: var(--t1-soft); color: var(--t1-dark); }
+    .card-t2 .summary-tag { background: var(--t2-soft); color: var(--t2-dark); }
+    .card-t3 .summary-tag { background: var(--t3-soft); color: var(--t3-dark); }
+    .card-t4 .summary-tag { background: var(--t4-soft); color: var(--t4-dark); }
+
+    .summary-count {
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--text-primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .summary-title {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin: 0;
+    }
+
+    .summary-desc {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin: 0;
+      line-height: 1.45;
+    }
+
+    .summary-subcount {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: auto;
+      padding-top: 4px;
+    }
+
+    /* Sticky Control Bar */
+    .toolbar-shell {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(245, 247, 251, 0.94);
+      backdrop-filter: blur(8px);
+      padding: 10px 0 14px;
+    }
+
+    .toolbar-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-lg);
+      padding: 14px 16px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .toolbar-row-primary {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .view-tabs {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      max-width: 100%;
+      padding-bottom: 2px;
+      scrollbar-width: thin;
+    }
+
+    .tab-btn {
+      border: 1px solid var(--border-default);
+      background: var(--bg-subtle);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: 8px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn:hover {
+      background: #eef2f7;
+      color: var(--text-primary);
+    }
+
+    .tab-btn.active {
+      background: var(--navy-900);
+      color: #ffffff;
+      border-color: var(--navy-900);
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1 1 310px;
+      max-width: 480px;
+      min-width: 220px;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+      font-size: 14px;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 8px 36px 8px 36px;
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--text-primary);
+      background: #ffffff;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--t1-main);
+      box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.14);
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: #e2e8f0;
+      color: #334155;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      line-height: 1;
+    }
+
+    .search-clear.visible {
+      display: inline-flex;
+    }
+
+    .search-clear:hover {
+      background: #cbd5e1;
+    }
+
+    .toolbar-row-secondary {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border-default);
+    }
+
+    .filter-pills {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      max-width: 100%;
+      padding-bottom: 2px;
+      scrollbar-width: thin;
+    }
+
+    .filter-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      white-space: nowrap;
+      margin-right: 4px;
+    }
+
+    .pill-btn {
+      border: 1px solid var(--border-default);
+      background: #ffffff;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .pill-btn:hover {
+      border-color: #94a3b8;
+      color: var(--text-primary);
+    }
+
+    .pill-btn.active {
+      background: #e0e7ff;
+      color: #1e3a8a;
+      border-color: #93c5fd;
+    }
+
+    .filter-status {
+      font-size: 13px;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      font-weight: 500;
+    }
+
+    .filter-status strong {
+      color: var(--text-primary);
+    }
+
+    /* Table Sections */
+    .table-section {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 26px;
+      overflow: hidden;
+      scroll-margin-top: 155px;
+    }
+
+    .table-section.hidden-view {
+      display: none;
+    }
+
+    .section-header {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border-default);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .section-t1 .section-header { background-color: var(--t1-soft); border-bottom-color: var(--t1-border); }
+    .section-t2 .section-header { background-color: var(--t2-soft); border-bottom-color: var(--t2-border); }
+    .section-t3 .section-header { background-color: var(--t3-soft); border-bottom-color: var(--t3-border); }
+    .section-t4 .section-header { background-color: var(--t4-soft); border-bottom-color: var(--t4-border); }
+
+    .section-title-group {
+      flex: 1 1 380px;
+      min-width: 0;
+    }
+
+    .section-title-line {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 4px;
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.35;
+    }
+
+    .section-badge {
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .section-t1 .section-badge { background: #dbeafe; color: var(--t1-dark); }
+    .section-t2 .section-badge { background: #d1fae5; color: var(--t2-dark); }
+    .section-t3 .section-badge { background: #ede9fe; color: var(--t3-dark); }
+    .section-t4 .section-badge { background: #fef3c7; color: var(--t4-dark); }
+
+    .section-subtitle {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
+    .section-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    table.audit-table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+      min-width: 760px;
+      user-select: text;
+      -webkit-user-select: text;
+    }
+
+    table.audit-table.cols-4 {
+      min-width: 920px;
+    }
+
+    table.audit-table.cols-5 {
+      min-width: 1080px;
+    }
+
+    table.audit-table thead th {
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 14px;
+      text-align: left;
+      padding: 12px 14px;
+      border-right: 1px solid rgba(255, 255, 255, 0.16);
+      vertical-align: middle;
+    }
+
+    table.audit-table thead th:last-child {
+      border-right: none;
+    }
+
+    .section-t1 thead th { background-color: var(--t1-main); }
+    .section-t2 thead th { background-color: var(--t2-main); }
+    .section-t3 thead th { background-color: var(--t3-main); }
+    .section-t4 thead th { background-color: var(--t4-main); }
+
+    .col-no { width: 64px; text-align: center !important; }
+    .col-clause { width: 280px; }
+    .cols-4 .col-clause { width: 255px; }
+    .cols-4 .col-reason { width: 31%; }
+    .cols-5 .col-clause { width: 235px; }
+    .cols-5 .col-process { width: 235px; }
+    .cols-5 .col-links { width: 155px; }
+
+    table.audit-table tbody tr {
+      border-bottom: 1px solid var(--border-default);
+      transition: background-color 0.1s ease;
+    }
+
+    table.audit-table tbody tr:nth-child(even) {
+      background-color: #fafcff;
+    }
+
+    table.audit-table tbody tr:hover {
+      background-color: #f1f5f9;
+    }
+
+    @keyframes rowFlash {
+      0% { background-color: #fde68a; }
+      45% { background-color: #fef3c7; }
+      100% { background-color: transparent; }
+    }
+
+    table.audit-table tbody tr.row-flash {
+      animation: rowFlash 2.4s ease-out;
+    }
+
+    table.audit-table tbody td {
+      padding: 12px 14px;
+      vertical-align: top;
+      border-right: 1px solid var(--border-default);
+      font-size: 14.5px;
+      color: var(--text-primary);
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+      user-select: text;
+      -webkit-user-select: text;
+    }
+
+    table.audit-table tbody td:last-child {
+      border-right: none;
+    }
+
+    td.cell-no {
+      text-align: center;
+      font-weight: 700;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .clause-id {
+      display: inline-block;
+      font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 5px;
+      margin-bottom: 5px;
+      letter-spacing: 0.01em;
+    }
+
+    .section-t1 .clause-id { background: var(--t1-soft); color: var(--t1-dark); border: 1px solid var(--t1-border); }
+    .section-t2 .clause-id { background: var(--t2-soft); color: var(--t2-dark); border: 1px solid var(--t2-border); }
+    .section-t3 .clause-id { background: var(--t3-soft); color: var(--t3-dark); border: 1px solid var(--t3-border); }
+    .section-t4 .clause-id { background: var(--t4-soft); color: var(--t4-dark); border: 1px solid var(--t4-border); }
+
+    .clause-title {
+      display: block;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.45;
+    }
+
+    .evidence-block {
+      white-space: normal;
+      line-height: 1.65;
+    }
+
+    .evidence-line {
+      margin: 0 0 3px;
+    }
+
+    .evidence-line:last-child {
+      margin-bottom: 0;
+    }
+
+    .reason-text {
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    mark {
+      background-color: var(--highlight-bg);
+      color: var(--highlight-fg);
+      padding: 0 2px;
+      border-radius: 3px;
+    }
+
+    .empty-state {
+      padding: 36px 20px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 15px;
+    }
+
+    .empty-state strong {
+      display: block;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+      font-size: 16px;
+    }
+
+    /* Footer */
+    .footer-note {
+      margin-top: 8px;
+      padding: 16px 20px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-md);
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 100;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 12px 18px;
+      border-radius: 10px;
+      box-shadow: var(--shadow-lg);
+      font-size: 14px;
+      font-weight: 600;
+      max-width: min(440px, calc(100vw - 44px));
+      opacity: 0;
+      transform: translateY(14px);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      border-left: 4px solid #34d399;
+    }
+
+    .toast.warning {
+      border-left-color: #fbbf24;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Scroll to top */
+    .scroll-top-btn {
+      position: fixed;
+      right: 22px;
+      bottom: 78px;
+      z-index: 90;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      background: #ffffff;
+      color: var(--navy-900);
+      font-size: 18px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .scroll-top-btn.visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .scroll-top-btn:hover {
+      background: #f1f5f9;
+      transform: translateY(-2px);
+    }
+
+    /* Tab 4 Accent & Cross-Link Pills */
+    .tab-btn.tab-annex {
+      border-color: var(--t4-border);
+      background-color: var(--t4-soft);
+      color: var(--t4-dark);
+    }
+
+    .tab-btn.tab-annex:hover {
+      background-color: #fef3c7;
+      border-color: var(--t4-amber-bar);
+    }
+
+    .tab-btn.tab-annex.active {
+      background-color: var(--t4-main);
+      color: #ffffff;
+      border-color: var(--t4-main);
+    }
+
+    .mini-link-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 7px;
+      padding: 3px 9px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--t4-dark);
+      background: var(--t4-soft);
+      border: 1px solid var(--t4-border);
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .mini-link-btn:hover {
+      background: #fef3c7;
+      border-color: var(--t4-amber-bar);
+    }
+
+    .jump-stack {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 5px;
+    }
+
+    .jump-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 9px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      border-radius: 6px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: transform 0.1s ease, filter 0.15s ease;
+    }
+
+    .jump-pill:hover {
+      filter: brightness(0.96);
+      transform: translateY(-1px);
+    }
+
+    .jump-pill.j1 { background: var(--t1-soft); color: var(--t1-dark); border-color: var(--t1-border); }
+    .jump-pill.j2 { background: var(--t2-soft); color: var(--t2-dark); border-color: var(--t2-border); }
+    .jump-pill.j3 { background: var(--t3-soft); color: var(--t3-dark); border-color: var(--t3-border); }
+    .jump-pill.j-map { background: var(--t4-soft); color: var(--t4-dark); border-color: var(--t4-border); }
+
+    /* Map Controls Bar */
+    .map-controls-bar {
+      padding: 14px 20px;
+      background: #fffdf7;
+      border-bottom: 1px solid var(--t4-border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .map-control-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      flex: 1 1 420px;
+      min-width: 0;
+    }
+
+    .map-select-label {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+      white-space: nowrap;
+    }
+
+    .map-select {
+      flex: 1 1 300px;
+      max-width: 470px;
+      min-width: 220px;
+      padding: 8px 12px;
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      background: #ffffff;
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .map-select:focus {
+      outline: none;
+      border-color: var(--t4-main);
+      box-shadow: 0 0 0 3px rgba(180, 83, 9, 0.14);
+    }
+
+    .owner-readout {
+      display: none;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--t4-dark);
+      background: #fef3c7;
+      border: 1px solid var(--t4-border);
+      padding: 5px 10px;
+      border-radius: 7px;
+    }
+
+    .owner-readout.visible {
+      display: inline-flex;
+    }
+
+    .map-toggle-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-new-toggle {
+      border: 1px solid var(--new2022-border);
+      background: var(--new2022-bg);
+      color: var(--new2022-text);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 7px 13px;
+    }
+
+    .btn-new-toggle:hover {
+      background: #d1fae5;
+    }
+
+    .btn-new-toggle.active {
+      background: var(--new2022-text);
+      color: #ffffff;
+      border-color: var(--new2022-text);
+    }
+
+    /* Annex A 3-Column Visual Poster */
+    .annex-poster-shell {
+      padding: 18px 20px 14px;
+      background: #ffffff;
+      border-bottom: 1px solid var(--border-default);
+    }
+
+    .annex-poster-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px 16px;
+      margin-bottom: 10px;
+    }
+
+    .annex-poster-heading {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .annex-poster-hint {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .annex-poster-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border: 1.5px solid #94a3b8;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #ffffff;
+    }
+
+    .poster-col {
+      display: flex;
+      flex-direction: column;
+      border-right: 1px solid #cbd5e1;
+      min-width: 0;
+    }
+
+    .poster-col:last-child {
+      border-right: none;
+    }
+
+    .poster-col-stack {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .poster-group-header {
+      background-color: var(--t4-amber-bar);
+      color: #0f172a;
+      font-weight: 700;
+      font-size: 14px;
+      text-align: center;
+      padding: 8px 10px;
+      border-bottom: 1px solid #d97706;
+      letter-spacing: 0.01em;
+    }
+
+    .poster-group-header.sub-divider {
+      border-top: 1.5px solid #94a3b8;
+    }
+
+    .poster-list {
+      display: flex;
+      flex-direction: column;
+      flex: 0 0 auto;
+    }
+
+    .poster-col-stack .poster-list:last-child {
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .map-control-item {
+      width: 100%;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 5px 10px;
+      border: none;
+      border-bottom: 1px solid #f1f5f9;
+      background: transparent;
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 13px;
+      line-height: 1.42;
+      text-align: left;
+      cursor: pointer;
+      transition: background-color 0.12s ease, opacity 0.15s ease;
+    }
+
+    .map-control-item:last-child {
+      border-bottom: none;
+    }
+
+    .map-control-item:hover {
+      background-color: #fef3c7;
+    }
+
+    .map-control-item.is-selected {
+      background-color: #fde68a;
+      box-shadow: inset 3px 0 0 var(--t4-dark);
+    }
+
+    .map-control-item.dimmed {
+      opacity: 0.24;
+    }
+
+    .map-control-item.dimmed:hover {
+      opacity: 0.72;
+    }
+
+    .map-control-main {
+      display: flex;
+      align-items: baseline;
+      gap: 5px;
+      min-width: 0;
+      flex: 1 1 auto;
+    }
+
+    .map-control-code {
+      font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      flex-shrink: 0;
+    }
+
+    .map-control-title {
+      word-break: break-word;
+    }
+
+    .map-control-item.is-new-2022 .map-control-code,
+    .map-control-item.is-new-2022 .map-control-title {
+      color: var(--new2022-text);
+      font-weight: 700;
+    }
+
+    .map-control-badges {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      flex-shrink: 0;
+      padding-top: 1px;
+    }
+
+    .new-tag {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: var(--new2022-bg);
+      color: var(--new2022-text);
+      border: 1px solid var(--new2022-border);
+      white-space: nowrap;
+    }
+
+    .mini-chip {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 1px 4px;
+      border-radius: 4px;
+      line-height: 1.25;
+    }
+
+    .mini-chip.c1 { background: #dbeafe; color: var(--t1-dark); }
+    .mini-chip.c2 { background: #d1fae5; color: var(--t2-dark); }
+    .mini-chip.c3 { background: #ede9fe; color: var(--t3-dark); }
+
+    .poster-legend-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 16px;
+      margin-top: 10px;
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+
+    .legend-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .legend-new {
+      color: var(--new2022-text);
+      font-weight: 700;
+    }
+
+    /* Traceability Subbar inside Section 4 */
+    .traceability-subbar {
+      padding: 14px 20px;
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--border-default);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .traceability-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .process-pill {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--t4-dark);
+      background: var(--t4-soft);
+      border: 1px solid var(--t4-border);
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-bottom: 5px;
+    }
+
+    .process-name {
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+      line-height: 1.45;
+    }
+
+    .process-owner {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      line-height: 1.45;
+    }
+
+    .evidence-group-label {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 1px 7px;
+      border-radius: 4px;
+      margin: 6px 0 3px;
+    }
+
+    .evidence-group-label:first-child {
+      margin-top: 0;
+    }
+
+    .evidence-group-label.egl-1 { background: #dbeafe; color: var(--t1-dark); }
+    .evidence-group-label.egl-2 { background: #d1fae5; color: var(--t2-dark); }
+    .evidence-group-label.egl-3 { background: #ede9fe; color: var(--t3-dark); }
+
+    /* Control Detail Slide-Over Drawer */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 110;
+      background: rgba(15, 23, 42, 0.45);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+
+    .drawer-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .control-drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      z-index: 120;
+      width: min(620px, 100vw);
+      height: 100vh;
+      background: #ffffff;
+      box-shadow: -8px 0 30px rgba(15, 23, 42, 0.2);
+      transform: translateX(100%);
+      transition: transform 0.22s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .control-drawer.open {
+      transform: translateX(0);
+    }
+
+    .drawer-header {
+      padding: 16px 20px;
+      background: var(--navy-900);
+      color: #ffffff;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .drawer-kicker-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .drawer-code-badge {
+      font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      font-weight: 700;
+      background: var(--t4-amber-bar);
+      color: #0f172a;
+      padding: 2px 8px;
+      border-radius: 5px;
+    }
+
+    .drawer-theme-badge {
+      font-size: 12px;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.14);
+      color: #e2e8f0;
+      padding: 2px 8px;
+      border-radius: 5px;
+    }
+
+    .drawer-title {
+      margin: 0;
+      font-size: 17.5px;
+      font-weight: 700;
+      line-height: 1.35;
+      color: #ffffff;
+    }
+
+    .drawer-close {
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .drawer-close:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .drawer-body {
+      padding: 18px 20px;
+      overflow-y: auto;
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .drawer-card {
+      border: 1px solid var(--border-default);
+      border-radius: 10px;
+      padding: 13px 15px;
+      background: #ffffff;
+    }
+
+    .drawer-card.card-proc {
+      background: var(--t4-soft);
+      border-color: var(--t4-border);
+    }
+
+    .drawer-card-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .drawer-card-title {
+      margin: 0;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .drawer-clause-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .drawer-footer {
+      padding: 12px 20px;
+      border-top: 1px solid var(--border-default);
+      background: var(--bg-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .drawer-nav-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1080px) {
+      .summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .annex-poster-grid {
+        grid-template-columns: 1fr;
+      }
+      .poster-col {
+        border-right: none;
+        border-bottom: 1.5px solid #94a3b8;
+      }
+      .poster-col:last-child {
+        border-bottom: none;
+      }
+    }
+
+    @media (max-width: 960px) {
+      .col-clause, .cols-4 .col-clause, .cols-5 .col-clause {
+        width: 220px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .summary-grid {
+        grid-template-columns: 1fr;
+      }
+      .container {
+        padding: 0 12px;
+      }
+      .hero-inner {
+        padding: 18px 0;
+      }
+      .hero-actions {
+        width: 100%;
+      }
+      .hero-actions .btn {
+        flex: 1 1 auto;
+      }
+      .toolbar-shell {
+        position: static;
+        padding: 8px 0 12px;
+      }
+      .toolbar-card {
+        padding: 12px;
+      }
+      .search-wrap {
+        min-width: 100%;
+      }
+      .section-header,
+      .map-controls-bar,
+      .annex-poster-shell,
+      .traceability-subbar {
+        padding: 14px;
+      }
+      .section-actions {
+        width: 100%;
+      }
+      .section-actions .btn {
+        flex: 1 1 auto;
+        font-size: 13px;
+        padding: 8px 10px;
+      }
+      .toast {
+        left: 14px;
+        right: 14px;
+        bottom: 14px;
+        max-width: none;
+      }
+      .scroll-top-btn {
+        right: 14px;
+        bottom: 70px;
+      }
+    }
+
+    /* Print / PDF Styles */
+    @media print {
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        font-size: 10pt !important;
+        line-height: 1.45 !important;
+      }
+
+      .hero {
+        background: #0f2744 !important;
+        color: #ffffff !important;
+        padding: 0 !important;
+        margin-bottom: 12pt;
+      }
+
+      .hero-inner {
+        padding: 12pt 0 !important;
+      }
+
+      .hero-actions,
+      .toolbar-shell,
+      .section-actions,
+      .map-controls-bar,
+      .mini-link-btn,
+      .jump-pill,
+      .drawer-backdrop,
+      .control-drawer,
+      .toast,
+      .scroll-top-btn,
+      .summary-grid {
+        display: none !important;
+      }
+
+      .container {
+        max-width: 100% !important;
+        padding: 0 !important;
+      }
+
+      .main {
+        padding: 0 !important;
+      }
+
+      .table-section {
+        display: block !important;
+        border: 1px solid #94a3b8 !important;
+        box-shadow: none !important;
+        border-radius: 4pt !important;
+        margin-bottom: 18pt !important;
+        overflow: visible !important;
+      }
+
+      .table-section.hidden-view {
+        display: none !important;
+      }
+
+      .table-wrap {
+        overflow: visible !important;
+      }
+
+      table.audit-table,
+      table.audit-table.cols-4,
+      table.audit-table.cols-5 {
+        min-width: 100% !important;
+        width: 100% !important;
+        font-size: 9.2pt !important;
+      }
+
+      thead {
+        display: table-header-group;
+      }
+
+      tr {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      table.audit-table thead th,
+      table.audit-table tbody td {
+        padding: 6pt 8pt !important;
+        border-color: #cbd5e1 !important;
+      }
+
+      mark {
+        background: transparent !important;
+        color: inherit !important;
+        padding: 0 !important;
+      }
+
+      .footer-note {
+        border: 1px solid #cbd5e1 !important;
+        font-size: 9pt !important;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="hero-kicker">ISO/IEC 27001:2022 + Amendment 1:2024 • Master Audit Readiness Checklist</div>
+          <h1 class="hero-title">รายการเอกสารและหลักฐานตรวจประเมินมาตรฐาน ISO/IEC 27001:2022</h1>
+          <p class="hero-subtitle">
+            Master Checklist ฉบับสมบูรณ์สำหรับศูนย์เทคโนโลยีสารสนเทศ องค์กรขนาดกลาง และหน่วยงานภาครัฐ/โครงสร้างพื้นฐานสำคัญทางสารสนเทศ (CII) ครอบคลุมครบทุกข้อกำหนด Clauses 4–10 และ Annex A ทั้ง 93 Controls (ฉบับปี 2022) พร้อมประเด็น Climate Action (Amd 1:2024) และกฎหมายไทยหลัก (PDPA, พ.ร.บ.ไซเบอร์, พ.ร.บ.คอมพิวเตอร์)
+          </p>
+          <div class="hero-meta-row">
+            <span class="hero-meta-item">✓ แยกมุมมองเอกสารบังคับ / บันทึกปฏิบัติงาน / เอกสารควรมี</span>
+            <span class="hero-meta-item">✓ คัดลอกลง Excel &amp; Word คงบรรทัดในเซลล์</span>
+            <span class="hero-meta-item">✓ ส่งออก CSV (UTF-8 BOM) ภาษาไทยไม่เพี้ยน</span>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <button type="button" id="copyAllBtn" class="btn btn-hero-primary">📋 คัดลอกทั้งหมด (3 ตารางหลัก)</button>
+          <button type="button" id="printPdfBtn" class="btn btn-hero-secondary">🖨️ พิมพ์ / บันทึก PDF</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="container">
+
+      <!-- Summary Cards -->
+      <section class="summary-grid" aria-label="สรุปจำนวนรายการในแต่ละตาราง">
+        <button type="button" class="summary-card card-t1" data-jump="sec-table-1">
+          <div class="summary-card-top">
+            <span class="summary-tag">ตารางที่ 1 • Mandatory Docs</span>
+            <span class="summary-count" id="sum-count-1">21</span>
+          </div>
+          <h2 class="summary-title">รายการเอกสารที่จำเป็น (Documented Information)</h2>
+          <p class="summary-desc">เอกสารหลักที่มาตรฐาน ISO/IEC 27001:2022 บังคับให้จัดทำและคงไว้ในระบบ ISMS</p>
+          <div class="summary-subcount" id="sum-sub-1">แสดงทั้งหมด 21 รายการ</div>
+        </button>
+
+        <button type="button" class="summary-card card-t2" data-jump="sec-table-2">
+          <div class="summary-card-top">
+            <span class="summary-tag">ตารางที่ 2 • Records &amp; Evidence</span>
+            <span class="summary-count" id="sum-count-2">116</span>
+          </div>
+          <h2 class="summary-title">รายการบันทึกที่จำเป็น (Record/Evidence)</h2>
+          <p class="summary-desc">หลักฐานและบันทึกการปฏิบัติงานจริงครบ Clauses 4–10 (23 ข้อ) และ Annex A ครบทั้ง 93 Controls</p>
+          <div class="summary-subcount" id="sum-sub-2">แสดงทั้งหมด 116 รายการ</div>
+        </button>
+
+        <button type="button" class="summary-card card-t3" data-jump="sec-table-3">
+          <div class="summary-card-top">
+            <span class="summary-tag">ตารางที่ 3 • Recommended Docs</span>
+            <span class="summary-count" id="sum-count-3">66</span>
+          </div>
+          <h2 class="summary-title">รายการเอกสารที่ควรมีตามแต่ละองค์กร (Optional)</h2>
+          <p class="summary-desc">นโยบาย ขั้นตอนปฏิบัติ (Procedure) และแนวทางเสริมเพื่อคุมงานสม่ำเสมอครบ A.5–A.8 และเหตุผลรองรับ</p>
+          <div class="summary-subcount" id="sum-sub-3">แสดงทั้งหมด 66 รายการ</div>
+        </button>
+
+        <button type="button" class="summary-card card-t4" data-view-jump="annexMap">
+          <div class="summary-card-top">
+            <span class="summary-tag">แผนผัง Annex A • 93 Controls</span>
+            <span class="summary-count" id="sum-count-4">93</span>
+          </div>
+          <h2 class="summary-title">แผนผัง Annex A (2022) &amp; เชื่อมโยงกระบวนงาน</h2>
+          <p class="summary-desc">ภาพรวม 93 Controls (รวม 11 ข้อใหม่สีเขียว) เชื่อมโยง 10 กระบวนงานและหลักฐานตาราง 1–3</p>
+          <div class="summary-subcount" id="sum-sub-4">แสดงทั้งหมด 93 ข้อ (11 ข้อใหม่ปี 2022)</div>
+        </button>
+      </section>
+
+      <!-- Sticky Toolbar -->
+      <div class="toolbar-shell">
+        <div class="toolbar-card">
+          <div class="toolbar-row-primary">
+            <div class="view-tabs" role="tablist" aria-label="สลับมุมมองตาราง">
+              <button type="button" class="tab-btn active" data-view="all">แสดงทั้ง 3 ตารางหลัก</button>
+              <button type="button" class="tab-btn" data-view="table1">ตารางที่ 1: เอกสารจำเป็น</button>
+              <button type="button" class="tab-btn" data-view="table2">ตารางที่ 2: บันทึก/หลักฐาน</button>
+              <button type="button" class="tab-btn" data-view="table3">ตารางที่ 3: เอกสารควรมี (Optional)</button>
+              <button type="button" class="tab-btn tab-annex" data-view="annexMap">🗺️ แผนผัง Annex A (93 Controls)</button>
+            </div>
+            <div class="search-wrap">
+              <span class="search-icon" aria-hidden="true">🔍</span>
+              <input
+                id="searchInput"
+                type="search"
+                class="search-input"
+                placeholder="ค้นหาเลขข้อกำหนด, ชื่อภาษาอังกฤษ, หรือคำค้นภาษาไทย (เช่น 6.1.3, A.5.15, PDPA, Log)..."
+                aria-label="ค้นหารายการในตาราง"
+              />
+              <button type="button" id="clearSearchBtn" class="search-clear" title="ล้างคำค้นหา" aria-label="ล้างคำค้นหา">✕</button>
+            </div>
+          </div>
+
+          <div class="toolbar-row-secondary">
+            <div class="filter-pills" role="group" aria-label="กรองตามหมวดข้อกำหนด">
+              <span class="filter-label">หมวดข้อกำหนด:</span>
+              <button type="button" class="pill-btn active" data-group="all">ทั้งหมด</button>
+              <button type="button" class="pill-btn" data-group="clauses">Clauses 4–10</button>
+              <button type="button" class="pill-btn" data-group="a5">A.5 Organizational (37)</button>
+              <button type="button" class="pill-btn" data-group="a6">A.6 People (8)</button>
+              <button type="button" class="pill-btn" data-group="a7">A.7 Physical (14)</button>
+              <button type="button" class="pill-btn" data-group="a8">A.8 Technological (34)</button>
+            </div>
+            <div class="filter-status" id="filterStatus">แสดงครบทั้งหมด <strong>203</strong> รายการ</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Table 1 -->
+      <section id="sec-table-1" class="table-section section-t1" aria-labelledby="title-table-1">
+        <div class="section-header">
+          <div class="section-title-group">
+            <div class="section-title-line">
+              <h2 id="title-table-1" class="section-title">ตารางที่ 1: รายการเอกสารที่จำเป็น (Documented Information)</h2>
+              <span class="section-badge" id="badge-table-1">21 รายการ</span>
+            </div>
+            <p class="section-subtitle">เอกสารบังคับตามข้อกำหนด ISO/IEC 27001:2022 Clauses 4–10 และข้อบังคับด้านเอกสารใน Annex A ที่องค์กรต้องจัดทำ อนุมัติ และควบคุมให้เป็นปัจจุบัน</p>
+          </div>
+          <div class="section-actions">
+            <button type="button" class="btn btn-table-action btn-table-copy-t1" data-copy-table="table1">📋 คัดลอกตาราง (วางลง Excel / Word)</button>
+            <button type="button" class="btn btn-table-action" data-csv-table="table1">📥 ดาวน์โหลด CSV (UTF-8 BOM)</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="audit-table" id="table-1">
+            <thead>
+              <tr>
+                <th class="col-no">ลำดับ</th>
+                <th class="col-clause">ข้อกำหนด</th>
+                <th>หลักฐานที่คิดว่าจำเป็นต้องมี</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-table-1"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Table 2 -->
+      <section id="sec-table-2" class="table-section section-t2" aria-labelledby="title-table-2">
+        <div class="section-header">
+          <div class="section-title-group">
+            <div class="section-title-line">
+              <h2 id="title-table-2" class="section-title">ตารางที่ 2: รายการบันทึกที่จำเป็น (Record/Evidence)</h2>
+              <span class="section-badge" id="badge-table-2">116 รายการ</span>
+            </div>
+            <p class="section-subtitle">หลักฐานและบันทึกการปฏิบัติงานที่แสดงให้ Auditor เห็นว่าได้นำข้อกำหนดไปปฏิบัติจริงครบถ้วน ทั้ง Clauses 4–10 และ Annex A ทั้ง 93 Controls</p>
+          </div>
+          <div class="section-actions">
+            <button type="button" class="btn btn-table-action btn-table-copy-t2" data-copy-table="table2">📋 คัดลอกตาราง (วางลง Excel / Word)</button>
+            <button type="button" class="btn btn-table-action" data-csv-table="table2">📥 ดาวน์โหลด CSV (UTF-8 BOM)</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="audit-table" id="table-2">
+            <thead>
+              <tr>
+                <th class="col-no">ลำดับ</th>
+                <th class="col-clause">ข้อกำหนด</th>
+                <th>หลักฐานที่คิดว่าจำเป็นต้องมี</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-table-2"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Table 3 -->
+      <section id="sec-table-3" class="table-section section-t3" aria-labelledby="title-table-3">
+        <div class="section-header">
+          <div class="section-title-group">
+            <div class="section-title-line">
+              <h2 id="title-table-3" class="section-title">ตารางที่ 3: รายการเอกสารที่ควรมีตามแต่ละองค์กร (Optional)</h2>
+              <span class="section-badge" id="badge-table-3">66 รายการ</span>
+            </div>
+            <p class="section-subtitle">นโยบาย ขั้นตอนปฏิบัติงาน (Procedure) มาตรฐานเทคนิค และแนวทางปฏิบัติที่ช่วยควบคุมงานข้ามส่วนงานให้เป็นมาตรฐานเดียวกันและตอบคำถาม Auditor ได้อย่างชัดเจน</p>
+          </div>
+          <div class="section-actions">
+            <button type="button" class="btn btn-table-action btn-table-copy-t3" data-copy-table="table3">📋 คัดลอกตาราง (วางลง Excel / Word)</button>
+            <button type="button" class="btn btn-table-action" data-csv-table="table3">📥 ดาวน์โหลด CSV (UTF-8 BOM)</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="audit-table cols-4" id="table-3">
+            <thead>
+              <tr>
+                <th class="col-no">ลำดับ</th>
+                <th class="col-clause">ข้อกำหนด</th>
+                <th>หลักฐานที่คิดว่าจำเป็นต้องมี</th>
+                <th class="col-reason">เหตุผล</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-table-3"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Section 4: Annex A (93 Controls) Visual Map & Process-Evidence Linkage -->
+      <section id="sec-annex-map" class="table-section section-t4 hidden-view" aria-labelledby="title-annex-map">
+        <div class="section-header">
+          <div class="section-title-group">
+            <div class="section-title-line">
+              <h2 id="title-annex-map" class="section-title">แผนผังมาตรการควบคุม ISO/IEC 27001 &amp; 27002:2022 (Annex A — 93 Controls)</h2>
+              <span class="section-badge" id="badge-annex-map">93 ข้อ (11 ข้อใหม่ปี 2022)</span>
+            </div>
+            <p class="section-subtitle">โครงสร้าง 4 กลุ่ม (5. Organizational 37 ข้อ • 6. People 8 ข้อ • 7. Physical 14 ข้อ • 8. Technological 34 ข้อ) เชื่อมโยงตรงไปยัง 10 กระบวนงานและหลักฐานที่จำเป็นในตารางที่ 1–3</p>
+          </div>
+          <div class="section-actions">
+            <button type="button" id="copyAnnexMapBtn" class="btn btn-table-action btn-table-copy-t4">📋 คัดลอกตารางเชื่อมโยง (วางลง Excel / Word)</button>
+            <button type="button" id="csvAnnexMapBtn" class="btn btn-table-action">📥 ดาวน์โหลด CSV (UTF-8 BOM)</button>
+          </div>
+        </div>
+
+        <!-- Map Filter Controls -->
+        <div class="map-controls-bar">
+          <div class="map-control-group">
+            <label for="processFilterSelect" class="map-select-label">เชื่อมโยงตามกระบวนงาน:</label>
+            <select id="processFilterSelect" class="map-select" aria-label="กรองตามกระบวนงาน"></select>
+            <span id="processOwnerReadout" class="owner-readout"></span>
+          </div>
+          <div class="map-toggle-group">
+            <button type="button" id="toggleNewOnlyBtn" class="btn btn-new-toggle" aria-pressed="false">✨ เฉพาะ 11 ข้อใหม่ปี 2022</button>
+            <button type="button" id="resetMapFiltersBtn" class="btn btn-table-action">↺ ล้างตัวกรองแผนผัง</button>
+          </div>
+        </div>
+
+        <!-- 3-Column Visual Poster -->
+        <div class="annex-poster-shell">
+          <div class="annex-poster-top">
+            <h3 class="annex-poster-heading">ISO 27001 and ISO 27002. Information security controls, 2022</h3>
+            <span class="annex-poster-hint">คลิกที่ข้อกำหนดบนแผนผังเพื่อดูรายละเอียดกระบวนงานและหลักฐานตารางที่ 1–3</span>
+          </div>
+          <div id="annexPosterGrid" class="annex-poster-grid"></div>
+          <div class="poster-legend-bar">
+            <div class="legend-left">
+              <span><strong>Control:</strong> measure that maintains and/or modifies risk</span>
+              <span>•</span>
+              <span>ป้ายย่อย: <span class="mini-chip c1">ต1</span> เอกสารจำเป็น | <span class="mini-chip c2">ต2</span> บันทึก/หลักฐาน | <span class="mini-chip c3">ต3</span> เอกสารควรมี</span>
+            </div>
+            <span class="legend-new">*New control, 2022 (สีเขียว = 11 มาตรการใหม่ในฉบับปี 2022)</span>
+          </div>
+        </div>
+
+        <!-- Linked Traceability Table -->
+        <div class="traceability-subbar">
+          <h3 class="traceability-title">ตารางเชื่อมโยง Annex A (2022) — กระบวนงาน และหลักฐานที่คิดว่าจำเป็นต้องมี</h3>
+          <span class="section-badge" id="badge-table-4">93 รายการ</span>
+        </div>
+        <div class="table-wrap">
+          <table class="audit-table cols-5" id="table-4">
+            <thead>
+              <tr>
+                <th class="col-no">ลำดับ</th>
+                <th class="col-clause">ข้อกำหนด Annex A (2022)</th>
+                <th class="col-process">กระบวนงานและผู้รับผิดชอบ</th>
+                <th>หลักฐานที่คิดว่าจำเป็นต้องมี (เชื่อมโยงตารางที่ 1–3)</th>
+                <th class="col-links">เชื่อมโยง</th>
+              </tr>
+            </thead>
+            <tbody id="tbody-table-4"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <footer class="footer-note">
+        <strong>หมายเหตุการใช้งานสำหรับ Lead Auditor และทีมเตรียมตรวจประเมิน:</strong>
+        1) โครงสร้างข้อกำหนดอ้างอิงตามมาตรฐาน <strong>ISO/IEC 27001:2022</strong> (Clauses 4–10 และ Annex A.5–A.8 รวม 93 Controls) และผนวกข้อกำหนด <strong>Amendment 1:2024 (Climate Action Changes)</strong> ในข้อ 4.1 และ 4.2 เรียบร้อยแล้ว •
+        2) กรณีเปิดใช้งานตัวกรองหมวดหรือช่องค้นหา ปุ่มคัดลอกตารางและดาวน์โหลด CSV จะดึงเฉพาะรายการที่กำลังแสดงอยู่ เพื่อให้แยกส่งต่อให้แต่ละฝ่ายงาน (เช่น ทีม IT, ทีม HR, ทีมอาคารสถานที่, หรือคณะทำงาน CII/DPO) ได้ทันที •
+        3) แท็บ <strong>แผนผัง Annex A (93 Controls)</strong> แสดงภาพรวมแบบ 3 คอลัมน์พร้อมไฮไลต์สีเขียวสำหรับ 11 มาตรการใหม่ปี 2022 และเชื่อมโยงข้ามไปยัง 10 กระบวนงานหลักและหลักฐานตารางที่ 1–3 แบบสองทิศทาง •
+        4) ในตาราง Annex A ให้เลือกปรับใช้ตามความเกี่ยวข้องที่ระบุไว้ในเอกสาร Statement of Applicability (SoA) ขององค์กร
+      </footer>
+
+    </div>
+  </main>
+
+  <!-- Interactive Control Detail Drawer -->
+  <div id="drawerBackdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <aside id="controlDetailDrawer" class="control-drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <div class="drawer-kicker-row" id="drawerKickerRow"></div>
+        <h3 class="drawer-title" id="drawerTitle">รายละเอียดข้อกำหนด Annex A</h3>
+      </div>
+      <button type="button" id="drawerCloseBtn" class="drawer-close" title="ปิดหน้าต่างรายละเอียด" aria-label="ปิดหน้าต่างรายละเอียด">✕</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+    <div class="drawer-footer">
+      <div class="drawer-nav-group">
+        <button type="button" id="drawerPrevBtn" class="btn btn-table-action">← ข้อก่อนหน้า</button>
+        <button type="button" id="drawerNextBtn" class="btn btn-table-action">ข้อถัดไป →</button>
+      </div>
+      <button type="button" id="drawerCopyBtn" class="btn btn-table-action btn-table-copy-t4">📋 คัดลอกรายละเอียดข้อนี้</button>
+    </div>
+  </aside>
+
+  <button type="button" id="scrollTopBtn" class="scroll-top-btn" title="กลับขึ้นด้านบน" aria-label="กลับขึ้นด้านบน">↑</button>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // =========================================================================
+    // 1. MASTER DATASETS (ISO/IEC 27001:2022 + Amd 1:2024)
+    // =========================================================================
+
+    const TABLE_1_DATA = [
+      {
+        clause: "4.3",
+        title: "Determining the scope of the information security management system",
+        group: "clauses",
+        lines: [
+          "เอกสารที่ระบุขอบเขตการดำเนินการ (ISMS Scope) โดยส่วนมากมักจะระบุอยู่ในเอกสาร",
+          "- Context of organization",
+          "- ISMS Manual",
+          "- เอกสารกำหนดขอบเขตระบบบริหารจัดการความมั่นคงปลอดภัยสารสนเทศ (ISMS Scope Statement) ระบุขอบเขตระบบงาน หน่วยงาน อาคารสถานที่ โครงสร้างพื้นฐาน และจุดเชื่อมต่อกับหน่วยงานภายนอก/CII"
+        ]
+      },
+      {
+        clause: "5.2",
+        title: "Policy",
+        group: "clauses",
+        lines: [
+          "เอกสารนโยบายความมั่นคงปลอดภัยสารสนเทศระดับองค์กร (Information Security Policy) ที่ลงนามอนุมัติโดยผู้บริหารสูงสุด (Top Management) หรือประกาศ/คำสั่งหน่วยงาน",
+          "- วัตถุประสงค์หรือกรอบการตั้งเป้าหมายด้านความมั่นคงปลอดภัยสารสนเทศ",
+          "- คำมั่นสัญญาในการปฏิบัติตามข้อกำหนด กฎหมาย และกฎระเบียบที่เกี่ยวข้อง (เช่น PDPA, พ.ร.บ.ไซเบอร์) รวมถึงการปรับปรุงระบบ ISMS อย่างต่อเนื่อง",
+          "- การเผยแพร่สื่อสารภายในองค์กรและพร้อมเปิดเผยให้ผู้มีส่วนได้ส่วนเสียตามความเหมาะสม"
+        ]
+      },
+      {
+        clause: "6.1.2",
+        title: "Information security risk assessment",
+        group: "clauses",
+        lines: [
+          "เอกสารระเบียบวิธีและกระบวนการประเมินความเสี่ยงด้านความมั่นคงปลอดภัยสารสนเทศ (Information Security Risk Assessment Process / Methodology)",
+          "- เกณฑ์การยอมรับความเสี่ยง (Risk Acceptance Criteria)",
+          "- เกณฑ์การประเมินความเสี่ยงด้านผลกระทบ (Impact) และโอกาสเกิด (Likelihood) เพื่อใช้ประเมินซ้ำได้อย่างสม่ำเสมอและเปรียบเทียบผลได้",
+          "- การระบุเจ้าของความเสี่ยง (Risk Owner) และแนวทางวิเคราะห์ความเสี่ยงต่อ Confidentiality, Integrity และ Availability (CIA)"
+        ]
+      },
+      {
+        clause: "6.1.3",
+        title: "Information security risk treatment",
+        group: "clauses",
+        lines: [
+          "เอกสารกระบวนการจัดการความเสี่ยงด้านความมั่นคงปลอดภัยสารสนเทศ (Information Security Risk Treatment Process)",
+          "- หลักเกณฑ์การคัดเลือกทางเลือกในการจัดการความเสี่ยง (Mitigate, Accept, Avoid, Transfer)",
+          "- แนวทางการกำหนดมาตรการควบคุมที่จำเป็นและการเปรียบเทียบทวนสอบความครบถ้วนกับ Annex A เพื่อไม่ให้ตกหล่นมาตรการที่จำเป็น"
+        ]
+      },
+      {
+        clause: "6.1.3 (d)",
+        title: "Statement of Applicability (SoA)",
+        group: "clauses",
+        lines: [
+          "เอกสารแถลงการณ์การปรับใช้มาตรการควบคุม (Statement of Applicability: SoA) ที่ครอบคลุมครบทั้ง 93 Controls ของ Annex A ปี 2022 พร้อมควบคุมเวอร์ชันและการอนุมัติ",
+          "- รายการมาตรการควบคุมที่จำเป็นและเหตุผลในการเลือกใช้ (Justification for Inclusion)",
+          "- สถานะการนำไปปฏิบัติจริง (Implemented / Partially / Not Implemented)",
+          "- เหตุผลประกอบกรณีไม่เลือกใช้มาตรการควบคุมใน Annex A (Justification for Exclusion)"
+        ]
+      },
+      {
+        clause: "6.1.3 (e)",
+        title: "Information security risk treatment plan",
+        group: "clauses",
+        lines: [
+          "เอกสารแผนจัดการความเสี่ยงด้านความมั่นคงปลอดภัยสารสนเทศ (Information Security Risk Treatment Plan: RTP)",
+          "- รายการความเสี่ยงที่ต้องลดระดับ มาตรการควบคุมที่เลือกใช้ ผู้รับผิดชอบ ทรัพยากร/งบประมาณ และกำหนดเวลาแล้วเสร็จ",
+          "- การลงนามอนุมัติแผนจัดการความเสี่ยงและการยอมรับความเสี่ยงที่เหลืออยู่ (Residual Risk Acceptance) โดย Risk Owner"
+        ]
+      },
+      {
+        clause: "6.2",
+        title: "Information security objectives and planning to achieve them",
+        group: "clauses",
+        lines: [
+          "เอกสารวัตถุประสงค์และเป้าหมายความมั่นคงปลอดภัยสารสนเทศ (Information Security Objectives & KPI/Action Plan)",
+          "- เป้าหมายที่สอดคล้องกับนโยบายฯ สามารถวัดผลได้ (Measurable) และอ้างอิงผลประเมินความเสี่ยง",
+          "- แผนการดำเนินการ (What, Resources, Who, When, Evaluation Method)"
+        ]
+      },
+      {
+        clause: "7.5",
+        title: "Documented information",
+        group: "clauses",
+        lines: [
+          "เอกสารควบคุมข้อมูลเอกสารสารสนเทศของระบบ ISMS (Document Control Standard / Master List)",
+          "- ทะเบียนแม่บทเอกสาร (Master List of ISMS Documented Information) ระบุรหัส ชื่อเอกสาร เวอร์ชัน วันที่บังคับใช้ ผู้อนุมัติ และอายุการจัดเก็บ",
+          "- ทะเบียนควบคุมเอกสารจากภายนอก (External Document Register) เช่น มาตรฐาน ISO, ประกาศ สกมช., ประกาศคณะกรรมการ PDPA และกฎหมายที่เกี่ยวข้อง"
+        ]
+      },
+      {
+        clause: "8.1",
+        title: "Operational planning and control",
+        group: "clauses",
+        lines: [
+          "เอกสารแผนการดำเนินงานและเกณฑ์ควบคุมกระบวนการด้านความมั่นคงปลอดภัยสารสนเทศ (Operational Planning and Control Criteria)",
+          "- ขั้นตอนปฏิบัติงาน (SOP) และเกณฑ์การควบคุมกระบวนการหลักภายในขอบเขต ISMS",
+          "- เอกสารควบคุมการเปลี่ยนแปลงตามแผน (Planned Change Control) และข้อกำหนดควบคุมกระบวนการ/ผู้ให้บริการภายนอก (Outsourced Processes)"
+        ]
+      },
+      {
+        clause: "A.5.1",
+        title: "Policies for information security",
+        group: "a5",
+        lines: [
+          "ชุดเอกสารนโยบายความมั่นคงปลอดภัยสารสนเทศระดับหลักและนโยบายเฉพาะเรื่อง (Information Security Policy & Topic-Specific Policies)",
+          "- นโยบายความมั่นคงปลอดภัยสารสนเทศแม่บทและนโยบายเฉพาะเรื่องตามบริบทองค์กร (เช่น Access Control, Backup, Cloud, Cryptography, Acceptable Use, Data Protection)",
+          "- หลักฐานการอนุมัติโดยผู้บริหาร การเผยแพร่สื่อสาร และการกำหนดรอบทบทวนประจำปีหรือเมื่อมีการเปลี่ยนแปลงสำคัญ"
+        ]
+      },
+      {
+        clause: "A.5.9",
+        title: "Inventory of information and other associated assets",
+        group: "a5",
+        lines: [
+          "ทะเบียนบัญชีทรัพย์สินสารสนเทศและทรัพย์สินที่เกี่ยวข้อง (Information & Associated Assets Inventory)",
+          "- ข้อมูลและฐานข้อมูล (Information/Data Assets), ซอฟต์แวร์/แอปพลิเคชัน, ฮาร์ดแวร์/อุปกรณ์เครือข่าย, บริการ Cloud/SaaS, สถานที่ และบุคลากรสำคัญ",
+          "- การระบุเจ้าของทรัพย์สิน (Asset Owner), การจัดระดับชั้นความลับ และตำแหน่งที่จัดเก็บ/ใช้งาน"
+        ]
+      },
+      {
+        clause: "A.5.10",
+        title: "Acceptable use of information and other associated assets",
+        group: "a5",
+        lines: [
+          "เอกสารกฎระเบียบและนโยบายการใช้งานทรัพย์สินสารสนเทศอย่างเหมาะสม (Acceptable Use Policy: AUP & Handling Procedures)",
+          "- ข้อกำหนดการใช้งานระบบสารสนเทศ อีเมล อินเทอร์เน็ต อุปกรณ์คอมพิวเตอร์ สื่อบันทึกข้อมูล และบริการ AI/Cloud ขององค์กร",
+          "- แนวทางการจัดการและคุ้มครองทรัพย์สินตลอดวงจรการใช้งาน"
+        ]
+      },
+      {
+        clause: "A.5.20",
+        title: "Addressing information security within supplier agreements",
+        group: "a5",
+        lines: [
+          "เอกสารข้อกำหนดด้านความมั่นคงปลอดภัยสารสนเทศในสัญญาหรือข้อตกลงกับผู้ให้บริการภายนอก (Supplier Information Security Agreements / SLA / DPA)",
+          "- ข้อกำหนดความมั่นคงปลอดภัยในสัญญาจัดซื้อจัดจ้าง TOR หรือข้อตกลงระดับการให้บริการ (SLA)",
+          "- ข้อตกลงการประมวลผลข้อมูลส่วนบุคคล (Data Processing Agreement: DPA ตาม PDPA), ข้อกำหนดสิทธิในการตรวจสอบ (Right to Audit) และการแจ้งเหตุการณ์ผิดปกติ"
+        ]
+      },
+      {
+        clause: "A.5.26",
+        title: "Response to information security incidents",
+        group: "a5",
+        lines: [
+          "เอกสารขั้นตอนการตอบสนองต่อเหตุการณ์ด้านความมั่นคงปลอดภัยสารสนเทศ (Incident Response Procedures & Playbooks)",
+          "- ขั้นตอนการคัดแยก การกักกัน การแก้ไข การกู้คืน และโครงสร้างทีมตอบสนองเหตุการณ์ (CSIRT / Incident Response Team)",
+          "- ขั้นตอนและกรอบระยะเวลาการรายงานเหตุละเมิดตามกฎหมาย (เช่น แจ้ง สกมช./ThaiCERT ตาม พ.ร.บ.ไซเบอร์ และแจ้ง สคส./เจ้าของข้อมูลภายใน 72 ชม. ตาม PDPA)"
+        ]
+      },
+      {
+        clause: "A.5.31",
+        title: "Legal, statutory, regulatory and contractual requirements",
+        group: "a5",
+        lines: [
+          "ทะเบียนกฎหมาย กฎระเบียบ และข้อผูกพันทางสัญญาที่เกี่ยวข้องกับความมั่นคงปลอดภัยสารสนเทศ (Legal, Regulatory & Contractual Register)",
+          "- กฎหมายไทยหลัก: พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล (PDPA), พ.ร.บ. การรักษาความมั่นคงปลอดภัยไซเบอร์ (รวมประกาศมาตรฐาน CII/สกมช.), พ.ร.บ. ว่าด้วยการกระทำความผิดเกี่ยวกับคอมพิวเตอร์ (เช่น การเก็บ Log 90 วัน), พ.ร.บ. ธุรกรรมทางอิเล็กทรอนิกส์, พ.ร.บ. ลิขสิทธิ์",
+          "- กฎระเบียบเฉพาะหน่วยงาน/ภาครัฐ (เช่น ระเบียบงานสารบรรณอิเล็กทรอนิกส์ ประกาศ ก.พ.ร./สพร.) และข้อผูกพันในสัญญาคู่ค้า/SLA"
+        ]
+      },
+      {
+        clause: "A.5.37",
+        title: "Documented operating procedures",
+        group: "a5",
+        lines: [
+          "คู่มือและขั้นตอนการปฏิบัติงานด้านระบบสารสนเทศและสิ่งอำนวยความสะดวกในการประมวลผล (Documented Operating Procedures / SOP / Runbooks)",
+          "- ขั้นตอนปฏิบัติการประจำวันของระบบโครงสร้างพื้นฐาน เซิร์ฟเวอร์ ฐานข้อมูล เครือข่าย การสำรองข้อมูล การติดตามงาน และตารางการทำงานของระบบ (Batch/Job Scheduling)",
+          "- การจัดเก็บให้เจ้าหน้าที่ผู้รับผิดชอบเข้าถึงได้สะดวกและทบทวนเมื่อระบบเปลี่ยนแปลง"
+        ]
+      },
+      {
+        clause: "A.6.2",
+        title: "Terms and conditions of employment",
+        group: "a6",
+        lines: [
+          "เอกสารข้อกำหนดและเงื่อนไขการจ้างงานที่ระบุความรับผิดชอบด้านความมั่นคงปลอดภัยสารสนเทศ (Terms & Conditions of Employment / Appointment Orders)",
+          "- ข้อกำหนดความรับผิดชอบด้าน Information Security ในสัญญาจ้างงาน ข้อบังคับการทำงาน หรือประกาศคำสั่งแต่งตั้ง/มอบหมายงานสำหรับบุคลากรภาครัฐและพนักงาน",
+          "- ข้อกำหนดที่ยังคงมีผลผูกพันต่อเนื่องหลังพ้นสภาพการจ้างหรือโยกย้ายหน้าที่"
+        ]
+      },
+      {
+        clause: "A.6.4",
+        title: "Disciplinary process",
+        group: "a6",
+        lines: [
+          "เอกสารระเบียบและกระบวนการดำเนินการทางวินัยกรณีฝ่าฝืนนโยบายความมั่นคงปลอดภัยสารสนเทศ (Disciplinary Process / Code of Conduct)",
+          "- ระเบียบข้อบังคับพนักงาน หรือระเบียบวินัยข้าราชการ/เจ้าหน้าที่รัฐ ที่กำหนดขั้นตอนการสอบสวนและบทลงโทษกรณีละเมิดนโยบายฯ",
+          "- หลักฐานการประกาศและสื่อสารระเบียบดังกล่าวให้บุคลากรและผู้ที่เกี่ยวข้องรับทราบ"
+        ]
+      },
+      {
+        clause: "A.6.6",
+        title: "Confidentiality or non-disclosure agreements",
+        group: "a6",
+        lines: [
+          "เอกสารสัญญา/ข้อตกลงรักษาความลับ (Non-Disclosure Agreement: NDA / Confidentiality Agreement)",
+          "- แบบฟอร์ม NDA ที่ใช้ลงนามกับพนักงาน ลูกจ้าง ผู้รับเหมา ที่ปรึกษา ผู้ฝึกงาน และคู่ค้าภายนอก",
+          "- ทะเบียนรายการข้อตกลงรักษาความลับและการทบทวนความเหมาะสมเป็นระยะ"
+        ]
+      },
+      {
+        clause: "A.8.9",
+        title: "Configuration management",
+        group: "a8",
+        lines: [
+          "เอกสารมาตรฐานการตั้งค่าความปลอดภัยพื้นฐานของระบบและอุปกรณ์ (Security Configuration Baselines / Hardening Standards)",
+          "- มาตรฐานการตั้งค่าที่ปลอดภัยสำหรับ OS, Database, Network Devices, Firewall, Cloud และ Web/Application Server (อ้างอิง CIS Benchmarks หรือมาตรฐานผู้ผลิต)",
+          "- เอกสารรายการตั้งค่ามาตรฐาน (Golden Image / Baseline Config) ที่ได้รับการอนุมัติและควบคุมการเปลี่ยนแปลง"
+        ]
+      },
+      {
+        clause: "A.8.27",
+        title: "Secure system architecture and engineering principles",
+        group: "a8",
+        lines: [
+          "เอกสารหลักการสถาปัตยกรรมและวิศวกรรมระบบที่มั่นคงปลอดภัย (Secure System Architecture & Engineering Principles)",
+          "- แนวทางออกแบบระบบที่ปลอดภัย เช่น Defense-in-Depth, Zero Trust, Least Privilege, Network Zoning และ Secure-by-Design/Default",
+          "- แบบสถาปัตยกรรมระบบและเครือข่าย (System & Network Architecture Diagram) สำหรับใช้กำกับโครงการพัฒนาหรือปรับปรุงระบบใหม่"
+        ]
+      }
+    ];
+
+    const TABLE_2_DATA = [
+      // Clauses 4-10 (23 items)
+      {
+        clause: "4.1",
+        title: "Understanding the organization and its context",
+        group: "clauses",
+        lines: [
+          "• ตารางวิเคราะห์บริบทองค์กร ปัจจัยภายนอกและภายใน (External & Internal Issues / SWOT / PESTEL Analysis) ฉบับทบทวนล่าสุด",
+          "• บันทึกการพิจารณาประเด็นการเปลี่ยนแปลงสภาพภูมิอากาศ (Climate Change Relevance Assessment ตาม ISO/IEC 27001:2022/Amd 1:2024) เช่น ความเสี่ยงภัยพิบัติ น้ำท่วม ไฟฟ้าดับ หรือความพร้อมของศูนย์คอมพิวเตอร์",
+          "• รายงานการประชุมทบทวนบริบทองค์กรประจำปี"
+        ]
+      },
+      {
+        clause: "4.2",
+        title: "Understanding the needs and expectations of interested parties",
+        group: "clauses",
+        lines: [
+          "• ทะเบียนผู้มีส่วนได้ส่วนเสียและความคาดหวัง/ข้อกำหนดที่เกี่ยวข้อง (Interested Parties Register) ครอบคลุมหน่วยงานกำกับดูแล (สกมช., สคส.), ผู้ใช้บริการ, คู่ค้า, ผู้บริหาร และบุคลากร",
+          "• บันทึกการพิจารณาว่าผู้มีส่วนได้ส่วนเสียมีข้อกำหนดใดที่เกี่ยวข้องกับการเปลี่ยนแปลงสภาพภูมิอากาศ (Climate Change Requirements ตาม Amendment 1:2024) หรือความต่อเนื่องในการให้บริการ",
+          "• หลักฐานการเชื่อมโยงข้อกำหนดที่เลือกนำมาปฏิบัติเข้าสู่แผน ISMS และทะเบียนกฎหมาย"
+        ]
+      },
+      {
+        clause: "4.4",
+        title: "Information security management system",
+        group: "clauses",
+        lines: [
+          "• แผนภาพกระบวนการและความเชื่อมโยงของระบบ ISMS (Process Map / Process Interaction Diagram)",
+          "• บันทึกการดำเนินการตามกระบวนการหลักและตัวชี้วัดประสิทธิผลของระบบบริหารจัดการความมั่นคงปลอดภัยสารสนเทศ"
+        ]
+      },
+      {
+        clause: "5.1",
+        title: "Leadership and commitment",
+        group: "clauses",
+        lines: [
+          "• รายงานการประชุมคณะกรรมการบริหาร / คณะกรรมการ ISMS (Meeting Minutes) ที่แสดงการมีส่วนร่วม ตัดสินใจ และสนับสนุนทรัพยากรของผู้บริหารระดับสูง",
+          "• เอกสารอนุมัติงบประมาณ อัตรากำลัง และโครงการด้านความมั่นคงปลอดภัยสารสนเทศ (เช่น บันทึกข้อความ/หนังสือราชการขออนุมัติงบประมาณ)",
+          "• หลักฐานการสื่อสารให้ความสำคัญด้านความมั่นคงปลอดภัยสารสนเทศโดยผู้บริหาร (เช่น Town Hall, อีเมลผู้บริหาร, ประกาศองค์กร)"
+        ]
+      },
+      {
+        clause: "5.2",
+        title: "Policy",
+        group: "clauses",
+        lines: [
+          "• หลักฐานการเผยแพร่และสื่อสารนโยบายความมั่นคงปลอดภัยสารสนเทศ (เช่น อีเมลประกาศ, Intranet, ระบบงานสารบรรณ, บอร์ดประชาสัมพันธ์)",
+          "• บันทึกการลงนามรับทราบหรือผลการทำแบบทดสอบความเข้าใจนโยบายของบุคลากร (Policy Acknowledgment Records)",
+          "• หลักฐานการเปิดเผยหรือจัดส่งนโยบายให้ผู้มีส่วนได้ส่วนเสียภายนอก (เช่น หน้าเว็บไซต์องค์กร หรือแนบท้ายเอกสารจัดซื้อจัดจ้าง)"
+        ]
+      },
+      {
+        clause: "5.3",
+        title: "Organizational roles, responsibilities and authorities",
+        group: "clauses",
+        lines: [
+          "• คำสั่งแต่งตั้งคณะกรรมการ/คณะทำงาน ISMS, ผู้รับผิดชอบระบบ (ISMR), CISO และเจ้าหน้าที่คุ้มครองข้อมูลส่วนบุคคล (DPO)",
+          "• เอกสารกำหนดหน้าที่ความรับผิดชอบและอำนาจการตัดสินใจ (Job Descriptions / RACI Matrix)",
+          "• รายงานผลการดำเนินงานระบบ ISMS ที่เสนอต่อผู้บริหารระดับสูง (ISMS Performance Report)"
+        ]
+      },
+      {
+        clause: "6.1.1",
+        title: "General",
+        group: "clauses",
+        lines: [
+          "• บันทึกการระบุความเสี่ยงและโอกาสในระดับระบบบริหาร (ISMS Risks & Opportunities Register) ที่เชื่อมโยงกับข้อ 4.1 และ 4.2",
+          "• แผนงานบูรณาการการจัดการความเสี่ยงและโอกาสเข้าสู่กระบวนการ ISMS พร้อมบันทึกติดตามและประเมินประสิทธิผลของแผน"
+        ]
+      },
+      {
+        clause: "6.1.3 (f)",
+        title: "Information security risk treatment",
+        group: "clauses",
+        lines: [
+          "• หลักฐานการลงนามอนุมัติแผนจัดการความเสี่ยง (Risk Treatment Plan Sign-off) โดยเจ้าของความเสี่ยง (Risk Owners)",
+          "• บันทึกการยอมรับความเสี่ยงที่เหลืออยู่ (Residual Risk Acceptance Form) พร้อมเหตุผลประกอบและลายมือชื่อผู้อนุมัติตามอำนาจดำเนินการ"
+        ]
+      },
+      {
+        clause: "6.2",
+        title: "Information security objectives and planning to achieve them",
+        group: "clauses",
+        lines: [
+          "• ตารางติดตามผลตัวชี้วัดวัตถุประสงค์ด้านความมั่นคงปลอดภัยสารสนเทศ (KPI Tracking Dashboard / Monthly or Quarterly Report)",
+          "• หลักฐานการสื่อสารเป้าหมายให้หน่วยงานที่รับผิดชอบและผลการทบทวนปรับปรุงเป้าหมายประจำรอบ"
+        ]
+      },
+      {
+        clause: "6.3",
+        title: "Planning of changes",
+        group: "clauses",
+        lines: [
+          "• แบบฟอร์มคำขอเปลี่ยนแปลงระบบหรือกระบวนการ ISMS (ISMS Change Request / Impact Assessment)",
+          "• บันทึกการวิเคราะห์ผลกระทบและการอนุมัติก่อนดำเนินการเปลี่ยนแปลงสำคัญของระบบบริหาร"
+        ]
+      },
+      {
+        clause: "7.1",
+        title: "Resources",
+        group: "clauses",
+        lines: [
+          "• แผนงบประมาณประจำปีและบันทึกการอนุมัติจัดสรรทรัพยากรบุคคล เครื่องมือ ซอฟต์แวร์ และผู้เชี่ยวชาญสำหรับระบบ ISMS",
+          "• แผนอัตรากำลังหรือคำสั่งมอบหมายบุคลากรปฏิบัติหน้าที่ในระบบบริหารจัดการความมั่นคงปลอดภัยสารสนเทศ"
+        ]
+      },
+      {
+        clause: "7.2",
+        title: "Competence",
+        group: "clauses",
+        lines: [
+          "• Training need (แบบสำรวจ/วิเคราะห์ความจำเป็นในการฝึกอบรมและสมรรถนะประจำตำแหน่งงาน)",
+          "• Training Plan (แผนการฝึกอบรมและพัฒนาบุคลากรด้านความมั่นคงปลอดภัยสารสนเทศประจำปี)",
+          "• Material for training (เอกสารประกอบการอบรม สไลด์ คู่มือ หรือสื่อ e-Learning)",
+          "• Training record (ทะเบียนประวัติการอบรม ใบลงชื่อเข้าอบรม และใบรับรอง Certificate เช่น Lead Auditor / CISSP / CompTIA Security+)",
+          "• บันทึกการประเมินผลหลังการฝึกอบรมและความสามารถของบุคลากร (Training Effectiveness & Competence Evaluation)"
+        ]
+      },
+      {
+        clause: "7.3",
+        title: "Awareness",
+        group: "clauses",
+        lines: [
+          "• บันทึกการจัดกิจกรรมสร้างความตระหนักรู้ด้านความมั่นคงปลอดภัยสารสนเทศ (Security Awareness Training / Phishing Simulation Records)",
+          "• หลักฐานการสื่อสารแจ้งเตือนภัยคุกคามทางอีเมล โปสเตอร์ Intranet หรือแบบทดสอบความตระหนักรู้ประจำปีของพนักงาน/ข้าราชการและผู้รับจ้าง"
+        ]
+      },
+      {
+        clause: "7.4",
+        title: "Communication",
+        group: "clauses",
+        lines: [
+          "• ตารางแผนการสื่อสารภายในและภายนอก (ISMS Communication Matrix / Plan) ระบุ What, When, With Whom, How",
+          "• หลักฐานบันทึกการสื่อสารจริง เช่น อีเมลแจ้งเตือน บันทึกข้อความเวียน หนังสือราชการ หรือบันทึกการประสานงานภายนอก"
+        ]
+      },
+      {
+        clause: "7.5",
+        title: "Documented information",
+        group: "clauses",
+        lines: [
+          "• แบบฟอร์มคำขอจัดทำ แก้ไข และยกเลิกเอกสาร (Document Change Request: DCR)",
+          "• บันทึกการทบทวนและอนุมัติเอกสารก่อนประกาศใช้ (Document Review & Approval Records)",
+          "• บันทึกการแจกจ่าย การสำรอง การควบคุมสิทธิ์เข้าถึง และการทำลายเอกสารที่หมดอายุการจัดเก็บ"
+        ]
+      },
+      {
+        clause: "8.1",
+        title: "Operational planning and control",
+        group: "clauses",
+        lines: [
+          "• บันทึกการปฏิบัติงานประจำวัน/ประจำเดือนตามเกณฑ์ควบคุมกระบวนการ (Operational Checklists, Ticket Logs, Service Desk Records)",
+          "• หลักฐานการควบคุมการเปลี่ยนแปลงตามแผน (Planned Change Records) และหลักฐานการกำกับควบคุมกระบวนการที่จ้างบุคคลภายนอกดำเนินการ (Outsourced Process Controls)"
+        ]
+      },
+      {
+        clause: "8.2",
+        title: "Information security risk assessment",
+        group: "clauses",
+        lines: [
+          "• รายงานผลการประเมินความเสี่ยงด้านความมั่นคงปลอดภัยสารสนเทศฉบับสมบูรณ์ (Risk Assessment Results / Risk Register) ประจำปีและเมื่อมีการเปลี่ยนแปลงสำคัญ",
+          "• บันทึกหลักฐานการทบทวนระดับความเสี่ยงซ้ำตามรอบระยะเวลาที่กำหนด"
+        ]
+      },
+      {
+        clause: "8.3",
+        title: "Information security risk treatment",
+        group: "clauses",
+        lines: [
+          "• หลักฐานผลการดำเนินงานตามแผนจัดการความเสี่ยง (Risk Treatment Results & Evidence of Control Implementation)",
+          "• บันทึกการติดตามสถานะความคืบหน้าของแผนจัดการความเสี่ยง (Risk Treatment Monitoring Report)"
+        ]
+      },
+      {
+        clause: "9.1",
+        title: "Monitoring, measurement, analysis and evaluation",
+        group: "clauses",
+        lines: [
+          "• แผนการเฝ้าติดตามและตรวจวัดผล (Monitoring & Measurement Plan / Metrics Matrix) ระบุผู้วัด วิธีการ และความถี่",
+          "• บันทึกข้อมูลการตรวจวัด ผลวิเคราะห์ และรายงานประเมินประสิทธิผลของมาตรการควบคุมและระบบ ISMS (KPI Results & Analysis Report)"
+        ]
+      },
+      {
+        clause: "9.2",
+        title: "Internal audit",
+        group: "clauses",
+        lines: [
+          "• แผนการตรวจประเมินภายในประจำปี (Annual Internal Audit Programme) และกำหนดการตรวจ (Audit Plan/Schedule)",
+          "• หลักฐานคุณสมบัติและความเป็นอิสระของผู้ตรวจประเมินภายใน (Internal Auditor Qualification & Impartiality Records)",
+          "• กระดาษทำการ/รายการตรวจ (Audit Working Papers / Checklist) และรายงานผลการตรวจประเมินภายใน (Internal Audit Report)"
+        ]
+      },
+      {
+        clause: "9.3",
+        title: "Management review",
+        group: "clauses",
+        lines: [
+          "• ระเบียบวาระและเอกสารนำเข้าการประชุมทบทวนฝ่ายบริหารครบทั้งข้อ 9.3.2 a)–g) (Management Review Input Slides / Briefing Pack)",
+          "• รายงานการประชุมทบทวนฝ่ายบริหาร (Management Review Minutes) ที่ลงนามรับรอง พร้อมมติตัดสินใจเรื่องการปรับปรุงต่อเนื่องและการปรับเปลี่ยนระบบ ISMS (ข้อ 9.3.3)"
+        ]
+      },
+      {
+        clause: "10.1",
+        title: "Continual improvement",
+        group: "clauses",
+        lines: [
+          "• ทะเบียนรายการปรับปรุงระบบอย่างต่อเนื่อง (Continual Improvement Register / Preventive & Enhancement Initiatives)",
+          "• หลักฐานการนำข้อเสนอแนะจากการตรวจประเมิน อุบัติการณ์ หรือการทบทวนฝ่ายบริหารมาปรับปรุงจนเห็นผล"
+        ]
+      },
+      {
+        clause: "10.2",
+        title: "Nonconformity and corrective action",
+        group: "clauses",
+        lines: [
+          "• ใบแจ้งความไม่สอดคล้องและการแก้ไขป้องกัน (Corrective Action Request: CAR / Nonconformity Log)",
+          "• บันทึกการควบคุมแก้ไขเบื้องต้น การวิเคราะห์หาสาเหตุรากเหง้า (Root Cause Analysis) และการตรวจสอบความครอบคลุมในจุดอื่นที่คล้ายกัน",
+          "• หลักฐานการดำเนินการแก้ไขและบันทึกการทวนสอบประสิทธิผลของการแก้ไข (Verification of Effectiveness & CAR Closure)"
+        ]
+      },
+      // Annex A.5 Organizational controls (37 items: A.5.1 - A.5.37)
+      {
+        clause: "A.5.1",
+        title: "Policies for information security",
+        group: "a5",
+        lines: [
+          "• บันทึกการอนุมัติ เผยแพร่ และลงนามรับทราบนโยบายความมั่นคงปลอดภัยสารสนเทศและนโยบายเฉพาะเรื่องโดยบุคลากรและผู้ที่เกี่ยวข้อง",
+          "• บันทึกการทบทวนนโยบายตามรอบเวลาที่กำหนดหรือเมื่อมีการเปลี่ยนแปลงสำคัญ (Policy Review Log)"
+        ]
+      },
+      {
+        clause: "A.5.2",
+        title: "Information security roles and responsibilities",
+        group: "a5",
+        lines: [
+          "• เอกสารกำหนดบทบาทหน้าที่ความรับผิดชอบด้านความมั่นคงปลอดภัยสารสนเทศ (Role Matrix / JD / คำสั่งมอบหมายงาน)",
+          "• หลักฐานการสื่อสารและแจ้งบทบาทหน้าที่ให้ผู้ปฏิบัติงานรับทราบอย่างเป็นทางการ"
+        ]
+      },
+      {
+        clause: "A.5.3",
+        title: "Segregation of duties",
+        group: "a5",
+        lines: [
+          "• ตารางวิเคราะห์การแบ่งแยกหน้าที่เพื่อป้องกันผลประโยชน์ทับซ้อน (Segregation of Duties Matrix: SoD) เช่น การแยกสิทธิ์ผู้ขอ-ผู้อนุมัติสิทธิ์, ผู้พัฒนา-ผู้นำขึ้นระบบ Production",
+          "• หลักฐานการตรวจสอบสิทธิ์ขัดแย้ง (Access Conflict Review) หรือมาตรการชดเชยกรณีองค์กรขนาดเล็กมีข้อจำกัดด้านอัตรากำลัง"
+        ]
+      },
+      {
+        clause: "A.5.4",
+        title: "Management responsibilities",
+        group: "a5",
+        lines: [
+          "• บันทึกการสื่อสารและกำกับดูแลของหัวหน้าส่วนงาน/ผู้จัดการในการผลักดันให้ทีมปฏิบัติตามนโยบายและขั้นตอนปฏิบัติงาน",
+          "• หลักฐานการประเมินผลการปฏิบัติตามนโยบายในการประชุมส่วนงานหรือการประเมินผลงานประจำปี"
+        ]
+      },
+      {
+        clause: "A.5.5",
+        title: "Contact with authorities",
+        group: "a5",
+        lines: [
+          "• ทำเนียบรายชื่อและช่องทางติดต่อหน่วยงานกำกับดูแลและหน่วยงานบังคับใช้กฎหมาย (Authority Contact List เช่น สกมช./ThaiCERT, สคส., บก.ปอท., หน่วยงานต้นสังกัด, กฟน./กฟภ., สถานีตำรวจ/ดับเพลิง)",
+          "• บันทึกประวัติการติดต่อประสานงานหรือการรายงานเหตุการณ์ต่อหน่วยงานภาครัฐที่เกี่ยวข้อง (ถ้ามี)"
+        ]
+      },
+      {
+        clause: "A.5.6",
+        title: "Contact with special interest groups",
+        group: "a5",
+        lines: [
+          "• รายชื่อกลุ่มความร่วมมือเฉพาะทางหรือเครือข่ายความมั่นคงปลอดภัยสารสนเทศที่เป็นสมาชิก (เช่น ThaiCERT, TB-CERT, ISACA, OWASP, สมาคม/ชมรม CISO ภาครัฐ)",
+          "• บันทึกการรับข้อมูลข่าวสาร แจ้งเตือนช่องโหว่ หรือการเข้าร่วมสัมมนา/ซ้อมรับมือภัยไซเบอร์กับกลุ่มความร่วมมือ"
+        ]
+      },
+      {
+        clause: "A.5.7",
+        title: "Threat intelligence",
+        group: "a5",
+        lines: [
+          "• บันทึกการรวบรวมและวิเคราะห์ข้อมูลข่าวกรองภัยคุกคาม (Threat Intelligence Bulletins / Advisory Analysis Reports) จากแหล่งที่น่าเชื่อถือ (เช่น NCSA, ThaiCERT, CISA, Vendor Advisory)",
+          "• หลักฐานการนำผลวิเคราะห์ภัยคุกคามไปอัปเดตกฎการป้องกัน (Firewall/SIEM/EDR Rules) หรือแจ้งเตือนผู้เกี่ยวข้อง"
+        ]
+      },
+      {
+        clause: "A.5.8",
+        title: "Information security in project management",
+        group: "a5",
+        lines: [
+          "• รายการตรวจสอบด้านความมั่นคงปลอดภัยในแต่ละระยะของโครงการ (Project Security Gate Checklist / SDLC Security Sign-off)",
+          "• บันทึกการประเมินความเสี่ยงโครงการ (Project Risk Assessment) และ TOR ที่ระบุข้อกำหนดความปลอดภัยในโครงการจัดหาหรือพัฒนาระบบ"
+        ]
+      },
+      {
+        clause: "A.5.9",
+        title: "Inventory of information and other associated assets",
+        group: "a5",
+        lines: [
+          "• ทะเบียนบัญชีทรัพย์สินสารสนเทศฉบับปัจจุบันที่ระบุเจ้าของทรัพย์สินครบถ้วน (Updated Asset Inventory Register)",
+          "• บันทึกการตรวจนับและทบทวนทะเบียนทรัพย์สินประจำปี (Annual Asset Reconciliation / Audit Record)"
+        ]
+      },
+      {
+        clause: "A.5.10",
+        title: "Acceptable use of information and other associated assets",
+        group: "a5",
+        lines: [
+          "• บันทึกการลงนามรับทราบนโยบายการใช้งานทรัพย์สินอย่างเหมาะสม (AUP Acknowledgment Form)",
+          "• บันทึกการตรวจติดตามการฝ่าฝืนการใช้งานหรือรายงานการตรวจสอบการใช้งานทรัพย์สินสารสนเทศ"
+        ]
+      },
+      {
+        clause: "A.5.11",
+        title: "Return of assets",
+        group: "a5",
+        lines: [
+          "• แบบฟอร์มการส่งมอบและรับคืนทรัพย์สินเมื่อพนักงานหรือผู้รับจ้างลาออก ย้ายงาน หรือสิ้นสุดสัญญา (Employee Clearance / Asset Return Checklist)",
+          "• บันทึกการตรวจรับอุปกรณ์ บัตรผ่าน คีย์การ์ด และ Token คืนเข้าคลังครบถ้วน"
+        ]
+      },
+      {
+        clause: "A.5.12",
+        title: "Classification of information",
+        group: "a5",
+        lines: [
+          "• ตารางการจัดระดับชั้นความลับของข้อมูลตามประเภทชุดข้อมูลขององค์กร (Data Classification Matrix เช่น ลับที่สุด / ลับมาก / ลับ / ภายใน / เปิดเผย ตามระเบียบงานสารบรรณและมาตรฐานสากล)",
+          "• ตัวอย่างเอกสารหรือชุดข้อมูลที่ผ่านการจัดระดับชั้นความลับพร้อมระบุมาตรการคุ้มครองตามชั้นความลับ"
+        ]
+      },
+      {
+        clause: "A.5.13",
+        title: "Labelling of information",
+        group: "a5",
+        lines: [
+          "• ตัวอย่างเอกสารอิเล็กทรอนิกส์ เอกสารกระดาษ อีเมล หรือไฟล์ข้อมูลที่มีการติดป้ายกำกับชั้นความลับ (Sensitivity Labels / Watermark / Classification Header-Footer)",
+          "• บันทึกการตั้งค่าระบบ Data Classification / DLP Labeling หรือตัวอย่างการติดฉลากบนสื่อบันทึกข้อมูล"
+        ]
+      },
+      {
+        clause: "A.5.14",
+        title: "Information transfer",
+        group: "a5",
+        lines: [
+          "• ข้อตกลงการแลกเปลี่ยนข้อมูลกับหน่วยงานภายนอก (Data Exchange / Interconnection Agreement / MOU)",
+          "• บันทึกและหลักฐานการใช้ช่องทางส่งข้อมูลที่เข้ารหัสปลอดภัย (เช่น SFTP, TLS 1.2/1.3, Encrypted Email/Archive, Secure File Transfer Logs)"
+        ]
+      },
+      {
+        clause: "A.5.15",
+        title: "Access control",
+        group: "a5",
+        lines: [
+          "• ตารางกำหนดสิทธิ์การเข้าถึงระบบและข้อมูลตามบทบาทหน้าที่ (Access Control Matrix / RBAC Matrix)",
+          "• หลักฐานการตั้งค่าจำกัดสิทธิ์การเข้าถึงทั้งทางกายภาพและทางตรรกะตามหลัก Need-to-Know และ Least Privilege"
+        ]
+      },
+      {
+        clause: "A.5.16",
+        title: "Identity management",
+        group: "a5",
+        lines: [
+          "• บันทึกการสร้าง แก้ไข ย้าย และปิดใช้งานบัญชีผู้ใช้ตลอดวงจรชีวิตบัญชี (User Lifecycle Logs ใน Active Directory / IAM / System Users)",
+          "• รายงานตรวจสอบบัญชีที่ไม่ได้ใช้งาน (Dormant Account Review) และบันทึกการผูกบัญชีผู้ใช้งานกับตัวตนบุคคลชัดเจน (Unique User ID)"
+        ]
+      },
+      {
+        clause: "A.5.17",
+        title: "Authentication information",
+        group: "a5",
+        lines: [
+          "• หลักฐานการตั้งค่านโยบายรหัสผ่านในระบบ (Password Policy Configuration Screenshots เช่น GPO / IdP Policy: ความยาว ความซับซ้อน การล็อกบัญชี)",
+          "• บันทึกการส่งมอบรหัสผ่านเริ่มต้นอย่างปลอดภัยและบังคับเปลี่ยนรหัสผ่านเมื่อเข้าสู่ระบบครั้งแรก รวมถึงหลักฐานการจัดเก็บ Secret/Credential อย่างปลอดภัย"
+        ]
+      },
+      {
+        clause: "A.5.18",
+        title: "Access rights",
+        group: "a5",
+        lines: [
+          "• แบบฟอร์มคำขออนุมัติเปิดสิทธิ์ ปรับเปลี่ยนสิทธิ์ และเพิกถอนสิทธิ์ (User Access Request / Revocation Tickets)",
+          "• รายงานผลการทบทวนสิทธิ์ผู้ใช้งานตามรอบเวลาที่กำหนด (Periodic Access Review / User Access Recertification Records) ที่ลงนามรับรองโดยเจ้าของระบบ",
+          "• หลักฐานการระงับสิทธิ์ผู้ลาออกหรือสิ้นสุดสัญญาภายในระยะเวลาที่กำหนด (Offboarding Access Revocation Logs)"
+        ]
+      },
+      {
+        clause: "A.5.19",
+        title: "Information security in supplier relationships",
+        group: "a5",
+        lines: [
+          "• ทะเบียนรายชื่อผู้ให้บริการและคู่ค้าภายนอกพร้อมระดับความเสี่ยงด้านความมั่นคงปลอดภัย (Supplier Registry & Criticality Tiering)",
+          "• ผลการประเมินความเสี่ยงด้านความมั่นคงปลอดภัยของผู้ให้บริการก่อนเริ่มทำสัญญา (Supplier Security Assessment / Due Diligence Questionnaire)"
+        ]
+      },
+      {
+        clause: "A.5.20",
+        title: "Addressing information security within supplier agreements",
+        group: "a5",
+        lines: [
+          "• สำเนาสัญญา ข้อตกลง SLA ข้อตกลง NDA และ DPA ที่ลงนามจริงกับผู้ให้บริการภายนอกซึ่งมีเงื่อนไขด้านความมั่นคงปลอดภัยสารสนเทศครบถ้วน",
+          "• เอกสารตรวจรับหรือทวนสอบข้อกำหนดสัญญาในขั้นตอนจัดซื้อจัดจ้าง"
+        ]
+      },
+      {
+        clause: "A.5.21",
+        title: "Managing information security in the information and communication technology (ICT) supply chain",
+        group: "a5",
+        lines: [
+          "• บันทึกการประเมินความเสี่ยงห่วงโซ่อุปทานด้าน ICT รวมถึงผู้รับจ้างช่วง (Sub-processors / 4th-Party Risk) และซอฟต์แวร์/ไลบรารีจากภายนอก (SBOM / Component Review)",
+          "• เอกสารระบุความคาดหวังและข้อกำหนดความปลอดภัยสำหรับผู้พัฒนาหรือผู้จำหน่ายระบบ/ฮาร์ดแวร์ ICT"
+        ]
+      },
+      {
+        clause: "A.5.22",
+        title: "Monitoring, review and change management of supplier services",
+        group: "a5",
+        lines: [
+          "• รายงานการประเมินผลการให้บริการและทบทวนความมั่นคงปลอดภัยของผู้ให้บริการประจำปี (Annual Supplier Performance & Security Review)",
+          "• บันทึกติดตามระดับการให้บริการ (SLA Monitoring Reports) หลักฐานการตรวจสอบรายงาน SOC 2 / ISO 27001 ของผู้ให้บริการ และบันทึกการควบคุมการเปลี่ยนแปลงบริการ"
+        ]
+      },
+      {
+        clause: "A.5.23",
+        title: "Information security for use of cloud services",
+        group: "a5",
+        lines: [
+          "• ทะเบียนบริการคลาวด์ที่ใช้งาน (Cloud Services Inventory) และตารางแบ่งความรับผิดชอบร่วมกันกับผู้ให้บริการคลาวด์ (Shared Responsibility Matrix)",
+          "• บันทึกการตั้งค่าความปลอดภัยคลาวด์ (Cloud Security Configuration Review / IAM / Encryption / Logging) และแผนการย้ายออก (Cloud Exit Plan)"
+        ]
+      },
+      {
+        clause: "A.5.24",
+        title: "Information security incident management planning and preparation",
+        group: "a5",
+        lines: [
+          "• คำสั่งแต่งตั้งทีมรับมือเหตุการณ์ความมั่นคงปลอดภัยสารสนเทศ (CSIRT / Incident Response Team) พร้อมช่องทางติดต่อฉุกเฉิน 24/7",
+          "• บันทึกการซ้อมแผนรับมือเหตุการณ์ภัยคุกคามทางไซเบอร์ (Incident Response Tabletop Exercise / Cyber Drill Records)"
+        ]
+      },
+      {
+        clause: "A.5.25",
+        title: "Assessment and decision on information security events",
+        group: "a5",
+        lines: [
+          "• บันทึกเหตุการณ์ผิดปกติและการคัดกรองประเมินเหตุการณ์ (Security Event Triage Logs / SIEM Alert Assessment Tickets)",
+          "• เกณฑ์และบันทึกการตัดสินใจยกระดับเหตุการณ์ (Event) ให้เป็นอุบัติการณ์ด้านความมั่นคงปลอดภัยสารสนเทศ (Incident Classification Records)"
+        ]
+      },
+      {
+        clause: "A.5.26",
+        title: "Response to information security incidents",
+        group: "a5",
+        lines: [
+          "• ทะเบียนและรายงานอุบัติการณ์ด้านความมั่นคงปลอดภัยสารสนเทศ (Incident Tickets / Incident Response Reports) แสดงลำดับเวลา การกักกัน และการกู้คืนระบบ",
+          "• หลักฐานการแจ้งเหตุต่อผู้บริหารและหน่วยงานกำกับดูแลตามกรอบเวลา (เช่น สกมช. / ThaiCERT / สคส. PDPA ภายใน 72 ชม.)"
+        ]
+      },
+      {
+        clause: "A.5.27",
+        title: "Learning from information security incidents",
+        group: "a5",
+        lines: [
+          "• รายงานสรุปบทเรียนหลังเกิดเหตุการณ์ (Post-Incident Review / Lessons Learned Report)",
+          "• หลักฐานการปรับปรุงมาตรการควบคุม ระบบเฝ้าระวัง หรือสื่อสร้างความตระหนักรู้จากบทเรียนที่ได้รับ"
+        ]
+      },
+      {
+        clause: "A.5.28",
+        title: "Collection of evidence",
+        group: "a5",
+        lines: [
+          "• บันทึกการเก็บรักษาหลักฐานทางดิจิทัลและห่วงโซ่การครอบครองหลักฐาน (Chain of Custody Logs & Forensic Acquisition Records)",
+          "• หลักฐานการคำนวณค่า Hash (SHA-256) และการเก็บรักษาหลักฐานแบบ Read-Only/Immutable เพื่อความน่าเชื่อถือทางกฎหมาย"
+        ]
+      },
+      {
+        clause: "A.5.29",
+        title: "Information security during disruption",
+        group: "a5",
+        lines: [
+          "• แผนบริหารความต่อเนื่องทางธุรกิจและการรักษาความมั่นคงปลอดภัยสารสนเทศระหว่างเกิดภาวะวิกฤต (BCP / Information Security Continuity Plan)",
+          "• หลักฐานการทวนสอบว่ามาตรการความปลอดภัย (เช่น การควบคุมสิทธิ์ การเข้ารหัส Physical Access) ยังคงทำงานได้ในโหมดฉุกเฉินหรือระบบสำรอง"
+        ]
+      },
+      {
+        clause: "A.5.30",
+        title: "ICT readiness for business continuity",
+        group: "a5",
+        lines: [
+          "• เอกสารวิเคราะห์ผลกระทบทางธุรกิจ (BIA) แผนกู้คืนระบบสารสนเทศ (DRP) ที่ระบุค่า RTO/RPO ชัดเจน",
+          "• รายงานผลการทดสอบและซ้อมแผนกู้คืนระบบไอทีประจำปี (Annual DRP Test Report & Failover/Recovery Timing Logs)"
+        ]
+      },
+      {
+        clause: "A.5.31",
+        title: "Legal, statutory, regulatory and contractual requirements",
+        group: "a5",
+        lines: [
+          "• บันทึกการประเมินความสอดคล้องตามกฎหมายและข้อกำหนดที่เกี่ยวข้องประจำปี (Legal Compliance Evaluation Matrix เช่น PDPA, พ.ร.บ.ไซเบอร์, พ.ร.บ.คอมพิวเตอร์)",
+          "• หลักฐานการติดตามแก้ไขกรณีพบช่องว่างด้านกฎหมายหรือข้อสัญญา (Legal Gap Remediation Records)"
+        ]
+      },
+      {
+        clause: "A.5.32",
+        title: "Intellectual property rights",
+        group: "a5",
+        lines: [
+          "• ทะเบียนรายการสิทธิ์การใช้งานซอฟต์แวร์ (Software License Inventory & Proof of Purchase/Subscriptions)",
+          "• รายงานผลการตรวจสอบซอฟต์แวร์ที่ติดตั้งบนเครื่องผู้ใช้งานและเซิร์ฟเวอร์เพื่อป้องกันซอฟต์แวร์ละเมิดลิขสิทธิ์ (SAM / Software Compliance Audit)"
+        ]
+      },
+      {
+        clause: "A.5.33",
+        title: "Protection of records",
+        group: "a5",
+        lines: [
+          "• ตารางกำหนดอายุการจัดเก็บและการทำลายบันทึก (Record Retention Schedule) สอดคล้องกับ พ.ร.บ.คอมพิวเตอร์, กฎหมายบัญชี/ภาษี, PDPA และระเบียบงานสารบรรณ",
+          "• หลักฐานการจัดเก็บบันทึกอย่างปลอดภัย ป้องกันการแก้ไข ลบ หรือเสื่อมสภาพ และบันทึกการทำลายเอกสาร/ข้อมูลเมื่อครบอายุ"
+        ]
+      },
+      {
+        clause: "A.5.34",
+        title: "Privacy and protection of personal identifiable information (PII)",
+        group: "a5",
+        lines: [
+          "• บันทึกรายการกิจกรรมการประมวลผลข้อมูลส่วนบุคคล (ROPA: Record of Processing Activities), ประกาศความเป็นส่วนตัว (Privacy Notice) และบันทึกการขอความยินยอม (Consent Logs)",
+          "• คำสั่งแต่งตั้งเจ้าหน้าที่คุ้มครองข้อมูลส่วนบุคคล (DPO), รายงานประเมินผลกระทบด้านข้อมูลส่วนบุคคล (DPIA) และบันทึกการจัดการคำร้องของเจ้าของข้อมูล (DSAR Logs)"
+        ]
+      },
+      {
+        clause: "A.5.35",
+        title: "Independent review of information security",
+        group: "a5",
+        lines: [
+          "• รายงานผลการตรวจสอบหรือประเมินความมั่นคงปลอดภัยสารสนเทศโดยหน่วยงานหรือผู้เชี่ยวชาญที่เป็นอิสระ (Independent Audit / Third-Party Assessment / VA & Pentest Report โดยผู้ประเมินภายนอกหรือ Internal Audit ที่เป็นอิสระ)",
+          "• แผนติดตามแก้ไขข้อบกพร่องจากการตรวจประเมินอิสระ"
+        ]
+      },
+      {
+        clause: "A.5.36",
+        title: "Compliance with policies, rules and standards for information security",
+        group: "a5",
+        lines: [
+          "• บันทึกผลการทบทวนและตรวจสอบการปฏิบัติตามนโยบาย มาตรฐาน และกฎเกณฑ์ทางเทคนิคอย่างสม่ำเสมอ (Compliance Checklists / Security Baseline Audit Reports)",
+          "• หลักฐานการติดตามแก้ไขกรณีพบการไม่ปฏิบัติตามข้อกำหนดภายในหน่วยงาน"
+        ]
+      },
+      {
+        clause: "A.5.37",
+        title: "Documented operating procedures",
+        group: "a5",
+        lines: [
+          "• บันทึกการปฏิบัติงานประจำวันตามคู่มือ SOP/Runbook (Operator Logs, Daily Health Checklists, Batch Job Monitoring Records)",
+          "• บันทึกการทบทวนและปรับปรุงคู่มือปฏิบัติการให้ตรงกับสภาพแวดล้อมระบบปัจจุบัน"
+        ]
+      },
+      // Annex A.6 People controls (8 items: A.6.1 - A.6.8)
+      {
+        clause: "A.6.1",
+        title: "Screening",
+        group: "a6",
+        lines: [
+          "• บันทึกผลการตรวจสอบประวัติผู้สมัครงาน บุคลากรใหม่ และผู้รับเหมาตามระดับความเสี่ยงก่อนเริ่มปฏิบัติงาน (Background Check / Pre-employment Verification Records)",
+          "• หลักฐานการตรวจรับรองวุฒิการศึกษา ประวัติการทำงาน หรือการตรวจสอบประวัติอาชญากรรม/ความน่าเชื่อถือตามกฎหมายที่เกี่ยวข้อง"
+        ]
+      },
+      {
+        clause: "A.6.2",
+        title: "Terms and conditions of employment",
+        group: "a6",
+        lines: [
+          "• สำเนาสัญญาจ้างงาน หนังสือยินยอมข้อบังคับการทำงาน หรือคำสั่งแต่งตั้งที่มีการลงนามจริงโดยบุคลากรและผู้รับจ้าง",
+          "• บันทึกการแนบข้อกำหนดความรับผิดชอบด้านความมั่นคงปลอดภัยสารสนเทศในแฟ้มประวัติพนักงาน"
+        ]
+      },
+      {
+        clause: "A.6.3",
+        title: "Information security awareness, education and training",
+        group: "a6",
+        lines: [
+          "• บันทึกการปฐมนิเทศพนักงานใหม่ด้านความมั่นคงปลอดภัยสารสนเทศ (New Hire Security Induction Records)",
+          "• รายงานการจัดอบรมและอัปเดตความรู้ด้านนโยบาย กฎหมาย และภัยคุกคามเฉพาะบทบาทหน้าที่เป็นประจำทุกปีพร้อมผลทดสอบ"
+        ]
+      },
+      {
+        clause: "A.6.4",
+        title: "Disciplinary process",
+        group: "a6",
+        lines: [
+          "• หลักฐานการสื่อสารระเบียบวินัยและบทลงโทษกรณีละเมิดความมั่นคงปลอดภัยสารสนเทศให้บุคลากรรับทราบ",
+          "• บันทึกการดำเนินการสอบสวนและลงโทษทางวินัยเมื่อเกิดกรณีฝ่าฝืน (หรือบันทึกยืนยันไม่มีกรณีละเมิดในรอบปี)"
+        ]
+      },
+      {
+        clause: "A.6.5",
+        title: "Responsibilities after termination or change of employment",
+        group: "a6",
+        lines: [
+          "• หนังสือแจ้งเตือนภาระผูกพันหลังพ้นสภาพหรือโยกย้ายงาน (Exit Interview / Post-Termination Responsibility Acknowledgment)",
+          "• บันทึกการปรับปรุงหรือยกเลิกสิทธิ์การเข้าถึงระบบและอาคารสถานที่กรณีโยกย้ายตำแหน่งหรือลาออก"
+        ]
+      },
+      {
+        clause: "A.6.6",
+        title: "Confidentiality or non-disclosure agreements",
+        group: "a6",
+        lines: [
+          "• แฟ้มจัดเก็บสัญญา NDA ที่ลงนามครบถ้วนสำหรับบุคลากรภายใน พนักงานชั่วคราว และบุคคลภายนอก/ผู้รับเหมา",
+          "• บันทึกการทบทวนความเหมาะสมของแบบฟอร์ม NDA ตามรอบเวลาที่กำหนด"
+        ]
+      },
+      {
+        clause: "A.6.7",
+        title: "Remote working",
+        group: "a6",
+        lines: [
+          "• บันทึกการอนุมัติปฏิบัติงานระยะไกล (Work From Anywhere / Remote Access Approval Records)",
+          "• หลักฐานการใช้มาตรการควบคุมการเข้าถึงระยะไกลที่ปลอดภัย (VPN + MFA, Endpoint Encryption, MDM/EDR Policy Screenshots)"
+        ]
+      },
+      {
+        clause: "A.6.8",
+        title: "Information security event reporting",
+        group: "a6",
+        lines: [
+          "• หลักฐานช่องทางการแจ้งเหตุผิดปกติหรือช่องโหว่สำหรับบุคลากรและผู้ใช้งาน (Service Desk Portal, Security Hotline/Email, Phishing Report Button)",
+          "• บันทึกการแจ้งเหตุการณ์ต้องสงสัยจากบุคลากรและการตอบรับดำเนินการของทีม IT/Security"
+        ]
+      },
+      // Annex A.7 Physical controls (14 items: A.7.1 - A.7.14)
+      {
+        clause: "A.7.1",
+        title: "Physical security perimeters",
+        group: "a7",
+        lines: [
+          "• แผนผังขอบเขตพื้นที่ควบคุมความปลอดภัยทางกายภาพ (Physical Security Perimeter Floor Plan เช่น ขอบเขตอาคาร ห้องควบคุมศูนย์คอมพิวเตอร์/Data Center, Server Room)",
+          "• ภาพถ่ายและบันทึกการตรวจสอบความมั่นคงแข็งแรงของผนัง ประตู หน้าต่าง และจุดแบ่งเขตพื้นที่ความมั่นคงปลอดภัย"
+        ]
+      },
+      {
+        clause: "A.7.2",
+        title: "Physical entry",
+        group: "a7",
+        lines: [
+          "• บันทึกการควบคุมสิทธิ์เข้าออกพื้นที่หวงห้าม (Access Control Card / Biometric Logs) และบันทึกการทบทวนสิทธิ์เข้าห้อง Server/Data Center",
+          "• สมุดลงทะเบียนผู้มาติดต่อ (Visitor Logbook / Visitor Pass) พร้อมระบุผู้ดูแลติดตามตลอดเวลาในพื้นที่ความมั่นคงสูง"
+        ]
+      },
+      {
+        clause: "A.7.3",
+        title: "Securing offices, rooms and facilities",
+        group: "a7",
+        lines: [
+          "• บันทึกการตรวจสอบการล็อกประตู ตู้เก็บเอกสารลับ ห้องสื่อสาร และจุดเข้าออกนอกเวลาทำการ (Security Guard Patrol / Facility Checklist)",
+          "• ทะเบียนการถือครองกุญแจสำรองหรือคีย์การ์ดพื้นที่สำคัญ"
+        ]
+      },
+      {
+        clause: "A.7.4",
+        title: "Physical security monitoring",
+        group: "a7",
+        lines: [
+          "• แผนผังจุดติดตั้งกล้องวงจรปิด (CCTV Coverage Map) และระบบสัญญาณเตือนการบุกรุก (Intrusion Alarm)",
+          "• บันทึกการตรวจสอบความพร้อมใช้งานของระบบ CCTV/Alarm และหลักฐานการจัดเก็บภาพบันทึกตามระยะเวลาที่กำหนด"
+        ]
+      },
+      {
+        clause: "A.7.5",
+        title: "Protecting against physical and environmental threats",
+        group: "a7",
+        lines: [
+          "• บันทึกการบำรุงรักษาและทดสอบระบบป้องกันอัคคีภัย (Fire Suppression FM-200 / ถังดับเพลิง / Smoke Detector), ระบบตรวจจับน้ำรั่ว (Water Leak Sensor) และระบบควบคุมอุณหภูมิ/ความชื้น",
+          "• รายงานผลการซ้อมอพยพหนีไฟและการประเมินความเสี่ยงภัยธรรมชาติประจำปี"
+        ]
+      },
+      {
+        clause: "A.7.6",
+        title: "Working in secure areas",
+        group: "a7",
+        lines: [
+          "• บันทึกการกำกับดูแลการปฏิบัติงานในพื้นที่หวงห้าม (เช่น การขออนุญาตนำอุปกรณ์บันทึกภาพ/โทรศัพท์เข้าห้อง Server, การทำงานแบบมีผู้ร่วมสังเกตการณ์เมื่อจำเป็น)",
+          "• ป้ายประกาศกฎระเบียบหน้าพื้นที่หวงห้ามและบันทึกการตรวจเยี่ยมพื้นที่"
+        ]
+      },
+      {
+        clause: "A.7.7",
+        title: "Clear desk and clear screen",
+        group: "a7",
+        lines: [
+          "• บันทึกการเดินตรวจความเรียบร้อยของโต๊ะทำงานและหน้าจอหลังเลิกงานหรือระหว่างวัน (Clear Desk & Clear Screen Inspection Checklist)",
+          "• หลักฐานการตั้งค่า Screen Saver Auto-Lock ผ่าน Group Policy (เช่น ล็อกหน้าจออัตโนมัติภายใน 5–10 นาที)"
+        ]
+      },
+      {
+        clause: "A.7.8",
+        title: "Equipment siting and protection",
+        group: "a7",
+        lines: [
+          "• แผนผังการจัดวางอุปกรณ์และตู้ Rack ในห้อง Data Center รวมถึงตำแหน่งจอภาพในจุดบริการประชาชน/พื้นที่เปิดเพื่อป้องกันการแอบมอง (Shoulder Surfing)",
+          "• ภาพถ่ายและบันทึกการติดตั้งฟิล์มกันมอง (Privacy Filter) หรือการยึดล็อกอุปกรณ์สำคัญ"
+        ]
+      },
+      {
+        clause: "A.7.9",
+        title: "Security of assets off-premises",
+        group: "a7",
+        lines: [
+          "• ทะเบียนการเบิก-ยืมนำอุปกรณ์คอมพิวเตอร์หรือทรัพย์สินออกนอกสถานที่ (Off-Premises Asset Checkout / Borrow Form)",
+          "• หลักฐานการเปิดใช้งาน Full Disk Encryption และระบบติดตาม/สั่งล้างข้อมูลระยะไกล (Remote Wipe/MDM) บนอุปกรณ์พกพา"
+        ]
+      },
+      {
+        clause: "A.7.10",
+        title: "Storage media",
+        group: "a7",
+        lines: [
+          "• ทะเบียนควบคุมสื่อบันทึกข้อมูลแบบถอดได้และสื่อสำรองข้อมูล (Storage Media Inventory & Off-site Vault Transfer Logs)",
+          "• บันทึกการตั้งค่าควบคุมพอร์ต USB/Removable Media และหลักฐานการขนส่งสื่อสำรองข้อมูลในภาชนะที่ล็อกและเข้ารหัส"
+        ]
+      },
+      {
+        clause: "A.7.11",
+        title: "Supporting utilities",
+        group: "a7",
+        lines: [
+          "• บันทึกการตรวจสอบและบำรุงรักษาระบบสาธารณูปโภคสนับสนุน เช่น UPS (เครื่องสำรองไฟ), Generator (เครื่องกำเนิดไฟฟ้า), ระบบปรับอากาศแม่นยำ (Precision Air) และระบบสื่อสารหลัก/สำรอง",
+          "• รายงานผลการทดสอบสลับจ่ายไฟฟ้าสำรอง (UPS Load Test / Generator Run Test Logs)"
+        ]
+      },
+      {
+        clause: "A.7.12",
+        title: "Cabling security",
+        group: "a7",
+        lines: [
+          "• แผนผังการเดินสายสัญญาณและสายไฟฟ้า (Cabling & Patch Panel Diagram) ที่แยกสายไฟและสายข้อมูลอย่างเหมาะสม",
+          "• ภาพถ่ายและบันทึกการตรวจสภาพท่อร้อยสาย/รางสายในพื้นที่ส่วนกลางและการล็อกตู้ Patch / MDF / IDF"
+        ]
+      },
+      {
+        clause: "A.7.13",
+        title: "Equipment maintenance",
+        group: "a7",
+        lines: [
+          "• แผนและบันทึกการบำรุงรักษาเชิงป้องกันอุปกรณ์ไอทีและสิ่งอำนวยความสะดวก (Preventive Maintenance Schedule & Service Reports)",
+          "• บันทึกการส่งซ่อมอุปกรณ์ภายนอกที่มีการลบข้อมูลสำคัญหรือมีเจ้าหน้าที่ควบคุมดูแลขณะซ่อมบำรุง"
+        ]
+      },
+      {
+        clause: "A.7.14",
+        title: "Secure disposal or re-use of equipment",
+        group: "a7",
+        lines: [
+          "• ใบรับรองการล้างข้อมูลอย่างถาวรหรือทำลายสื่อบันทึกข้อมูลทางกายภาพ (Certificate of Data Sanitization / Media Destruction Certificate ตามมาตรฐาน NIST SP 800-88)",
+          "• ทะเบียนการจำหน่าย/โอนย้าย/นำอุปกรณ์กลับมาใช้ซ้ำ (Equipment Disposal & Reuse Approval Logs)"
+        ]
+      },
+      // Annex A.8 Technological controls (34 items: A.8.1 - A.8.34)
+      {
+        clause: "A.8.1",
+        title: "User end point devices",
+        group: "a8",
+        lines: [
+          "• รายงานสถานะความปลอดภัยของอุปกรณ์ปลายทางจากระบบจัดการส่วนกลาง (Endpoint Management / MDM / EDR Inventory & Compliance Report)",
+          "• หลักฐานการเปิดใช้งาน Disk Encryption, Host Firewall, Screen Lock และมาตรการจำกัดพอร์ตเชื่อมต่อบนเครื่องผู้ใช้งาน"
+        ]
+      },
+      {
+        clause: "A.8.2",
+        title: "Privileged access rights",
+        group: "a8",
+        lines: [
+          "• ทะเบียนรายชื่อบัญชีผู้ดูแลระบบที่มีสิทธิ์ระดับสูง (Privileged Accounts Inventory / PAM Register)",
+          "• บันทึกการขออนุมัติใช้สิทธิ์ชั่วคราว การทบทวนสิทธิ์ระดับสูงเป็นพิเศษ (Privileged Access Review) และประวัติการเข้าใช้งานสิทธิ์ Admin (PAM/Session Logs)"
+        ]
+      },
+      {
+        clause: "A.8.3",
+        title: "Information access restriction",
+        group: "a8",
+        lines: [
+          "• หลักฐานการตั้งค่าสิทธิ์เข้าถึงเมนู ไฟล์ และฐานข้อมูลตามบทบาท (ACL / File Share Permissions / Database Role Configuration)",
+          "• รายงานทดสอบหรือตรวจทานสิทธิ์การเข้าถึงข้อมูลสำคัญเฉพาะผู้ที่ได้รับอนุญาต"
+        ]
+      },
+      {
+        clause: "A.8.4",
+        title: "Access to source code",
+        group: "a8",
+        lines: [
+          "• รายชื่อผู้มีสิทธิ์อ่าน/เขียนในระบบจัดเก็บซอร์สโค้ด (Git / Repository Access Permissions Matrix) และการทบทวนสิทธิ์เป็นระยะ",
+          "• บันทึกการตั้งค่า Branch Protection, Code Review Approval และ Audit Logs ของการเข้าถึง Source Code"
+        ]
+      },
+      {
+        clause: "A.8.5",
+        title: "Secure authentication",
+        group: "a8",
+        lines: [
+          "• หลักฐานการเปิดใช้งานระบบยืนยันตัวตนหลายปัจจัย (Multi-Factor Authentication: MFA Logs & Policy Settings) โดยเฉพาะการเข้าถึงจากภายนอกและบัญชีผู้ดูแลระบบ",
+          "• บันทึกการตั้งค่าระบบพิสูจน์ตัวตนที่ปลอดภัย (SSO / OIDC / SAML / Account Lockout & Session Timeout Settings)"
+        ]
+      },
+      {
+        clause: "A.8.6",
+        title: "Capacity management",
+        group: "a8",
+        lines: [
+          "• รายงานติดตามการใช้ทรัพยากรระบบและแนวโน้มการใช้งาน (CPU, Memory, Storage, Bandwidth Utilization & Capacity Planning Reports)",
+          "• บันทึกการแจ้งเตือนเมื่อทรัพยากรใกล้เต็มเกณฑ์ (Capacity Threshold Alerts) และการวางแผนขยายระบบล่วงหน้า"
+        ]
+      },
+      {
+        clause: "A.8.7",
+        title: "Protection against malware",
+        group: "a8",
+        lines: [
+          "• รายงานสถานะการทำงานและอัปเดตฐานข้อมูลซอฟต์แวร์ป้องกันมัลแวร์ (Antivirus / EDR Console Health & Signature Update Logs)",
+          "• บันทึกการสแกนระบบตามกำหนดเวลา และรายงานการตรวจจับ/กักกันมัลแวร์ที่เกิดขึ้น"
+        ]
+      },
+      {
+        clause: "A.8.8",
+        title: "Management of technical vulnerabilities",
+        group: "a8",
+        lines: [
+          "• รายงานผลการสแกนช่องโหว่ (Vulnerability Assessment: VA Scan Reports) และรายงานการทดสอบเจาะระบบ (Penetration Test Report)",
+          "• บันทึกการติดตั้งแพตช์แก้ไขช่องโหว่ตามกรอบระยะเวลา SLA (Patch Management Deployment Logs) และบันทึกข้อยกเว้นความเสี่ยงกรณีไม่สามารถแพตช์ได้ทันที"
+        ]
+      },
+      {
+        clause: "A.8.9",
+        title: "Configuration management",
+        group: "a8",
+        lines: [
+          "• บันทึกการตั้งค่าจริงของระบบและอุปกรณ์เปรียบเทียบกับมาตรฐาน (System Configuration Audit / Hardening Verification Checklists)",
+          "• บันทึกการตรวจจับและแก้ไขการเปลี่ยนแปลงค่ากำหนดที่ไม่ได้รับอนุญาต (Configuration Drift / Change Logs)"
+        ]
+      },
+      {
+        clause: "A.8.10",
+        title: "Information deletion",
+        group: "a8",
+        lines: [
+          "• บันทึกการลบข้อมูลที่หมดความจำเป็นหรือครบกำหนดระยะเวลาจัดเก็บในระบบ ฐานข้อมูล และคลาวด์ (Data Deletion / Purge Logs)",
+          "• หลักฐานการดำเนินการลบข้อมูลตามคำร้องขอของเจ้าของข้อมูลส่วนบุคคล (PDPA Erasure Request Logs)"
+        ]
+      },
+      {
+        clause: "A.8.11",
+        title: "Data masking",
+        group: "a8",
+        lines: [
+          "• หลักฐานการตั้งค่าปกปิดหรือทำข้อมูลนิรนาม (Data Masking / Tokenization / Pseudonymization Settings) ในหน้าจอแสดงผล รายงาน หรือฐานข้อมูลทดสอบ",
+          "• ภาพตัวอย่างหน้าจอหรือผลลัพธ์ข้อมูลที่มีการปิดบังเลขบัตรประชาชน/ข้อมูลส่วนบุคคลหรือข้อมูลอ่อนไหว"
+        ]
+      },
+      {
+        clause: "A.8.12",
+        title: "Data leakage prevention",
+        group: "a8",
+        lines: [
+          "• หลักฐานการตั้งค่ากฎการป้องกันข้อมูลรั่วไหล (DLP Policy Settings บน Email, Web, Endpoint, Cloud)",
+          "• รายงานบันทึกเหตุการณ์ตรวจจับและสกัดกั้นการส่งออกข้อมูลอ่อนไหว (DLP Alert & Incident Review Logs)"
+        ]
+      },
+      {
+        clause: "A.8.13",
+        title: "Information backup",
+        group: "a8",
+        lines: [
+          "• บันทึกผลการสำรองข้อมูลรายวัน/รายสัปดาห์ (Daily/Weekly Backup Job Completion Logs & Off-site/Immutable Replication Logs)",
+          "• รายงานผลการทดสอบกู้คืนข้อมูลตามกำหนดเวลา (Backup Restore Test Report) เพื่อยืนยันว่าข้อมูลสำรองใช้งานได้จริง"
+        ]
+      },
+      {
+        clause: "A.8.14",
+        title: "Redundancy of information processing facilities",
+        group: "a8",
+        lines: [
+          "• แบบสถาปัตยกรรมความพร้อมใช้งานสูงและระบบสำรอง (High Availability / Clustering / Multi-Site Redundancy Diagram)",
+          "• รายงานผลการทดสอบการสลับการทำงานอัตโนมัติของระบบและเครือข่ายสำรอง (Failover Test Records)"
+        ]
+      },
+      {
+        clause: "A.8.15",
+        title: "Logging",
+        group: "a8",
+        lines: [
+          "• บันทึกการตั้งค่าจัดเก็บ Log จากระบบสำคัญ OS, DB, App, Firewall, AD เข้าสู่ศูนย์รวม (SIEM / Central Log Server) และหลักฐานการจัดเก็บไม่น้อยกว่า 90 วันตาม พ.ร.บ.คอมพิวเตอร์",
+          "• หลักฐานการป้องกัน Log จากการแก้ไขลบและบันทึกการทบทวน Log ตามรอบเวลาที่กำหนด"
+        ]
+      },
+      {
+        clause: "A.8.16",
+        title: "Monitoring activities",
+        group: "a8",
+        lines: [
+          "• บันทึกการแจ้งเตือนพฤติกรรมผิดปกติจากระบบเฝ้าระวัง (SIEM / SOC / Network & System Monitoring Alerts)",
+          "• รายงานสรุปผลการเฝ้าติดตามเหตุผิดปกติรายวัน/รายเดือน และหลักฐานการตอบสนองต่อการแจ้งเตือน"
+        ]
+      },
+      {
+        clause: "A.8.17",
+        title: "Clock synchronization",
+        group: "a8",
+        lines: [
+          "• หลักฐานการตั้งค่าเทียบเวลาเซิร์ฟเวอร์และอุปกรณ์เครือข่ายกับแหล่งเวลามาตรฐาน (NTP Configuration Screenshots เชื่อมโยง NTP Server มาตรฐาน เช่น สถาบันมาตรวิทยาแห่งชาติ/กรมอุทกศาสตร์)",
+          "• บันทึกตรวจสอบสถานะการซิงโครไนซ์เวลาของอุปกรณ์ทั้งหมดในขอบเขต (NTP Sync Status Report)"
+        ]
+      },
+      {
+        clause: "A.8.18",
+        title: "Use of privileged utility programs",
+        group: "a8",
+        lines: [
+          "• ทะเบียนรายชื่อโปรแกรมอรรถประโยชน์ระดับสูงที่ได้รับอนุญาตให้ใช้งาน (Approved Privileged Utilities List เช่น เครื่องมือปรับแต่งระบบ/ฐานข้อมูลโดยตรง)",
+          "• บันทึกการขออนุมัติและประวัติการใช้งานโปรแกรมอรรถประโยชน์ระดับสูงในระบบปฏิบัติการ"
+        ]
+      },
+      {
+        clause: "A.8.19",
+        title: "Installation of software on operational systems",
+        group: "a8",
+        lines: [
+          "• รายชื่อซอฟต์แวร์ที่อนุญาตให้ติดตั้ง (Software Whitelist) และการจำกัดสิทธิ์ผู้ใช้งานทั่วไปไม่ให้ติดตั้งโปรแกรมเอง (Non-Admin User Rights)",
+          "• บันทึกคำขออนุมัติและประวัติการติดตั้งหรืออัปเดตซอฟต์แวร์บนระบบใช้งานจริง"
+        ]
+      },
+      {
+        clause: "A.8.20",
+        title: "Networks security",
+        group: "a8",
+        lines: [
+          "• กฎการควบคุมทราฟฟิกเครือข่ายและเอกสารทบทวนกฎไฟร์วอลล์ (Firewall Rulebase & Periodic Firewall Rule Review Report)",
+          "• บันทึกการตั้งค่าความปลอดภัยอุปกรณ์เครือข่าย Switch/Router/Wi-Fi/VPN (Network Device Hardening & IDS/IPS Logs)"
+        ]
+      },
+      {
+        clause: "A.8.21",
+        title: "Security of network services",
+        group: "a8",
+        lines: [
+          "• รายการบริการเครือข่ายที่ใช้ภายในและจากผู้ให้บริการโทรคมนาคม/ISP พร้อมข้อกำหนดด้านความปลอดภัยและ SLA",
+          "• รายงานผลการติดตามคุณภาพและความปลอดภัยของบริการเครือข่าย (Network Service SLA & Security Review)"
+        ]
+      },
+      {
+        clause: "A.8.22",
+        title: "Segregation of networks",
+        group: "a8",
+        lines: [
+          "• แผนผังการแบ่งแยกวงเครือข่ายและโซนความปลอดภัย (Network Segmentation / VLAN / DMZ Architecture Diagram)",
+          "• หลักฐานการตั้งค่า ACL/Firewall ควบคุมการสื่อสารข้ามโซนเครือข่าย (เช่น แยก Guest Wi-Fi, User LAN, Server Zone, Management Zone)"
+        ]
+      },
+      {
+        clause: "A.8.23",
+        title: "Web filtering",
+        group: "a8",
+        lines: [
+          "• หลักฐานการตั้งค่าระบบคัดกรองเว็บไซต์อันตรายและเว็บไซต์ต้องห้าม (Web Proxy / Secure Web Gateway / DNS Filtering Policy)",
+          "• บันทึกการบล็อกเว็บไซต์ไม่พึงประสงค์และคำขอปลดล็อกเว็บไซต์ที่ได้รับอนุมัติ"
+        ]
+      },
+      {
+        clause: "A.8.24",
+        title: "Use of cryptography",
+        group: "a8",
+        lines: [
+          "• ทะเบียนใบรับรองอิเล็กทรอนิกส์และกุญแจเข้ารหัส (SSL/TLS Certificate & Cryptographic Key Inventory) พร้อมวันหมดอายุและรอบหมุนเวียนกุญแจ",
+          "• หลักฐานการบังคับใช้มาตรฐานการเข้ารหัสที่แข็งแกร่ง (เช่น TLS 1.2/1.3, AES-256, KMS/HSM Audit Logs)"
+        ]
+      },
+      {
+        clause: "A.8.25",
+        title: "Secure development life cycle",
+        group: "a8",
+        lines: [
+          "• บันทึกการปฏิบัติตามขั้นตอนการพัฒนาซอฟต์แวร์อย่างปลอดภัยตลอดวงจร SDLC (SDLC Security Gate Sign-off / Threat Modeling Records)",
+          "• หลักฐานการตรวจทานด้านความปลอดภัยในแต่ละโครงการพัฒนาระบบงาน"
+        ]
+      },
+      {
+        clause: "A.8.26",
+        title: "Application security requirements",
+        group: "a8",
+        lines: [
+          "• เอกสารกำหนดข้อกำหนดด้านความมั่นคงปลอดภัยของแอปพลิเคชัน (Application Security Requirements / SRS Security Section หรือ TOR ระบบงาน)",
+          "• บันทึกการทวนสอบว่าข้อกำหนดความปลอดภัย (เช่น Input Validation, Authentication, Audit Trail) ได้รับการออกแบบและพัฒนาครบถ้วน"
+        ]
+      },
+      {
+        clause: "A.8.27",
+        title: "Secure system architecture and engineering principles",
+        group: "a8",
+        lines: [
+          "• บันทึกการทบทวนแบบสถาปัตยกรรมระบบก่อนจัดซื้อหรือพัฒนา (Architecture Security Design Review Records)",
+          "• หลักฐานการนำแบบสถาปัตยกรรมปลอดภัยไปใช้งานจริงในระบบสารสนเทศหลัก"
+        ]
+      },
+      {
+        clause: "A.8.28",
+        title: "Secure coding",
+        group: "a8",
+        lines: [
+          "• บันทึกการตรวจทานซอร์สโค้ดด้วยบุคคลหรือเครื่องมืออัตโนมัติ (Peer Code Review / SAST / SCA Scan Reports ตามแนวทาง OWASP)",
+          "• หลักฐานการแก้ไขจุดอ่อนของโค้ดก่อนปล่อยขึ้นใช้งานจริง (Remediation & Build Gate Logs)"
+        ]
+      },
+      {
+        clause: "A.8.29",
+        title: "Security testing in development and acceptance",
+        group: "a8",
+        lines: [
+          "• รายงานผลการทดสอบความปลอดภัยก่อนตรวจรับระบบ (SAST/DAST/UAT Security Testing & Pre-Go-Live Penetration Test Reports)",
+          "• เอกสารลงนามอนุมัติตรวจรับระบบขึ้นใช้งานจริง (Go-Live / UAT Security Sign-off)"
+        ]
+      },
+      {
+        clause: "A.8.30",
+        title: "Outsourced development",
+        group: "a8",
+        lines: [
+          "• ข้อกำหนดความปลอดภัยในสัญญาว่าจ้างพัฒนาซอฟต์แวร์ (Outsourced Development Security Clauses / TOR)",
+          "• บันทึกการตรวจรับโค้ด การสแกนช่องโหว่ และรายงานติดตามควบคุมผู้รับจ้างพัฒนาระบบภายนอก"
+        ]
+      },
+      {
+        clause: "A.8.31",
+        title: "Separation of development, test and production environments",
+        group: "a8",
+        lines: [
+          "• แผนผังและหลักฐานการแยกสภาพแวดล้อม Dev, Test/UAT และ Production ออกจากกันอย่างชัดเจน (Environment Separation Diagram & Access Controls)",
+          "• บันทึกสิทธิ์ผู้ดูแลระบบที่แสดงว่าผู้พัฒนาไม่มีสิทธิ์แก้ไขระบบ Production โดยตรง"
+        ]
+      },
+      {
+        clause: "A.8.32",
+        title: "Change management",
+        group: "a8",
+        lines: [
+          "• ทะเบียนคำขอเปลี่ยนแปลงระบบสารสนเทศ (Change Request Tickets / CAB Approval Minutes)",
+          "• หลักฐานการทดสอบ การอนุมัติ แผนย้อนกลับ (Rollback Plan) และบันทึกการตรวจสอบหลังการเปลี่ยนแปลง (Post-Implementation Review) รวมถึง Emergency Change Logs"
+        ]
+      },
+      {
+        clause: "A.8.33",
+        title: "Test information",
+        group: "a8",
+        lines: [
+          "• บันทึกคำขออนุมัติใช้ข้อมูลทดสอบและหลักฐานการปกปิด/สังเคราะห์ข้อมูลจริงก่อนนำไปใช้ในสภาพแวดล้อมทดสอบ (Test Data Masking / Synthetic Data Records)",
+          "• บันทึกการลบข้อมูลทดสอบเมื่อเสร็จสิ้นโครงการทดสอบ"
+        ]
+      },
+      {
+        clause: "A.8.34",
+        title: "Protection of information systems during audit testing",
+        group: "a8",
+        lines: [
+          "• แผนและเอกสารขออนุมัติทดสอบระบบเชิงเทคนิคหรือการตรวจประเมินบนระบบใช้งานจริง (Rules of Engagement / Pentest & Audit Authorization Form)",
+          "• บันทึกการจำกัดขอบเขต ช่วงเวลา และบัญชีทดสอบแบบ Read-Only เพื่อไม่ให้กระทบต่อเสถียรภาพระบบปฏิบัติการ"
+        ]
+      }
+    ];
+
+    const TABLE_3_DATA = [
+      // Clauses 4-10 Support Procedures (9 items)
+      {
+        clause: "4.1",
+        title: "Understanding the organization and its context",
+        group: "clauses",
+        lines: [
+          "คู่มือหรือเอกสารแนวทางการวิเคราะห์บริบทองค์กรและผู้มีส่วนได้ส่วนเสีย (Context & Interested Parties Analysis Procedure)"
+        ],
+        reason: "เนื่องจากช่วยให้คณะทำงานมีเกณฑ์วิเคราะห์ปัจจัยภายใน ภายนอก และประเด็น Climate Change รวมถึงกฎหมายที่เปลี่ยนแปลงได้อย่างสม่ำเสมอทุกปี"
+      },
+      {
+        clause: "5.3",
+        title: "Organizational roles, responsibilities and authorities",
+        group: "clauses",
+        lines: [
+          "กฎบัตรคณะกรรมการบริหารความมั่นคงปลอดภัยสารสนเทศ (ISMS Committee Charter / RACI Governance Document)"
+        ],
+        reason: "เนื่องจากช่วยกำหนดอำนาจหน้าที่ ขอบเขตการตัดสินใจ และความเชื่อมโยงระหว่างผู้บริหารระดับสูง CISO DPO และส่วนงานไอทีได้ชัดเจน"
+      },
+      {
+        clause: "6.3",
+        title: "Planning of changes",
+        group: "clauses",
+        lines: [
+          "แนวทางการวางแผนและประเมินผลกระทบเมื่อมีการเปลี่ยนแปลงระบบ ISMS (ISMS Change Planning Guideline)"
+        ],
+        reason: "เนื่องจากป้องกันไม่ให้การปรับโครงสร้างองค์กร โอนย้ายระบบ หรือขยายขอบเขตกระทบต่อความสมบูรณ์ของระบบ ISMS"
+      },
+      {
+        clause: "7.4",
+        title: "Communication",
+        group: "clauses",
+        lines: [
+          "ขั้นตอนปฏิบัติหรือแผนแม่บทการสื่อสารด้านความมั่นคงปลอดภัยสารสนเทศ (ISMS Communication Procedure & Matrix)"
+        ],
+        reason: "เนื่องจากทำให้ผู้เกี่ยวข้องทราบว่าต้องสื่อสารเรื่องใด ช่องทางไหน และเวลาใด ทั้งในภาวะปกติและภาวะวิกฤต"
+      },
+      {
+        clause: "7.5",
+        title: "Documented information",
+        group: "clauses",
+        lines: [
+          "ขั้นตอนปฏิบัติการควบคุมเอกสารและบันทึกสารสนเทศ (Document & Record Control Procedure)"
+        ],
+        reason: "เนื่องจากเป็นการสร้างมาตรฐานเดียวกันทั้งองค์กรในการตั้งรหัสเอกสาร การอนุมัติ การควบคุมเวอร์ชัน และการทำลายเอกสาร"
+      },
+      {
+        clause: "9.1",
+        title: "Monitoring, measurement, analysis and evaluation",
+        group: "clauses",
+        lines: [
+          "คู่มือการตรวจวัดและประเมินผลตัวชี้วัดความมั่นคงปลอดภัยสารสนเทศ (ISMS Metrics & Measurement Procedure)"
+        ],
+        reason: "เนื่องจากช่วยให้การเก็บข้อมูล KPI แต่ละตัวมีสูตรคำนวณ แหล่งข้อมูล และเกณฑ์การแปลผลที่ทำซ้ำได้และตรวจสอบย้อนหลังได้"
+      },
+      {
+        clause: "9.2",
+        title: "Internal audit",
+        group: "clauses",
+        lines: [
+          "ขั้นตอนปฏิบัติการตรวจประเมินภายในระบบ ISMS (Internal Audit Procedure)"
+        ],
+        reason: "เนื่องจากช่วยกำหนดเกณฑ์คัดเลือกผู้ตรวจที่เป็นอิสระ แผนการสุ่มตรวจ และรูปแบบการรายงานผลให้เป็นไปตามมาตรฐานเดียวกัน"
+      },
+      {
+        clause: "9.3",
+        title: "Management review",
+        group: "clauses",
+        lines: [
+          "ขั้นตอนปฏิบัติการประชุมทบทวนฝ่ายบริหาร (Management Review Procedure)"
+        ],
+        reason: "เนื่องจากทำให้มั่นใจว่าข้อมูลนำเข้าทั้งข้อ 9.3.2 a)–g) ถูกจัดเตรียมครบถ้วนและนำไปสู่การตัดสินใจของผู้บริหารจริง"
+      },
+      {
+        clause: "10.2",
+        title: "Nonconformity and corrective action",
+        group: "clauses",
+        lines: [
+          "ขั้นตอนปฏิบัติการจัดการสิ่งที่ไม่เป็นไปตามข้อกำหนดและการแก้ไขป้องกัน (Nonconformity & Corrective Action Procedure)"
+        ],
+        reason: "เนื่องจากช่วยให้ทุกส่วนงานปฏิบัติตามขั้นตอนการหาสาเหตุรากเหง้า (Root Cause) และการทวนสอบผลแก้ไขอย่างเป็นระบบ"
+      },
+      // Annex A.5 Organizational (21 items)
+      {
+        clause: "A.5.3",
+        title: "Segregation of duties",
+        group: "a5",
+        lines: [
+          "แนวทางปฏิบัติการแบ่งแยกหน้าที่ความรับผิดชอบ (Segregation of Duties Guideline / SoD Matrix)"
+        ],
+        reason: "เนื่องจากช่วยลดความเสี่ยงจากการทุจริตหรือความผิดพลาดที่เกิดจากการถือครองสิทธิ์ขัดแย้งกันระหว่างฝ่ายงาน"
+      },
+      {
+        clause: "A.5.7",
+        title: "Threat intelligence",
+        group: "a5",
+        lines: [
+          "ขั้นตอนปฏิบัติการรวบรวมและวิเคราะห์ข่าวกรองภัยคุกคาม (Threat Intelligence Procedure)"
+        ],
+        reason: "เนื่องจากเป็นข้อกำหนดใหม่ในฉบับปี 2022 ที่ต้องกำหนดแหล่งข่าว การคัดกรอง และการกระจายข้อมูลภัยคุกคามให้เป็นระบบ"
+      },
+      {
+        clause: "A.5.8",
+        title: "Information security in project management",
+        group: "a5",
+        lines: [
+          "แนวทางปฏิบัติความมั่นคงปลอดภัยสารสนเทศในการบริหารโครงการ (Information Security in Project Management Guideline)"
+        ],
+        reason: "เนื่องจากทำให้ทุกโครงการจัดหาหรือพัฒนาระบบต้องผ่านจุดตรวจสอบความปลอดภัยตั้งแต่เริ่มวางแผนและเขียน TOR"
+      },
+      {
+        clause: "A.5.9",
+        title: "Inventory of information and other associated assets",
+        group: "a5",
+        lines: [
+          "ขั้นตอนปฏิบัติการบริหารจัดการทรัพย์สินสารสนเทศ (Asset Management Procedure)"
+        ],
+        reason: "เนื่องจากเกี่ยวข้องกับการเบิกจ่าย ขึ้นทะเบียน โอนย้าย และตรวจนับทรัพย์สินร่วมกันระหว่างฝ่ายไอที ฝ่ายพัสดุ และเจ้าของระบบ"
+      },
+      {
+        clause: "A.5.12",
+        title: "Classification of information",
+        group: "a5",
+        lines: [
+          "นโยบายและเกณฑ์การจัดระดับชั้นความลับข้อมูล (Information Classification Policy & Standard)"
+        ],
+        reason: "เนื่องจากบุคลากรทุกส่วนงานต้องใช้เกณฑ์เดียวกันในการแยกแยะความสำคัญของข้อมูลและสอดคล้องกับระเบียบชั้นความลับราชการ/PDPA"
+      },
+      {
+        clause: "A.5.13",
+        title: "Labelling of information",
+        group: "a5",
+        lines: [
+          "คู่มือหรือแนวทางการติดฉลากและกำกับชั้นความลับข้อมูล (Information Labelling Guideline)"
+        ],
+        reason: "เนื่องจากช่วยให้ผู้ใช้งานทราบวิธีการระบุป้ายกำกับบนเอกสาร อีเมล ไฟล์ และสื่อบันทึกข้อมูลได้อย่างถูกต้องสม่ำเสมอ"
+      },
+      {
+        clause: "A.5.14",
+        title: "Information transfer",
+        group: "a5",
+        lines: [
+          "ขั้นตอนปฏิบัติการรับ-ส่งและแลกเปลี่ยนข้อมูลอย่างปลอดภัย (Information Transfer Policy / Procedure)"
+        ],
+        reason: "เนื่องจากองค์กรมีการรับส่งข้อมูลผ่านหลายช่องทาง ทั้งอีเมล API เว็บพอร์ทัล และสื่อกายภาพ จึงต้องมีกฎควบคุมที่ชัดเจน"
+      },
+      {
+        clause: "A.5.15",
+        title: "Access control",
+        group: "a5",
+        lines: [
+          "เอกสารขั้นตอนปฏิบัติการควบคุมการเข้าถึง (Access Control Procedure)"
+        ],
+        reason: "เนื่องจากเป็นขั้นตอนที่ต้องบังคับใช้กับหลายส่วนงาน"
+      },
+      {
+        clause: "A.5.16",
+        title: "Identity management",
+        group: "a5",
+        lines: [
+          "ขั้นตอนปฏิบัติการจัดการวงจรชีวิตบัญชีผู้ใช้งานและตัวตน (Identity Lifecycle Management Procedure)"
+        ],
+        reason: "เนื่องจากต้องประสานงานข้ามฝ่ายระหว่างฝ่ายทรัพยากรบุคคล (HR) ผู้บังคับบัญชา และผู้ดูแลระบบในการสร้าง-ระงับบัญชี"
+      },
+      {
+        clause: "A.5.17",
+        title: "Authentication information",
+        group: "a5",
+        lines: [
+          "มาตรฐานรหัสผ่านและการจัดการข้อมูลพิสูจน์ตัวตน (Password & Authentication Management Standard)"
+        ],
+        reason: "เนื่องจากช่วยกำหนดเกณฑ์ความซับซ้อน อายุรหัสผ่าน และการเก็บรักษา Credential ให้ทุกระบบปฏิบัติตรงกัน"
+      },
+      {
+        clause: "A.5.18",
+        title: "Access rights",
+        group: "a5",
+        lines: [
+          "ขั้นตอนปฏิบัติการขอ อนุมัติ ทบทวน และเพิกถอนสิทธิ์ผู้ใช้งาน (User Access Provisioning & Review Procedure)"
+        ],
+        reason: "เนื่องจากช่วยลดความเสี่ยงจากสิทธิ์ค้างหรือสิทธิ์เกินความจำเป็นเมื่อบุคลากรย้ายงานหรือสิ้นสุดสัญญา"
+      },
+      {
+        clause: "A.5.19",
+        title: "Information security in supplier relationships",
+        group: "a5",
+        lines: [
+          "นโยบายและขั้นตอนการประเมินความมั่นคงปลอดภัยผู้ให้บริการภายนอก (Third-Party / Supplier Security Policy & Procedure)"
+        ],
+        reason: "เนื่องจากใช้เป็นกรอบกำหนดเกณฑ์คัดกรองและประเมินความเสี่ยงคู่ค้าก่อนจัดจ้างร่วมกับฝ่ายจัดซื้อและฝ่ายกฎหมาย"
+      },
+      {
+        clause: "A.5.21",
+        title: "Managing information security in the information and communication technology (ICT) supply chain",
+        group: "a5",
+        lines: [
+          "แนวทางบริหารความเสี่ยงห่วงโซ่อุปทานด้าน ICT (ICT Supply Chain Security Guideline)"
+        ],
+        reason: "เนื่องจากช่วยกำกับความเสี่ยงที่ต่อเนื่องไปยังผู้รับจ้างช่วงและผู้จำหน่ายซอฟต์แวร์/ฮาร์ดแวร์ในระบบสำคัญและระบบ CII"
+      },
+      {
+        clause: "A.5.23",
+        title: "Information security for use of cloud services",
+        group: "a5",
+        lines: [
+          "นโยบายและแนวทางควบคุมความมั่นคงปลอดภัยการใช้งานคลาวด์ (Cloud Security Policy & Governance Guideline)"
+        ],
+        reason: "เนื่องจากเป็นการควบคุมตั้งแต่การเลือกผู้ให้บริการ การแบ่งความรับผิดชอบ การตั้งค่าความปลอดภัย ไปจนถึงแผนย้ายออกจากคลาวด์"
+      },
+      {
+        clause: "A.5.24",
+        title: "Information security incident management planning and preparation",
+        group: "a5",
+        lines: [
+          "แผนและขั้นตอนปฏิบัติการบริหารจัดการเหตุการณ์ความมั่นคงปลอดภัยสารสนเทศ (Incident Management Policy & Plan)"
+        ],
+        reason: "เนื่องจากต้องกำหนดบทบาททีม CSIRT ช่องทางประสานงาน และการซ้อมรับมือเหตุการณ์ล่วงหน้าให้ทุกฝ่ายเข้าใจตรงกัน"
+      },
+      {
+        clause: "A.5.28",
+        title: "Collection of evidence",
+        group: "a5",
+        lines: [
+          "ขั้นตอนปฏิบัติการเก็บรวบรวมและรักษาหลักฐานทางดิจิทัล (Digital Evidence Collection & Chain of Custody Procedure)"
+        ],
+        reason: "เนื่องจากหากเกิดเหตุละเมิดหรือคดีความ หลักฐานต้องถูกเก็บตามหลักนิติวิทยาศาสตร์ดิจิทัลเพื่อไม่ให้เสียความน่าเชื่อถือในชั้นศาล"
+      },
+      {
+        clause: "A.5.29",
+        title: "Information security during disruption",
+        group: "a5",
+        lines: [
+          "แนวทางรักษาความมั่นคงปลอดภัยสารสนเทศในภาวะวิกฤต (Information Security Continuity Procedure)"
+        ],
+        reason: "เนื่องจากในสภาวะฉุกเฉินมักเกิดการลดหย่อนมาตรการควบคุม จึงต้องกำหนดกรอบความปลอดภัยขั้นต่ำที่ต้องคงไว้เสมอ"
+      },
+      {
+        clause: "A.5.30",
+        title: "ICT readiness for business continuity",
+        group: "a5",
+        lines: [
+          "แผนกู้คืนระบบเทคโนโลยีสารสนเทศและแนวทางเตรียมความพร้อม ICT (Disaster Recovery Plan: DRP & ICT Readiness Procedure)"
+        ],
+        reason: "เนื่องจากเป็นการรับประกันว่าระบบสารสนเทศหลักสามารถกู้คืนได้ทันตามเป้าหมาย RTO และ RPO ที่องค์กรและหน่วยงานกำกับกำหนด"
+      },
+      {
+        clause: "A.5.32",
+        title: "Intellectual property rights",
+        group: "a5",
+        lines: [
+          "แนวทางปฏิบัติการคุ้มครองทรัพย์สินทางปัญญาและลิขสิทธิ์ซอฟต์แวร์ (Software Asset & IP Compliance Guideline)"
+        ],
+        reason: "เนื่องจากช่วยป้องกันการละเมิดลิขสิทธิ์ซอฟต์แวร์และกำหนดสิทธิ์ความเป็นเจ้าของผลงานที่พัฒนาภายในหรือว่าจ้าง"
+      },
+      {
+        clause: "A.5.33",
+        title: "Protection of records",
+        group: "a5",
+        lines: [
+          "ขั้นตอนปฏิบัติและตารางกำหนดอายุการจัดเก็บบันทึกข้อมูล (Record Protection & Retention Procedure)"
+        ],
+        reason: "เนื่องจากข้อกำหนดทางกฎหมายแต่ละฉบับ (เช่น พ.ร.บ.คอมพิวเตอร์ 90 วัน, PDPA, กฎหมายบัญชี/งานสารบรรณ) มีระยะเวลาจัดเก็บแตกต่างกัน"
+      },
+      {
+        clause: "A.5.34",
+        title: "Privacy and protection of personal identifiable information (PII)",
+        group: "a5",
+        lines: [
+          "นโยบายและแนวทางปฏิบัติการคุ้มครองข้อมูลส่วนบุคคล (Personal Data Protection Policy & PDPA Operational Guideline)"
+        ],
+        reason: "เนื่องจากกฎหมาย PDPA บังคับใช้กับทุกส่วนงานที่เก็บใช้ข้อมูลบุคลากรและผู้รับบริการ จึงต้องมีแนวทางตอบสนองสิทธิ์ DSAR และเหตุละเมิดที่ชัดเจน"
+      },
+      // Annex A.6 People (5 items)
+      {
+        clause: "A.6.1",
+        title: "Screening",
+        group: "a6",
+        lines: [
+          "ขั้นตอนปฏิบัติการตรวจสอบประวัติก่อนรับเข้าทำงานและผู้รับเหมา (Personnel Background Screening Procedure)"
+        ],
+        reason: "เนื่องจากช่วยให้ฝ่ายทรัพยากรบุคคลและส่วนงานจ้างเหมาสามารถคัดกรองระดับการตรวจประวัติได้เหมาะสมตามระดับความอ่อนไหวของตำแหน่งงาน"
+      },
+      {
+        clause: "A.6.3",
+        title: "Information security awareness, education and training",
+        group: "a6",
+        lines: [
+          "ขั้นตอนปฏิบัติหรือแผนแม่บทการอบรมและสร้างความตระหนักรู้ (Security Awareness & Training Procedure)"
+        ],
+        reason: "เนื่องจากช่วยให้การอบรมพนักงานใหม่และการทบทวนความรู้ประจำปีดำเนินไปอย่างต่อเนื่องและวัดผลได้เป็นมาตรฐาน"
+      },
+      {
+        clause: "A.6.5",
+        title: "Responsibilities after termination or change of employment",
+        group: "a6",
+        lines: [
+          "ขั้นตอนปฏิบัติการพ้นสภาพการจ้างงานและการโยกย้ายตำแหน่ง (Offboarding & Role Transfer Security Procedure)"
+        ],
+        reason: "เนื่องจากเป็นกระบวนการที่ต้องประสานงานเร่งด่วนระหว่าง HR ฝ่ายไอที และฝ่ายอาคารสถานที่เพื่อปิดสิทธิ์และรับคืนทรัพย์สินให้ทันเวลา"
+      },
+      {
+        clause: "A.6.7",
+        title: "Remote working",
+        group: "a6",
+        lines: [
+          "นโยบายและแนวทางปฏิบัติการทำงานนอกสถานที่ (Remote Working / Telework Security Policy)"
+        ],
+        reason: "เนื่องจากสภาพแวดล้อมนอกสำนักงานมีความเสี่ยงสูงกว่าปกติ จึงต้องกำหนดกติกาการใช้เครือข่าย การล็อกอุปกรณ์ และพื้นที่ทำงานที่ชัดเจน"
+      },
+      {
+        clause: "A.6.8",
+        title: "Information security event reporting",
+        group: "a6",
+        lines: [
+          "ขั้นตอนหรือคู่มือการแจ้งเหตุผิดปกติทางความมั่นคงปลอดภัยสารสนเทศสำหรับพนักงาน (Employee Event Reporting Guideline)"
+        ],
+        reason: "เนื่องจากช่วยให้บุคลากรทุกคนทราบช่องทางและลักษณะเหตุการณ์ต้องสงสัยที่ต้องรีบแจ้งเตือนทันทีก่อนลุกลาม"
+      },
+      // Annex A.7 Physical (8 items)
+      {
+        clause: "A.7.1",
+        title: "Physical security perimeters",
+        group: "a7",
+        lines: [
+          "นโยบายและข้อกำหนดการแบ่งเขตพื้นที่ความมั่นคงปลอดภัยทางกายภาพ (Physical & Environmental Security Policy)"
+        ],
+        reason: "เนื่องจากช่วยแบ่งระดับการป้องกันระหว่างพื้นที่สาธารณะ สำนักงาน และห้องศูนย์ข้อมูล/CII ได้อย่างเหมาะสมตามระดับความเสี่ยง"
+      },
+      {
+        clause: "A.7.2",
+        title: "Physical entry",
+        group: "a7",
+        lines: [
+          "ขั้นตอนปฏิบัติการควบคุมการเข้า-ออกพื้นที่หวงห้ามและผู้มาติดต่อ (Physical Access & Visitor Management Procedure)"
+        ],
+        reason: "เนื่องจากต้องใช้ร่วมกันระหว่างฝ่ายอาคารสถานที่ รปภ. และฝ่ายไอทีในการออกบัตรผ่านและควบคุมผู้รับเหมาที่เข้าซ่อมบำรุง"
+      },
+      {
+        clause: "A.7.5",
+        title: "Protecting against physical and environmental threats",
+        group: "a7",
+        lines: [
+          "แผนปฏิบัติการรับมือภัยพิบัติทางกายภาพและสิ่งแวดล้อม (Physical & Environmental Threat Response Procedure)"
+        ],
+        reason: "เนื่องจากเป็นแนวทางป้องกันและตอบโต้เหตุอัคคีภัย น้ำท่วม ไฟฟ้าขัดข้อง รวมถึงความเสี่ยง Climate Change ต่อห้องศูนย์คอมพิวเตอร์"
+      },
+      {
+        clause: "A.7.7",
+        title: "Clear desk and clear screen",
+        group: "a7",
+        lines: [
+          "นโยบายโต๊ะสะอาดและหน้าจอสะอาด (Clear Desk & Clear Screen Policy)"
+        ],
+        reason: "เนื่องจากเป็นการสร้างวินัยร่วมกันของบุคลากรทั้งองค์กรในการเก็บเอกสารลับและล็อกหน้าจอเมื่อไม่อยู่ประจำโต๊ะ"
+      },
+      {
+        clause: "A.7.9",
+        title: "Security of assets off-premises",
+        group: "a7",
+        lines: [
+          "แนวทางปฏิบัติการนำอุปกรณ์และทรัพย์สินออกนอกสถานที่ (Off-Premises Equipment Handling Guideline)"
+        ],
+        reason: "เนื่องจากลดความเสี่ยงจากการสูญหาย โจรกรรม หรือการเข้าถึงข้อมูลบนอุปกรณ์พกพาระหว่างเดินทางและปฏิบัติงานนอกสำนักงาน"
+      },
+      {
+        clause: "A.7.10",
+        title: "Storage media",
+        group: "a7",
+        lines: [
+          "ขั้นตอนปฏิบัติการควบคุมสื่อบันทึกข้อมูลตลอดวงจรการใช้งาน (Removable & Storage Media Handling Procedure)"
+        ],
+        reason: "เนื่องจากสื่อบันทึกข้อมูลขนาดเล็กเสี่ยงต่อการแพร่กระจายมัลแวร์และการรั่วไหลของข้อมูล จึงต้องคุมตั้งแต่จัดหา ขนส่ง จนถึงทำลาย"
+      },
+      {
+        clause: "A.7.13",
+        title: "Equipment maintenance",
+        group: "a7",
+        lines: [
+          "ขั้นตอนปฏิบัติการบำรุงรักษาและส่งซ่อมอุปกรณ์สารสนเทศ (Equipment Maintenance Procedure)"
+        ],
+        reason: "เนื่องจากช่วยควบคุมไม่ให้ช่างภายนอกหรือศูนย์ซ่อมเข้าถึงข้อมูลลับที่ค้างอยู่บนอุปกรณ์ระหว่างการตรวจเช็กและซ่อมบำรุง"
+      },
+      {
+        clause: "A.7.14",
+        title: "Secure disposal or re-use of equipment",
+        group: "a7",
+        lines: [
+          "ขั้นตอนปฏิบัติการล้างข้อมูลและจำหน่ายอุปกรณ์อย่างปลอดภัย (Secure Media Sanitization & Equipment Disposal Procedure)"
+        ],
+        reason: "เนื่องจากต้องประสานงานกับฝ่ายพัสดุ/บัญชีในการจำหน่ายครุภัณฑ์ภาครัฐหรือเอกชนให้มั่นใจว่าข้อมูลลับถูกล้างออกถาวรแล้ว"
+      },
+      // Annex A.8 Technological (23 items)
+      {
+        clause: "A.8.1",
+        title: "User end point devices",
+        group: "a8",
+        lines: [
+          "นโยบายและมาตรฐานความปลอดภัยอุปกรณ์ปลายทาง (Endpoint & Mobile Device Security Policy / BYOD Policy)"
+        ],
+        reason: "เนื่องจากเครื่องคอมพิวเตอร์และอุปกรณ์พกพาของพนักงานเป็นจุดเสี่ยงหลักต่อการโจมตีและข้อมูลรั่วไหล จึงต้องกำหนดค่ามาตรฐานกลาง"
+      },
+      {
+        clause: "A.8.2",
+        title: "Privileged access rights",
+        group: "a8",
+        lines: [
+          "แนวทางปฏิบัติการบริหารจัดการสิทธิ์ระดับผู้ดูแลระบบ (Privileged Access Management Procedure)"
+        ],
+        reason: "เนื่องจากบัญชี Admin สามารถเปลี่ยนแปลงระบบสำคัญและลบหลักฐานได้ จึงต้องแยกขั้นตอนการขอใช้และตรวจสอบเข้มงวดกว่าบัญชีทั่วไป"
+      },
+      {
+        clause: "A.8.6",
+        title: "Capacity management",
+        group: "a8",
+        lines: [
+          "ขั้นตอนปฏิบัติการบริหารจัดการขีดความสามารถและทรัพยากรระบบ (Capacity Management Procedure)"
+        ],
+        reason: "เนื่องจากช่วยให้ทีมดูแลระบบมีเกณฑ์ Threshold และแผนขยายทรัพยากรล่วงหน้าก่อนระบบช้าหรือหยุดให้บริการ"
+      },
+      {
+        clause: "A.8.7",
+        title: "Protection against malware",
+        group: "a8",
+        lines: [
+          "แนวทางปฏิบัติการป้องกันและรับมือมัลแวร์ (Anti-Malware & Ransomware Protection Standard)"
+        ],
+        reason: "เนื่องจากช่วยกำหนดมาตรฐานการติดตั้ง EDR/Antivirus รอบการอัปเดตฐานข้อมูล และขั้นตอนแยกเครื่องติดเชื้อออกจากเครือข่าย"
+      },
+      {
+        clause: "A.8.8",
+        title: "Management of technical vulnerabilities",
+        group: "a8",
+        lines: [
+          "ขั้นตอนปฏิบัติการจัดการช่องโหว่ทางเทคนิคและการอัปเดตแพตช์ (Vulnerability & Patch Management Procedure)"
+        ],
+        reason: "เนื่องจากต้องกำหนด SLA ในการแก้ไขตามระดับความรุนแรง (Critical/High/Medium) และแนวทางบรรเทาความเสี่ยงกรณีระบบยังแพตช์ไม่ได้"
+      },
+      {
+        clause: "A.8.10",
+        title: "Information deletion",
+        group: "a8",
+        lines: [
+          "แนวทางปฏิบัติการลบข้อมูลอิเล็กทรอนิกส์ที่หมดความจำเป็น (Secure Information Deletion Standard)"
+        ],
+        reason: "เนื่องจากป้องกันการเก็บข้อมูลส่วนบุคคลหรือข้อมูลอ่อนไหวเกินจำเป็นตามหลัก Data Minimization และลดภาระความเสี่ยงหากระบบถูกเจาะ"
+      },
+      {
+        clause: "A.8.11",
+        title: "Data masking",
+        group: "a8",
+        lines: [
+          "มาตรฐานการปกปิดและพรางข้อมูลอ่อนไหว (Data Masking & Anonymization Guideline)"
+        ],
+        reason: "เนื่องจากช่วยให้ทีมพัฒนาและเจ้าของระบบเลือกใช้วิธี Masking หรือ Pseudonymization ได้อย่างถูกต้องตามมาตรฐาน PDPA"
+      },
+      {
+        clause: "A.8.12",
+        title: "Data leakage prevention",
+        group: "a8",
+        lines: [
+          "แนวทางปฏิบัติการป้องกันข้อมูลรั่วไหล (Data Leakage Prevention: DLP Procedure)"
+        ],
+        reason: "เนื่องจากต้องกำหนดรายการข้อมูลอ่อนไหว กฎการแจ้งเตือน/บล็อก และขั้นตอนประสานงานเมื่อเกิดเหตุต้องสงสัยส่งออกข้อมูลผิดปกติ"
+      },
+      {
+        clause: "A.8.13",
+        title: "Information backup",
+        group: "a8",
+        lines: [
+          "นโยบายและขั้นตอนปฏิบัติการสำรองและกู้คืนข้อมูล (Backup & Restore Policy / Procedure)"
+        ],
+        reason: "เนื่องจากต้องกำหนดรอบการสำรองข้อมูล (เช่น กฎ 3-2-1/Immutable) ระยะเวลาเก็บรักษา และรอบการทดสอบกู้คืนข้อมูลให้ชัดเจน"
+      },
+      {
+        clause: "A.8.15",
+        title: "Logging",
+        group: "a8",
+        lines: [
+          "มาตรฐานการจัดทำและเก็บรักษาข้อมูลบันทึกจราจรคอมพิวเตอร์ (Logging & Log Retention Standard)"
+        ],
+        reason: "เนื่องจากช่วยระบุประเภท Log ที่ทุกระบบต้องเปิดเก็บ ฟิลด์เวลาที่ต้องตรงกัน และเกณฑ์เก็บขั้นต่ำ 90 วันตาม พ.ร.บ.คอมพิวเตอร์"
+      },
+      {
+        clause: "A.8.16",
+        title: "Monitoring activities",
+        group: "a8",
+        lines: [
+          "ขั้นตอนปฏิบัติการเฝ้าติดตามและวิเคราะห์เหตุผิดปกติ (Security Monitoring & SOC Triage Procedure)"
+        ],
+        reason: "เนื่องจากทำให้การเฝ้าระวังระบบและการตอบสนองต่อการแจ้งเตือนผิดปกติจาก SIEM/Monitoring ดำเนินไปอย่างต่อเนื่อง"
+      },
+      {
+        clause: "A.8.19",
+        title: "Installation of software on operational systems",
+        group: "a8",
+        lines: [
+          "ขั้นตอนปฏิบัติการอนุญาตและติดตั้งซอฟต์แวร์บนระบบปฏิบัติการ (Software Installation & Whitelisting Procedure)"
+        ],
+        reason: "เนื่องจากช่วยป้องกันความเสี่ยงจากการติดตั้งซอฟต์แวร์ไม่พึงประสงค์ มัลแวร์ หรือซอฟต์แวร์ที่กระทบเสถียรภาพระบบหลัก"
+      },
+      {
+        clause: "A.8.20",
+        title: "Networks security",
+        group: "a8",
+        lines: [
+          "นโยบายและมาตรฐานความมั่นคงปลอดภัยเครือข่าย (Network Security Policy & Firewall Management Procedure)"
+        ],
+        reason: "เนื่องจากเป็นการวางกฎเกณฑ์การเปิดพอร์ต การทบทวนกฎไฟร์วอลล์ และการแบ่งโซนเครือข่ายให้ทีมดูแลระบบปฏิบัติตรงกัน"
+      },
+      {
+        clause: "A.8.23",
+        title: "Web filtering",
+        group: "a8",
+        lines: [
+          "นโยบายการคัดกรองการเข้าถึงเว็บไซต์ภายนอก (Web Filtering & Internet Usage Standard)"
+        ],
+        reason: "เนื่องจากช่วยกำหนดหมวดหมู่เว็บไซต์ที่อนุญาตหรือห้ามเข้าถึงและขั้นตอนขอยกเว้นชั่วคราวอย่างโปร่งใส"
+      },
+      {
+        clause: "A.8.24",
+        title: "Use of cryptography",
+        group: "a8",
+        lines: [
+          "นโยบายการใช้การเข้ารหัสและการบริหารจัดการกุญแจ (Cryptographic & Key Management Policy)"
+        ],
+        reason: "เนื่องจากมาตรฐานกำหนดให้มีกฎเกณฑ์การใช้อัลกอริทึมที่ปลอดภัย ความยาวกุญแจ และรอบเปลี่ยนกุญแจเข้ารหัสตลอดอายุการใช้งาน"
+      },
+      {
+        clause: "A.8.25",
+        title: "Secure development life cycle",
+        group: "a8",
+        lines: [
+          "นโยบายและแนวทางพัฒนาซอฟต์แวร์อย่างมั่นคงปลอดภัย (Secure SDLC Policy / Procedure)"
+        ],
+        reason: "เนื่องจากช่วยฝังการตรวจสอบความปลอดภัยตั้งแต่ขั้นตอนออกแบบ เขียนโค้ด ทดสอบ จนถึงนำขึ้นระบบใช้งานจริง"
+      },
+      {
+        clause: "A.8.28",
+        title: "Secure coding",
+        group: "a8",
+        lines: [
+          "มาตรฐานการเขียนโปรแกรมอย่างปลอดภัย (Secure Coding Guidelines อ้างอิง OWASP Top 10)"
+        ],
+        reason: "เนื่องจากช่วยให้นักพัฒนาภายในและผู้รับจ้างพัฒนาภายนอกเขียนโค้ดตามมาตรฐานเดียวกันเพื่อลดช่องโหว่ตั้งแต่ต้นน้ำ"
+      },
+      {
+        clause: "A.8.29",
+        title: "Security testing in development and acceptance",
+        group: "a8",
+        lines: [
+          "ขั้นตอนปฏิบัติการทดสอบความปลอดภัยก่อนตรวจรับระบบ (Security Testing & Acceptance Procedure)"
+        ],
+        reason: "เนื่องจากเป็นการกำหนดเกณฑ์ผ่าน (Pass/Fail Criteria) เช่น ห้ามมีช่องโหว่ระดับ Critical/High ค้างก่อนอนุมัติขึ้น Production"
+      },
+      {
+        clause: "A.8.30",
+        title: "Outsourced development",
+        group: "a8",
+        lines: [
+          "แนวทางกำกับดูแลการว่าจ้างพัฒนาซอฟต์แวร์จากภายนอก (Outsourced Software Development Security Standard)"
+        ],
+        reason: "เนื่องจากต้องควบคุมคุณภาพและความปลอดภัยของซอร์สโค้ดจากผู้รับจ้าง รวมถึงการตรวจรับและส่งมอบสิทธิในโค้ด"
+      },
+      {
+        clause: "A.8.31",
+        title: "Separation of development, test and production environments",
+        group: "a8",
+        lines: [
+          "แนวทางปฏิบัติการแยกสภาพแวดล้อมพัฒนาระบบ ทดสอบ และใช้งานจริง (Environment Separation Guideline)"
+        ],
+        reason: "เนื่องจากป้องกันไม่ให้การทดสอบหรือการพัฒนาไปกระทบต่อข้อมูลจริงและเสถียรภาพของระบบที่ให้บริการประชาชน/ลูกค้า"
+      },
+      {
+        clause: "A.8.32",
+        title: "Change management",
+        group: "a8",
+        lines: [
+          "ขั้นตอนปฏิบัติการบริหารจัดการการเปลี่ยนแปลงระบบสารสนเทศ (IT Change Management Procedure)"
+        ],
+        reason: "เนื่องจากเป็นการควบคุมการเปลี่ยนแปลงระบบที่ต้องผ่านการประเมินผลกระทบ การทดสอบ การอนุมัติ (CAB) และแผนย้อนกลับทุกครั้ง"
+      },
+      {
+        clause: "A.8.33",
+        title: "Test information",
+        group: "a8",
+        lines: [
+          "ขั้นตอนปฏิบัติการคัดเลือกและคุ้มครองข้อมูลทดสอบ (Test Data Management Procedure)"
+        ],
+        reason: "เนื่องจากลดความเสี่ยงการนำข้อมูลจริงหรือข้อมูลส่วนบุคคลไปใช้ในระบบทดสอบโดยไม่ได้ปกปิดหรือได้รับอนุญาต"
+      },
+      {
+        clause: "A.8.34",
+        title: "Protection of information systems during audit testing",
+        group: "a8",
+        lines: [
+          "ขั้นตอนปฏิบัติการคุ้มครองระบบสารสนเทศระหว่างการตรวจประเมินหรือทดสอบเจาะระบบ (Audit & Penetration Testing Protection Procedure)"
+        ],
+        reason: "เนื่องจากป้องกันไม่ให้กิจกรรมการทดสอบเจาะระบบหรือการตรวจประเมินทางเทคนิคทำให้ระบบปฏิบัติการจริงล่มหรือข้อมูลเสียหาย"
+      }
+    ];
+
+    const TABLE_META = {
+      table1: {
+        id: "table1",
+        title: "ตารางที่ 1: รายการเอกสารที่จำเป็น (Documented Information)",
+        slug: "Table1_Documented_Information",
+        headers: ["ลำดับ", "ข้อกำหนด", "หลักฐานที่คิดว่าจำเป็นต้องมี"],
+        headerColor: "#1d4ed8",
+        data: TABLE_1_DATA,
+        tbodyId: "tbody-table-1",
+        badgeId: "badge-table-1",
+        sumCountId: "sum-count-1",
+        sumSubId: "sum-sub-1",
+        sectionId: "sec-table-1",
+        hasReason: false
+      },
+      table2: {
+        id: "table2",
+        title: "ตารางที่ 2: รายการบันทึกที่จำเป็น (Record/Evidence)",
+        slug: "Table2_Records_Evidence",
+        headers: ["ลำดับ", "ข้อกำหนด", "หลักฐานที่คิดว่าจำเป็นต้องมี"],
+        headerColor: "#047857",
+        data: TABLE_2_DATA,
+        tbodyId: "tbody-table-2",
+        badgeId: "badge-table-2",
+        sumCountId: "sum-count-2",
+        sumSubId: "sum-sub-2",
+        sectionId: "sec-table-2",
+        hasReason: false
+      },
+      table3: {
+        id: "table3",
+        title: "ตารางที่ 3: รายการเอกสารที่ควรมีตามแต่ละองค์กร (Optional)",
+        slug: "Table3_Optional_Documents",
+        headers: ["ลำดับ", "ข้อกำหนด", "หลักฐานที่คิดว่าจำเป็นต้องมี", "เหตุผล"],
+        headerColor: "#6d28d9",
+        data: TABLE_3_DATA,
+        tbodyId: "tbody-table-3",
+        badgeId: "badge-table-3",
+        sumCountId: "sum-count-3",
+        sumSubId: "sum-sub-3",
+        sectionId: "sec-table-3",
+        hasReason: true
+      }
+    };
+
+    // Assign stable 1-based sequence numbers within each table
+    Object.values(TABLE_META).forEach((meta) => {
+      meta.data.forEach((item, idx) => {
+        item.no = idx + 1;
+      });
+    });
+
+    // =========================================================================
+    // 1B. ANNEX A (93 CONTROLS) PROCESS & EVIDENCE LINKAGE CATALOG
+    // =========================================================================
+
+    const NEW_CONTROLS_2022 = new Set([
+      "A.5.7", "A.5.23", "A.5.30", "A.7.4",
+      "A.8.9", "A.8.10", "A.8.11", "A.8.12", "A.8.16", "A.8.23", "A.8.28"
+    ]);
+
+    const THEME_TITLES = {
+      a5: "5. Organizational controls",
+      a6: "6. People controls",
+      a7: "7. Physical controls",
+      a8: "8. Technological controls"
+    };
+
+    const PROCESS_CATALOG = [
+      {
+        id: "P1",
+        name: "การกำกับดูแล นโยบาย กฎหมาย และการตรวจประเมิน",
+        nameEn: "Governance, Policy, Legal/PDPA & Independent Review",
+        owner: "คณะกรรมการ ISMS / CISO / DPO / ฝ่ายกฎหมายและตรวจสอบภายใน",
+        workflowDesc: "กำหนดนโยบาย แบ่งบทบาทหน้าที่ ตรวจสอบความสอดคล้องกฎหมาย (PDPA, พ.ร.บ.ไซเบอร์/CII, พ.ร.บ.คอมพิวเตอร์) และตรวจประเมินอิสระ",
+        relatedClauses: [
+          { table: "table1", clause: "5.2", label: "5.2 Policy (ต1)" },
+          { table: "table1", clause: "6.1.3 (d)", label: "6.1.3 (d) SoA (ต1)" },
+          { table: "table1", clause: "7.5", label: "7.5 Documented info (ต1)" },
+          { table: "table2", clause: "9.2", label: "9.2 Internal audit (ต2)" }
+        ],
+        controls: ["A.5.1","A.5.2","A.5.3","A.5.4","A.5.5","A.5.6","A.5.31","A.5.32","A.5.33","A.5.34","A.5.35","A.5.36","A.8.34"]
+      },
+      {
+        id: "P2",
+        name: "การบริหารจัดการทรัพย์สินสารสนเทศและชั้นความลับ",
+        nameEn: "Asset, Classification & Information Lifecycle Management",
+        owner: "เจ้าของทรัพย์สิน (Asset Owners) / ฝ่ายไอที / ฝ่ายพัสดุและสารบรรณ",
+        workflowDesc: "ขึ้นทะเบียนทรัพย์สิน จัดระดับชั้นความลับ ติดฉลาก ควบคุมการรับ-ส่ง ปกปิด/ป้องกันข้อมูลรั่วไหล ลบข้อมูล และจำหน่ายอุปกรณ์อย่างปลอดภัย",
+        relatedClauses: [
+          { table: "table1", clause: "A.5.9", label: "A.5.9 Asset Inventory (ต1)" },
+          { table: "table1", clause: "A.5.10", label: "A.5.10 Acceptable Use (ต1)" },
+          { table: "table2", clause: "8.1", label: "8.1 Operational control (ต2)" }
+        ],
+        controls: ["A.5.9","A.5.10","A.5.11","A.5.12","A.5.13","A.5.14","A.7.10","A.7.14","A.8.10","A.8.11","A.8.12"]
+      },
+      {
+        id: "P3",
+        name: "การควบคุมการเข้าถึงและบริหารจัดการตัวตน",
+        nameEn: "Identity & Access Management (IAM)",
+        owner: "ฝ่ายไอที (System/IAM Admin) / เจ้าของระบบงาน / หัวหน้าส่วนงาน",
+        workflowDesc: "กำหนดกฎการเข้าถึง บริหารวงจรชีวิตบัญชีผู้ใช้ รหัสผ่านและ MFA ทบทวนสิทธิ์ตามรอบเวลา และจำกัดสิทธิ์ระดับสูง/สิทธิ์เข้าถึงข้อมูล",
+        relatedClauses: [
+          { table: "table3", clause: "A.5.15", label: "A.5.15 Access Proc (ต3)" },
+          { table: "table2", clause: "5.3", label: "5.3 Roles & Authorities (ต2)" },
+          { table: "table2", clause: "9.1", label: "9.1 Monitoring KPI (ต2)" }
+        ],
+        controls: ["A.5.15","A.5.16","A.5.17","A.5.18","A.8.2","A.8.3","A.8.5"]
+      },
+      {
+        id: "P4",
+        name: "การบริหารจัดการผู้ให้บริการภายนอกและคลาวด์",
+        nameEn: "Supplier, ICT Supply Chain & Cloud Management",
+        owner: "ฝ่ายจัดซื้อจัดจ้าง / ฝ่ายกฎหมาย / ฝ่ายไอทีและ Cloud Admin",
+        workflowDesc: "คัดกรองความเสี่ยงผู้ให้บริการ ระบุข้อกำหนดความปลอดภัย/DPA/SLA ในสัญญา กำกับห่วงโซ่อุปทาน ICT และควบคุมการใช้บริการคลาวด์",
+        relatedClauses: [
+          { table: "table1", clause: "A.5.20", label: "A.5.20 Supplier Agreements (ต1)" },
+          { table: "table1", clause: "8.1", label: "8.1 Outsourced control (ต1)" },
+          { table: "table2", clause: "4.2", label: "4.2 Interested parties (ต2)" }
+        ],
+        controls: ["A.5.19","A.5.20","A.5.21","A.5.22","A.5.23"]
+      },
+      {
+        id: "P5",
+        name: "การเฝ้าระวังภัยคุกคามและการรับมือเหตุการณ์ไซเบอร์",
+        nameEn: "Threat Intelligence, Logging/SOC & Incident Response",
+        owner: "ทีม SOC / CSIRT / ศูนย์ประสานงานไซเบอร์ (CII) / CISO",
+        workflowDesc: "ติดตามข่าวกรองภัยคุกคาม เก็บ Log 90 วันและเทียบเวลา NTP เฝ้าระวัง SIEM รับแจ้งเหตุ คัดกรอง ตอบโต้ แจ้ง สกมช./สคส. และเก็บหลักฐานดิจิทัล",
+        relatedClauses: [
+          { table: "table1", clause: "A.5.26", label: "A.5.26 Incident Response (ต1)" },
+          { table: "table2", clause: "10.2", label: "10.2 Corrective Action (ต2)" },
+          { table: "table2", clause: "7.4", label: "7.4 Communication (ต2)" }
+        ],
+        controls: ["A.5.7","A.5.24","A.5.25","A.5.26","A.5.27","A.5.28","A.6.8","A.8.15","A.8.16","A.8.17"]
+      },
+      {
+        id: "P6",
+        name: "การบริหารความต่อเนื่องทางธุรกิจและการสำรองกู้คืนระบบ",
+        nameEn: "Business Continuity, ICT Readiness & Backup",
+        owner: "คณะทำงาน BCP/DRP / ฝ่ายโครงสร้างพื้นฐานไอที (Infra/Backup)",
+        workflowDesc: "วางแผนความต่อเนื่องด้านสารสนเทศ เตรียมความพร้อม ICT (BIA/DRP/RTO/RPO) สำรองข้อมูลและทดสอบกู้คืน รวมถึงออกแบบระบบสำรอง HA/Failover",
+        relatedClauses: [
+          { table: "table2", clause: "4.1", label: "4.1 Context & Climate (ต2)" },
+          { table: "table2", clause: "6.1.1", label: "6.1.1 Risks & Opp (ต2)" },
+          { table: "table2", clause: "9.1", label: "9.1 Evaluation (ต2)" }
+        ],
+        controls: ["A.5.29","A.5.30","A.8.13","A.8.14"]
+      },
+      {
+        id: "P7",
+        name: "การบริหารทรัพยากรบุคคลและความตระหนักรู้",
+        nameEn: "People Security, Awareness & NDA Management",
+        owner: "ฝ่ายทรัพยากรบุคคล (HR) / คณะทำงาน ISMS / หัวหน้าส่วนงาน",
+        workflowDesc: "ตรวจประวัติก่อนจ้าง ลงนามเงื่อนไขการจ้างและ NDA อบรมสร้างความตระหนักรู้ กำกับการทำงานนอกสถานที่ บังคับใช้วินัย และจัดการหลังพ้นสภาพ",
+        relatedClauses: [
+          { table: "table1", clause: "A.6.2", label: "A.6.2 Employment Terms (ต1)" },
+          { table: "table1", clause: "A.6.4", label: "A.6.4 Disciplinary (ต1)" },
+          { table: "table1", clause: "A.6.6", label: "A.6.6 NDA (ต1)" },
+          { table: "table2", clause: "7.2", label: "7.2 Competence (ต2)" }
+        ],
+        controls: ["A.6.1","A.6.2","A.6.3","A.6.4","A.6.5","A.6.6","A.6.7"]
+      },
+      {
+        id: "P8",
+        name: "การรักษาความปลอดภัยทางกายภาพและอาคารสถานที่",
+        nameEn: "Physical, Facility & Environmental Security",
+        owner: "ฝ่ายอาคารสถานที่ / ฝ่ายธุรการและ รปภ. / ผู้ดูแลห้อง Data Center",
+        workflowDesc: "กำหนดแนวเขตพื้นที่ปลอดภัย คุมบัตรผ่านเข้า-ออก ติดตั้ง CCTV ป้องกันอัคคีภัย/น้ำรั่ว ดูแล UPS/Gen/สายสัญญาณ โต๊ะสะอาด และซ่อมบำรุงอุปกรณ์",
+        relatedClauses: [
+          { table: "table2", clause: "4.1", label: "4.1 Context & Climate (ต2)" },
+          { table: "table2", clause: "7.1", label: "7.1 Resources (ต2)" },
+          { table: "table2", clause: "8.2", label: "8.2 Risk Assessment (ต2)" }
+        ],
+        controls: ["A.7.1","A.7.2","A.7.3","A.7.4","A.7.5","A.7.6","A.7.7","A.7.8","A.7.9","A.7.11","A.7.12","A.7.13"]
+      },
+      {
+        id: "P9",
+        name: "การปฏิบัติการโครงสร้างพื้นฐาน เครือข่าย และอุปกรณ์ปลายทาง",
+        nameEn: "IT Operations, Infrastructure, Network & Endpoint Security",
+        owner: "ฝ่ายปฏิบัติการไอที (IT Ops / Network / System / Security Engineer)",
+        workflowDesc: "ปฏิบัติการตาม SOP/Runbook คุมอุปกรณ์ปลายทาง จัดการ Capacity มัลแวร์ ช่องโหว่/Patch ตั้งค่า Hardening เครือข่าย/โซน/Web Filter และเข้ารหัส",
+        relatedClauses: [
+          { table: "table1", clause: "A.5.37", label: "A.5.37 Operating SOP (ต1)" },
+          { table: "table1", clause: "A.8.9", label: "A.8.9 Config Baseline (ต1)" },
+          { table: "table2", clause: "8.3", label: "8.3 Risk Treatment (ต2)" }
+        ],
+        controls: ["A.5.37","A.8.1","A.8.6","A.8.7","A.8.8","A.8.9","A.8.18","A.8.19","A.8.20","A.8.21","A.8.22","A.8.23","A.8.24"]
+      },
+      {
+        id: "P10",
+        name: "การบริหารโครงการ การพัฒนาซอฟต์แวร์ และการเปลี่ยนแปลงระบบ",
+        nameEn: "Project Security, Secure SDLC & Change Management",
+        owner: "ทีมพัฒนาระบบ (DevSecOps) / PM / คณะกรรมการ CAB",
+        workflowDesc: "บูรณาการความปลอดภัยในโครงการ คุม Source Code ออกแบบสถาปัตยกรรมปลอดภัย เขียนโค้ดและทดสอบก่อนตรวจรับ แยก Dev/Test/Prod และคุม Change",
+        relatedClauses: [
+          { table: "table1", clause: "A.8.27", label: "A.8.27 Secure Arch (ต1)" },
+          { table: "table2", clause: "6.3", label: "6.3 Planning of changes (ต2)" },
+          { table: "table2", clause: "8.1", label: "8.1 Planned changes (ต2)" }
+        ],
+        controls: ["A.5.8","A.8.4","A.8.25","A.8.26","A.8.27","A.8.28","A.8.29","A.8.30","A.8.31","A.8.32","A.8.33"]
+      }
+    ];
+
+    const TABLE_1_BY_CLAUSE = new Map(TABLE_1_DATA.map((r) => [r.clause, r]));
+    const TABLE_2_BY_CLAUSE = new Map(TABLE_2_DATA.map((r) => [r.clause, r]));
+    const TABLE_3_BY_CLAUSE = new Map(TABLE_3_DATA.map((r) => [r.clause, r]));
+
+    const PROCESS_BY_CONTROL = new Map();
+    const PROCESS_BY_ID = new Map();
+    PROCESS_CATALOG.forEach((proc) => {
+      PROCESS_BY_ID.set(proc.id, proc);
+      proc.controls.forEach((ctrlId) => {
+        PROCESS_BY_CONTROL.set(ctrlId, proc);
+      });
+    });
+
+    const ANNEX_A_CONTROLS = TABLE_2_DATA
+      .filter((row) => row.clause.startsWith("A."))
+      .map((t2Row, idx) => {
+        const clause = t2Row.clause;
+        const proc = PROCESS_BY_CONTROL.get(clause);
+        return {
+          no: idx + 1,
+          clause,
+          shortCode: clause.replace(/^A\./, ""),
+          title: t2Row.title,
+          group: t2Row.group,
+          themeTitle: THEME_TITLES[t2Row.group] || "",
+          isNew2022: NEW_CONTROLS_2022.has(clause),
+          processId: proc ? proc.id : "",
+          processName: proc ? proc.name : "",
+          processEn: proc ? proc.nameEn : "",
+          owner: proc ? proc.owner : "",
+          workflowDesc: proc ? proc.workflowDesc : "",
+          relatedClauses: proc ? proc.relatedClauses : [],
+          t1: TABLE_1_BY_CLAUSE.get(clause) || null,
+          t2: t2Row,
+          t3: TABLE_3_BY_CLAUSE.get(clause) || null
+        };
+      });
+
+    const ANNEX_BY_CLAUSE = new Map(ANNEX_A_CONTROLS.map((c) => [c.clause, c]));
+
+    const ANNEX_MAP_META = {
+      id: "annexMap",
+      title: "ตารางเชื่อมโยง Annex A (2022) — กระบวนงาน และหลักฐานที่คิดว่าจำเป็นต้องมี",
+      slug: "AnnexA_Process_Evidence_Map",
+      headers: [
+        "ลำดับ",
+        "ข้อกำหนด Annex A (2022)",
+        "กระบวนงานและผู้รับผิดชอบ",
+        "หลักฐานที่คิดว่าจำเป็นต้องมี",
+        "ตารางที่เชื่อมโยง"
+      ],
+      headerColor: "#b45309",
+      colsCount: 5
+    };
+
+    // =========================================================================
+    // 2. APPLICATION STATE & FILTERING
+    // =========================================================================
+
+    const state = {
+      view: "all",
+      group: "all",
+      query: "",
+      process: "all",
+      newOnly: false,
+      selectedControl: null
+    };
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function escapeRegExp(str) {
+      return String(str).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    }
+
+    function highlightHtml(text, query) {
+      const safeText = escapeHtml(text);
+      if (!query) return safeText;
+      const pattern = new RegExp("(" + escapeRegExp(escapeHtml(query)) + ")", "gi");
+      return safeText.replace(pattern, "<mark>$1</mark>");
+    }
+
+    function getFilteredRows(tableId) {
+      const meta = TABLE_META[tableId];
+      const q = state.query.trim().toLowerCase();
+      return meta.data.filter((item) => {
+        if (state.group !== "all" && item.group !== state.group) {
+          return false;
+        }
+        if (!q) return true;
+        const haystack = [
+          item.clause,
+          item.title,
+          item.lines.join("\n"),
+          item.reason || ""
+        ].join(" ").toLowerCase();
+        return haystack.includes(q);
+      });
+    }
+
+    function isFilterActive() {
+      return state.group !== "all" || state.query.trim() !== "";
+    }
+
+    function isAnnexMapFilterActive() {
+      return (
+        state.group !== "all" ||
+        state.query.trim() !== "" ||
+        state.process !== "all" ||
+        state.newOnly
+      );
+    }
+
+    function getFilteredAnnexControls() {
+      const q = state.query.trim().toLowerCase();
+      return ANNEX_A_CONTROLS.filter((ctrl) => {
+        if (state.group !== "all" && ctrl.group !== state.group) {
+          return false;
+        }
+        if (state.process !== "all" && ctrl.processId !== state.process) {
+          return false;
+        }
+        if (state.newOnly && !ctrl.isNew2022) {
+          return false;
+        }
+        if (!q) return true;
+        const haystack = [
+          ctrl.clause,
+          ctrl.shortCode,
+          ctrl.title,
+          ctrl.processId,
+          ctrl.processName,
+          ctrl.processEn,
+          ctrl.owner,
+          ctrl.workflowDesc,
+          ctrl.t1 ? ctrl.t1.lines.join(" ") : "",
+          ctrl.t2 ? ctrl.t2.lines.join(" ") : "",
+          ctrl.t3 ? ctrl.t3.lines.join(" ") + " " + (ctrl.t3.reason || "") : ""
+        ].join(" ").toLowerCase();
+        return haystack.includes(q);
+      });
+    }
+
+    // =========================================================================
+    // 3. RENDERING
+    // =========================================================================
+
+    function renderTable(meta) {
+      const tbody = document.getElementById(meta.tbodyId);
+      const badge = document.getElementById(meta.badgeId);
+      const sumCount = document.getElementById(meta.sumCountId);
+      const sumSub = document.getElementById(meta.sumSubId);
+      const rows = getFilteredRows(meta.id);
+      const total = meta.data.length;
+      const q = state.query.trim();
+
+      if (isFilterActive()) {
+        badge.textContent = `แสดง ${rows.length} / ${total} รายการ`;
+        sumCount.textContent = String(rows.length);
+        sumSub.textContent = `กรองอยู่ ${rows.length} จาก ${total} รายการ`;
+      } else {
+        badge.textContent = `${total} รายการ`;
+        sumCount.textContent = String(total);
+        sumSub.textContent = `แสดงทั้งหมด ${total} รายการ`;
+      }
+
+      if (rows.length === 0) {
+        const colSpan = meta.hasReason ? 4 : 3;
+        tbody.innerHTML = `
+          <tr>
+            <td colspan="${colSpan}">
+              <div class="empty-state">
+                <strong>ไม่พบรายการที่ตรงกับเงื่อนไขการค้นหา</strong>
+                ลองเปลี่ยนคำค้นหาหรือกดเลือกหมวดข้อกำหนด "ทั้งหมด" เพื่อดูรายการทั้งหมดในตารางนี้
+              </div>
+            </td>
+          </tr>
+        `;
+        return rows.length;
+      }
+
+      const htmlParts = rows.map((item) => {
+        const evidenceHtml = item.lines
+          .map((line) => `<p class="evidence-line">${highlightHtml(line, q)}</p>`)
+          .join("");
+
+        const reasonTd = meta.hasReason
+          ? `<td class="reason-text">${highlightHtml(item.reason || "", q)}</td>`
+          : "";
+
+        const annexLinkBtn = item.clause.startsWith("A.")
+          ? `<button type="button" class="mini-link-btn" data-open-control="${escapeHtml(item.clause)}">🗺️ แผนผัง &amp; กระบวนงาน</button>`
+          : "";
+
+        return `
+          <tr id="row-${meta.id}-${escapeHtml(item.clause)}">
+            <td class="cell-no">${item.no}</td>
+            <td>
+              <span class="clause-id">${highlightHtml(item.clause, q)}</span>
+              <span class="clause-title">${highlightHtml(item.title, q)}</span>
+              ${annexLinkBtn}
+            </td>
+            <td><div class="evidence-block">${evidenceHtml}</div></td>
+            ${reasonTd}
+          </tr>
+        `;
+      });
+
+      tbody.innerHTML = htmlParts.join("");
+      return rows.length;
+    }
+
+    function buildPosterGroupHtml(groupKey, headerTitle, matchingSet, extraHeaderClass = "") {
+      const items = ANNEX_A_CONTROLS.filter((c) => c.group === groupKey);
+      const q = state.query.trim();
+      const rowsHtml = items.map((ctrl) => {
+        const isMatched = matchingSet.has(ctrl.clause);
+        const isSelected = state.selectedControl === ctrl.clause;
+        const classes = [
+          "map-control-item",
+          ctrl.isNew2022 ? "is-new-2022" : "",
+          isSelected ? "is-selected" : "",
+          !isMatched ? "dimmed" : ""
+        ].filter(Boolean).join(" ");
+
+        const chips = [
+          ctrl.t1 ? `<span class="mini-chip c1" title="มีในตารางที่ 1 (เอกสารจำเป็น)">ต1</span>` : "",
+          ctrl.t2 ? `<span class="mini-chip c2" title="มีในตารางที่ 2 (บันทึก/หลักฐาน)">ต2</span>` : "",
+          ctrl.t3 ? `<span class="mini-chip c3" title="มีในตารางที่ 3 (เอกสารควรมี)">ต3</span>` : "",
+          ctrl.isNew2022 ? `<span class="new-tag">*New</span>` : ""
+        ].filter(Boolean).join("");
+
+        return `
+          <button
+            type="button"
+            id="poster-item-${escapeHtml(ctrl.clause)}"
+            class="${classes}"
+            data-open-control="${escapeHtml(ctrl.clause)}"
+            title="${escapeHtml(ctrl.clause + " " + ctrl.title + " — กระบวนงาน: " + ctrl.processName)}"
+          >
+            <span class="map-control-main">
+              <span class="map-control-code">${highlightHtml(ctrl.shortCode + ".", q)}</span>
+              <span class="map-control-title">${highlightHtml(ctrl.title, q)}</span>
+            </span>
+            <span class="map-control-badges">${chips}</span>
+          </button>
+        `;
+      }).join("");
+
+      return `
+        <div class="poster-group-header ${extraHeaderClass}">${escapeHtml(headerTitle)}</div>
+        <div class="poster-list">${rowsHtml}</div>
+      `;
+    }
+
+    function buildConsolidatedEvidenceText(ctrl) {
+      const blocks = [];
+      if (ctrl.t1) {
+        blocks.push("[ตารางที่ 1 เอกสารจำเป็น]\n" + ctrl.t1.lines.join("\n"));
+      }
+      if (ctrl.t2) {
+        blocks.push("[ตารางที่ 2 บันทึก/หลักฐาน]\n" + ctrl.t2.lines.join("\n"));
+      }
+      if (ctrl.t3) {
+        blocks.push("[ตารางที่ 3 เอกสารควรมี]\n" + ctrl.t3.lines.join("\n") + (ctrl.t3.reason ? `\n(${ctrl.t3.reason})` : ""));
+      }
+      return blocks.join("\n\n");
+    }
+
+    function buildConsolidatedEvidenceHtml(ctrl, q) {
+      const blocks = [];
+      if (ctrl.t1) {
+        const linesHtml = ctrl.t1.lines.map((l) => `<p class="evidence-line">${highlightHtml(l, q)}</p>`).join("");
+        blocks.push(`<span class="evidence-group-label egl-1">ตารางที่ 1: เอกสารจำเป็น</span>${linesHtml}`);
+      }
+      if (ctrl.t2) {
+        const linesHtml = ctrl.t2.lines.map((l) => `<p class="evidence-line">${highlightHtml(l, q)}</p>`).join("");
+        blocks.push(`<span class="evidence-group-label egl-2">ตารางที่ 2: บันทึก/หลักฐาน</span>${linesHtml}`);
+      }
+      if (ctrl.t3) {
+        const linesHtml = ctrl.t3.lines.map((l) => `<p class="evidence-line">${highlightHtml(l, q)}</p>`).join("");
+        blocks.push(`<span class="evidence-group-label egl-3">ตารางที่ 3: เอกสารควรมี (Optional)</span>${linesHtml}`);
+      }
+      return `<div class="evidence-block">${blocks.join("")}</div>`;
+    }
+
+    function renderAnnexMap() {
+      const filtered = getFilteredAnnexControls();
+      const matchingSet = new Set(filtered.map((c) => c.clause));
+      const q = state.query.trim();
+
+      // Update counters on Tab 4 & Summary Card 4
+      const mapBadge = document.getElementById("badge-annex-map");
+      const table4Badge = document.getElementById("badge-table-4");
+      const sumCount4 = document.getElementById("sum-count-4");
+      const sumSub4 = document.getElementById("sum-sub-4");
+
+      if (isAnnexMapFilterActive()) {
+        mapBadge.textContent = `แสดง ${filtered.length} / 93 ข้อ`;
+        table4Badge.textContent = `แสดง ${filtered.length} / 93 รายการ`;
+        sumCount4.textContent = String(filtered.length);
+        sumSub4.textContent = `กรองอยู่ ${filtered.length} จาก 93 ข้อ`;
+      } else {
+        mapBadge.textContent = "93 ข้อ (11 ข้อใหม่ปี 2022)";
+        table4Badge.textContent = "93 รายการ";
+        sumCount4.textContent = "93";
+        sumSub4.textContent = "แสดงทั้งหมด 93 ข้อ (11 ข้อใหม่ปี 2022)";
+      }
+
+      // Update owner readout & New-only toggle state
+      const ownerReadout = document.getElementById("processOwnerReadout");
+      if (state.process !== "all" && PROCESS_BY_ID.has(state.process)) {
+        const proc = PROCESS_BY_ID.get(state.process);
+        ownerReadout.textContent = `ผู้รับผิดชอบ: ${proc.owner}`;
+        ownerReadout.classList.add("visible");
+      } else {
+        ownerReadout.textContent = "";
+        ownerReadout.classList.remove("visible");
+      }
+
+      const newToggleBtn = document.getElementById("toggleNewOnlyBtn");
+      newToggleBtn.classList.toggle("active", state.newOnly);
+      newToggleBtn.setAttribute("aria-pressed", String(state.newOnly));
+
+      // Render 3-Column Visual Poster matching the reference diagram
+      const posterGrid = document.getElementById("annexPosterGrid");
+      const col1 = `<div class="poster-col">${buildPosterGroupHtml("a5", "5. Organizational controls", matchingSet)}</div>`;
+      const col2 = `<div class="poster-col"><div class="poster-col-stack">${buildPosterGroupHtml("a6", "6. People controls", matchingSet)}${buildPosterGroupHtml("a7", "7. Physical controls", matchingSet, "sub-divider")}</div></div>`;
+      const col3 = `<div class="poster-col">${buildPosterGroupHtml("a8", "8. Technological controls", matchingSet)}</div>`;
+      posterGrid.innerHTML = col1 + col2 + col3;
+
+      // Render Linked Traceability Table (#table-4)
+      const tbody4 = document.getElementById("tbody-table-4");
+      if (filtered.length === 0) {
+        tbody4.innerHTML = `
+          <tr>
+            <td colspan="5">
+              <div class="empty-state">
+                <strong>ไม่พบข้อกำหนด Annex A ที่ตรงกับตัวกรองปัจจุบัน</strong>
+                ลองกด "ล้างตัวกรองแผนผัง" หรือเปลี่ยนหมวดข้อกำหนดเป็น "ทั้งหมด" เพื่อแสดงครบทั้ง 93 Controls
+              </div>
+            </td>
+          </tr>
+        `;
+        return filtered.length;
+      }
+
+      const rowsHtml = filtered.map((ctrl) => {
+        const newBadge = ctrl.isNew2022 ? ` <span class="new-tag">*New 2022</span>` : "";
+        const jumpButtons = [
+          ctrl.t1 ? `<button type="button" class="jump-pill j1" data-jump-table="table1" data-jump-clause="${escapeHtml(ctrl.clause)}">ตาราง 1 →</button>` : "",
+          ctrl.t2 ? `<button type="button" class="jump-pill j2" data-jump-table="table2" data-jump-clause="${escapeHtml(ctrl.clause)}">ตาราง 2 →</button>` : "",
+          ctrl.t3 ? `<button type="button" class="jump-pill j3" data-jump-table="table3" data-jump-clause="${escapeHtml(ctrl.clause)}">ตาราง 3 →</button>` : "",
+          `<button type="button" class="jump-pill j-map" data-open-control="${escapeHtml(ctrl.clause)}">🔍 รายละเอียด</button>`
+        ].filter(Boolean).join("");
+
+        return `
+          <tr id="row-annexMap-${escapeHtml(ctrl.clause)}">
+            <td class="cell-no">${ctrl.no}</td>
+            <td>
+              <span class="clause-id">${highlightHtml(ctrl.clause, q)}</span>${newBadge}
+              <span class="clause-title">${highlightHtml(ctrl.title, q)}</span>
+            </td>
+            <td>
+              <span class="process-pill">${highlightHtml(ctrl.processId, q)}</span>
+              <div class="process-name">${highlightHtml(ctrl.processName, q)}</div>
+              <div class="process-owner"><strong>ผู้รับผิดชอบ:</strong> ${highlightHtml(ctrl.owner, q)}</div>
+            </td>
+            <td>${buildConsolidatedEvidenceHtml(ctrl, q)}</td>
+            <td><div class="jump-stack">${jumpButtons}</div></td>
+          </tr>
+        `;
+      }).join("");
+
+      tbody4.innerHTML = rowsHtml;
+      return filtered.length;
+    }
+
+    function renderAll() {
+      let totalShown = 0;
+      let totalAll = 0;
+
+      Object.values(TABLE_META).forEach((meta) => {
+        const shown = renderTable(meta);
+        totalShown += shown;
+        totalAll += meta.data.length;
+
+        const sectionEl = document.getElementById(meta.sectionId);
+        const shouldHide = state.view === "annexMap" || (state.view !== "all" && state.view !== meta.id);
+        sectionEl.classList.toggle("hidden-view", shouldHide);
+      });
+
+      const annexShown = renderAnnexMap();
+      const annexSectionEl = document.getElementById("sec-annex-map");
+      annexSectionEl.classList.toggle("hidden-view", state.view !== "annexMap");
+
+      const statusEl = document.getElementById("filterStatus");
+      if (state.view === "annexMap") {
+        if (isAnnexMapFilterActive()) {
+          statusEl.innerHTML = `แสดงแผนผัง Annex A <strong>${annexShown}</strong> จาก 93 ข้อ`;
+        } else {
+          statusEl.innerHTML = `แสดงแผนผัง Annex A ครบทั้ง <strong>93</strong> ข้อ (11 ข้อใหม่ปี 2022)`;
+        }
+      } else if (isFilterActive()) {
+        statusEl.innerHTML = `พบทั้งหมด <strong>${totalShown}</strong> จาก ${totalAll} รายการ`;
+      } else {
+        statusEl.innerHTML = `แสดงครบทั้งหมด <strong>${totalAll}</strong> รายการ`;
+      }
+    }
+
+    // =========================================================================
+    // 4. BIDIRECTIONAL LINKAGE & INTERACTIVE CONTROL DETAIL DRAWER
+    // =========================================================================
+
+    function jumpToClauseRow(tableId, clause) {
+      closeControlDrawer();
+
+      // Clear active filters if they would hide the destination row
+      const targetMeta = TABLE_META[tableId];
+      const targetItem = targetMeta ? targetMeta.data.find((r) => r.clause === clause) : null;
+      if (targetItem) {
+        if (state.group !== "all" && targetItem.group !== state.group) {
+          state.group = "all";
+          document.querySelectorAll(".pill-btn").forEach((btn) => {
+            btn.classList.toggle("active", btn.dataset.group === "all");
+          });
+        }
+        if (state.query.trim() !== "") {
+          const hay = [targetItem.clause, targetItem.title, targetItem.lines.join("\n"), targetItem.reason || ""].join(" ").toLowerCase();
+          if (!hay.includes(state.query.trim().toLowerCase())) {
+            state.query = "";
+            const searchInput = document.getElementById("searchInput");
+            const clearBtn = document.getElementById("clearSearchBtn");
+            searchInput.value = "";
+            clearBtn.classList.remove("visible");
+          }
+        }
+      }
+
+      setActiveView(tableId);
+
+      requestAnimationFrame(() => {
+        const rowEl = document.getElementById(`row-${tableId}-${clause}`);
+        if (rowEl) {
+          rowEl.classList.remove("row-flash");
+          void rowEl.offsetWidth;
+          rowEl.classList.add("row-flash");
+          rowEl.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+      });
+    }
+
+    function focusControlInMap(clause) {
+      const ctrl = ANNEX_BY_CLAUSE.get(clause);
+      if (!ctrl) return;
+      closeControlDrawer();
+
+      // Reset conflicting filters if needed
+      if (state.group !== "all" && ctrl.group !== state.group) {
+        state.group = "all";
+        document.querySelectorAll(".pill-btn").forEach((btn) => {
+          btn.classList.toggle("active", btn.dataset.group === "all");
+        });
+      }
+      if (state.process !== "all" && ctrl.processId !== state.process) {
+        state.process = "all";
+        document.getElementById("processFilterSelect").value = "all";
+      }
+      if (state.newOnly && !ctrl.isNew2022) {
+        state.newOnly = false;
+      }
+
+      state.selectedControl = clause;
+      setActiveView("annexMap");
+
+      requestAnimationFrame(() => {
+        const posterEl = document.getElementById(`poster-item-${clause}`);
+        if (posterEl) {
+          posterEl.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+      });
+    }
+
+    function renderDrawerContent(ctrl) {
+      const kickerRow = document.getElementById("drawerKickerRow");
+      const titleEl = document.getElementById("drawerTitle");
+      const bodyEl = document.getElementById("drawerBody");
+
+      const badges = [
+        `<span class="drawer-code-badge">${escapeHtml(ctrl.clause)}</span>`,
+        `<span class="drawer-theme-badge">${escapeHtml(ctrl.themeTitle)}</span>`,
+        ctrl.isNew2022 ? `<span class="new-tag">*New control, 2022</span>` : ""
+      ].filter(Boolean).join("");
+
+      kickerRow.innerHTML = badges;
+      titleEl.textContent = ctrl.title;
+
+      const relatedChips = ctrl.relatedClauses.map((rel) => {
+        const cls = rel.table === "table1" ? "j1" : rel.table === "table2" ? "j2" : "j3";
+        return `<button type="button" class="jump-pill ${cls}" data-jump-table="${escapeHtml(rel.table)}" data-jump-clause="${escapeHtml(rel.clause)}">${escapeHtml(rel.label)} →</button>`;
+      }).join("");
+
+      const procCard = `
+        <div class="drawer-card card-proc">
+          <div class="drawer-card-head">
+            <h4 class="drawer-card-title">กระบวนงานที่เชื่อมโยง: ${escapeHtml(ctrl.processId)} — ${escapeHtml(ctrl.processName)}</h4>
+            <button type="button" class="jump-pill j-map" data-focus-map="${escapeHtml(ctrl.clause)}">🗺️ ดูบนแผนผัง</button>
+          </div>
+          <div style="font-size:13.5px;color:var(--text-secondary);margin-bottom:6px;">
+            <strong>ผู้รับผิดชอบหลัก:</strong> ${escapeHtml(ctrl.owner)}
+          </div>
+          <div style="font-size:13.5px;color:var(--text-primary);line-height:1.55;">
+            <strong>ภาพรวมกระบวนการ:</strong> ${escapeHtml(ctrl.workflowDesc)}
+          </div>
+          <div class="drawer-clause-chips">
+            <span style="font-size:12.5px;color:var(--text-muted);font-weight:600;align-self:center;">ข้อกำหนด Clauses 4–10 ที่เกี่ยวข้อง:</span>
+            ${relatedChips}
+          </div>
+        </div>
+      `;
+
+      const t1Card = ctrl.t1
+        ? `
+          <div class="drawer-card">
+            <div class="drawer-card-head">
+              <h4 class="drawer-card-title">ตารางที่ 1: เอกสารที่จำเป็น (Documented Information)</h4>
+              <button type="button" class="jump-pill j1" data-jump-table="table1" data-jump-clause="${escapeHtml(ctrl.clause)}">ไปยังตารางที่ 1 →</button>
+            </div>
+            <div class="evidence-block">${ctrl.t1.lines.map((l) => `<p class="evidence-line">${escapeHtml(l)}</p>`).join("")}</div>
+          </div>
+        `
+        : `
+          <div class="drawer-card" style="background:var(--bg-subtle);">
+            <div class="drawer-card-head">
+              <h4 class="drawer-card-title">ตารางที่ 1: เอกสารที่จำเป็น (Documented Information)</h4>
+            </div>
+            <div style="font-size:13.5px;color:var(--text-muted);">ข้อกำหนดนี้ไม่ได้บังคับจัดทำเป็น Documented Information เฉพาะแยกในตารางที่ 1 (อ้างอิงนโยบายหลักและบันทึกปฏิบัติงานในตารางที่ 2 / เอกสารเสริมตารางที่ 3)</div>
+          </div>
+        `;
+
+      const t2Card = `
+        <div class="drawer-card">
+          <div class="drawer-card-head">
+            <h4 class="drawer-card-title">ตารางที่ 2: บันทึกและหลักฐานที่จำเป็น (Record/Evidence)</h4>
+            <button type="button" class="jump-pill j2" data-jump-table="table2" data-jump-clause="${escapeHtml(ctrl.clause)}">ไปยังตารางที่ 2 →</button>
+          </div>
+          <div class="evidence-block">${ctrl.t2.lines.map((l) => `<p class="evidence-line">${escapeHtml(l)}</p>`).join("")}</div>
+        </div>
+      `;
+
+      const t3Card = ctrl.t3
+        ? `
+          <div class="drawer-card">
+            <div class="drawer-card-head">
+              <h4 class="drawer-card-title">ตารางที่ 3: เอกสารเสริมที่ควรมี (Optional)</h4>
+              <button type="button" class="jump-pill j3" data-jump-table="table3" data-jump-clause="${escapeHtml(ctrl.clause)}">ไปยังตารางที่ 3 →</button>
+            </div>
+            <div class="evidence-block">${ctrl.t3.lines.map((l) => `<p class="evidence-line">${escapeHtml(l)}</p>`).join("")}</div>
+            <div style="margin-top:8px;padding-top:8px;border-top:1px dashed var(--border-default);font-size:13.5px;color:var(--text-secondary);">
+              <strong>เหตุผล:</strong> ${escapeHtml(ctrl.t3.reason || "")}
+            </div>
+          </div>
+        `
+        : "";
+
+      bodyEl.innerHTML = procCard + t1Card + t2Card + t3Card;
+      bodyEl.scrollTop = 0;
+
+      // Update Prev/Next availability
+      const navList = getFilteredAnnexControls();
+      const listToUse = navList.some((c) => c.clause === ctrl.clause) ? navList : ANNEX_A_CONTROLS;
+      const idx = listToUse.findIndex((c) => c.clause === ctrl.clause);
+      document.getElementById("drawerPrevBtn").disabled = idx <= 0;
+      document.getElementById("drawerNextBtn").disabled = idx < 0 || idx >= listToUse.length - 1;
+    }
+
+    function openControlDrawer(clause) {
+      const ctrl = ANNEX_BY_CLAUSE.get(clause);
+      if (!ctrl) return;
+      state.selectedControl = clause;
+      renderDrawerContent(ctrl);
+
+      document.getElementById("drawerBackdrop").classList.add("open");
+      document.getElementById("drawerBackdrop").setAttribute("aria-hidden", "false");
+      document.getElementById("controlDetailDrawer").classList.add("open");
+      document.getElementById("controlDetailDrawer").setAttribute("aria-hidden", "false");
+
+      // Refresh selected highlight on poster if visible
+      document.querySelectorAll(".map-control-item.is-selected").forEach((el) => el.classList.remove("is-selected"));
+      const posterBtn = document.getElementById(`poster-item-${clause}`);
+      if (posterBtn) posterBtn.classList.add("is-selected");
+    }
+
+    function closeControlDrawer() {
+      document.getElementById("drawerBackdrop").classList.remove("open");
+      document.getElementById("drawerBackdrop").setAttribute("aria-hidden", "true");
+      document.getElementById("controlDetailDrawer").classList.remove("open");
+      document.getElementById("controlDetailDrawer").setAttribute("aria-hidden", "true");
+    }
+
+    function stepControlDrawer(delta) {
+      if (!state.selectedControl) return;
+      const navList = getFilteredAnnexControls();
+      const listToUse = navList.some((c) => c.clause === state.selectedControl) ? navList : ANNEX_A_CONTROLS;
+      const idx = listToUse.findIndex((c) => c.clause === state.selectedControl);
+      const next = listToUse[idx + delta];
+      if (next) openControlDrawer(next.clause);
+    }
+
+    async function handleCopySingleControl() {
+      const ctrl = ANNEX_BY_CLAUSE.get(state.selectedControl);
+      if (!ctrl) return;
+      const section = buildAnnexMapExportSection([ctrl]);
+      const html = buildClipboardHTML([section]);
+      const tsv = buildTSV([section]);
+      const ok = await copyRichAndPlain(html, tsv);
+      if (ok) {
+        showToast(`คัดลอกข้อมูลข้อ ${ctrl.clause} สำเร็จ (พร้อมวางลง Excel / Word)`);
+      } else {
+        showToast("ไม่สามารถเข้าถึงคลิปบอร์ดได้", true);
+      }
+    }
+
+    // =========================================================================
+    // 5. CLIPBOARD (HTML + MULTILINE-SAFE TSV) & CSV (UTF-8 BOM)
+    // =========================================================================
+
+    function buildRowCells(meta, item) {
+      if (meta.id === "annexMap") {
+        return [
+          String(item.no),
+          item.clauseTitle,
+          item.processCell,
+          item.evidenceCell,
+          item.linksCell
+        ];
+      }
+      const clauseText = `${item.clause} ${item.title}`;
+      const evidenceText = item.lines.join("\n");
+      if (meta.hasReason) {
+        return [String(item.no), clauseText, evidenceText, item.reason || ""];
+      }
+      return [String(item.no), clauseText, evidenceText];
+    }
+
+    function buildAnnexMapExportSection(controls) {
+      const rows = controls.map((ctrl) => {
+        const linkedTables = [
+          ctrl.t1 ? "ตารางที่ 1 (เอกสารจำเป็น)" : null,
+          ctrl.t2 ? "ตารางที่ 2 (บันทึก/หลักฐาน)" : null,
+          ctrl.t3 ? "ตารางที่ 3 (เอกสารควรมี)" : null
+        ].filter(Boolean).join("\n");
+
+        return {
+          no: ctrl.no,
+          clauseTitle: `${ctrl.clause} ${ctrl.title}${ctrl.isNew2022 ? " [*New 2022]" : ""}`,
+          processCell: `${ctrl.processId}: ${ctrl.processName}\nผู้รับผิดชอบ: ${ctrl.owner}`,
+          evidenceCell: buildConsolidatedEvidenceText(ctrl),
+          linksCell: linkedTables
+        };
+      });
+      return { meta: ANNEX_MAP_META, rows };
+    }
+
+    function escapeTSVCell(value) {
+      const text = String(value ?? "");
+      if (/[",\t\r\n]/.test(text)) {
+        return `"${text.replace(/"/g, '""')}"`;
+      }
+      return text;
+    }
+
+    function buildTSV(sections) {
+      const chunks = sections.map(({ meta, rows }) => {
+        const lines = [];
+        if (sections.length > 1) {
+          lines.push(escapeTSVCell(meta.title));
+        }
+        lines.push(meta.headers.map(escapeTSVCell).join("\t"));
+        rows.forEach((item) => {
+          lines.push(buildRowCells(meta, item).map(escapeTSVCell).join("\t"));
+        });
+        return lines.join("\r\n");
+      });
+      return chunks.join("\r\n\r\n");
+    }
+
+    function buildClipboardHTML(sections) {
+      const tablesHtml = sections.map(({ meta, rows }) => {
+        const ths = meta.headers
+          .map((h) => `<th style="background-color:${meta.headerColor};color:#ffffff;font-weight:bold;border:1px solid #cbd5e1;padding:8px 10px;text-align:left;vertical-align:top;">${escapeHtml(h)}</th>`)
+          .join("");
+
+        const trs = rows.map((item, rowIdx) => {
+          const bg = rowIdx % 2 === 1 ? "#f8fafc" : "#ffffff";
+          const cells = buildRowCells(meta, item);
+          const tds = cells.map((cell, colIdx) => {
+            const align = colIdx === 0 ? "center" : "left";
+            const formatted = escapeHtml(cell).replace(/\n/g, "<br />");
+            return `<td style="background-color:${bg};border:1px solid #cbd5e1;padding:7px 10px;text-align:${align};vertical-align:top;">${formatted}</td>`;
+          }).join("");
+          return `<tr>${tds}</tr>`;
+        }).join("");
+
+        const heading = sections.length > 1
+          ? `<h3 style="font-family:Sarabun,Tahoma,sans-serif;margin:16px 0 6px;color:#0f172a;">${escapeHtml(meta.title)}</h3>`
+          : "";
+
+        return `${heading}<table><thead><tr>${ths}</tr></thead><tbody>${trs}</tbody></table>`;
+      }).join("<br />");
+
+      return [
+        "<!DOCTYPE html>",
+        "<html><head><meta charset=\"utf-8\">",
+        "<style>br{mso-data-placement:same-cell;}table{border-collapse:collapse;font-family:Sarabun,Tahoma,sans-serif;font-size:11pt;width:100%;}th,td{border:1px solid #cbd5e1;padding:7px 10px;vertical-align:top;}</style>",
+        "</head><body>",
+        tablesHtml,
+        "</body></html>"
+      ].join("");
+    }
+
+    async function copyRichAndPlain(html, tsv) {
+      if (navigator.clipboard && typeof window.ClipboardItem === "function" && window.isSecureContext) {
+        try {
+          const item = new ClipboardItem({
+            "text/html": new Blob([html], { type: "text/html" }),
+            "text/plain": new Blob([tsv], { type: "text/plain" })
+          });
+          await navigator.clipboard.write([item]);
+          return true;
+        } catch (_err) {
+          // Fall through to execCommand fallback
+        }
+      }
+
+      let eventSucceeded = false;
+      const copyListener = (e) => {
+        if (e.clipboardData) {
+          e.preventDefault();
+          e.clipboardData.setData("text/html", html);
+          e.clipboardData.setData("text/plain", tsv);
+          eventSucceeded = true;
+        }
+      };
+
+      const tempArea = document.createElement("textarea");
+      tempArea.value = tsv;
+      tempArea.setAttribute("readonly", "");
+      tempArea.style.position = "fixed";
+      tempArea.style.top = "-9999px";
+      tempArea.style.left = "-9999px";
+      document.body.appendChild(tempArea);
+
+      document.addEventListener("copy", copyListener);
+      try {
+        tempArea.focus();
+        tempArea.select();
+        const ok = document.execCommand("copy");
+        if (ok || eventSucceeded) {
+          return true;
+        }
+      } catch (_err) {
+        // Ignore and try writeText fallback
+      } finally {
+        document.removeEventListener("copy", copyListener);
+        document.body.removeChild(tempArea);
+      }
+
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+        await navigator.clipboard.writeText(tsv);
+        return true;
+      }
+
+      return false;
+    }
+
+    function escapeCSVCell(value) {
+      return `"${String(value ?? "").replace(/"/g, '""')}"`;
+    }
+
+    function buildCSV(meta, rows) {
+      const lines = [meta.headers.map(escapeCSVCell).join(",")];
+      rows.forEach((item) => {
+        lines.push(buildRowCells(meta, item).map(escapeCSVCell).join(","));
+      });
+      return "\uFEFF" + lines.join("\r\n");
+    }
+
+    function triggerCsvDownload(csvContent, filename, rowCount, filtered) {
+      const blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = filename;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+
+      const filterNote = filtered ? "ที่กรองอยู่ " : "";
+      showToast(`ดาวน์โหลด ${filename} สำเร็จ (${filterNote}${rowCount} แถว)`);
+    }
+
+    function downloadCSV(tableId) {
+      const meta = TABLE_META[tableId];
+      const rows = getFilteredRows(tableId);
+      if (rows.length === 0) {
+        showToast("ไม่มีรายการให้ดาวน์โหลดตามตัวกรองปัจจุบัน", true);
+        return;
+      }
+      const csvContent = buildCSV(meta, rows);
+      const suffix = isFilterActive() ? "_filtered" : "";
+      const filename = `ISO27001_2022_${meta.slug}${suffix}.csv`;
+      triggerCsvDownload(csvContent, filename, rows.length, isFilterActive());
+    }
+
+    function downloadAnnexMapCSV() {
+      const controls = getFilteredAnnexControls();
+      if (controls.length === 0) {
+        showToast("ไม่มีรายการ Annex A ให้ดาวน์โหลดตามตัวกรองปัจจุบัน", true);
+        return;
+      }
+      const section = buildAnnexMapExportSection(controls);
+      const csvContent = buildCSV(section.meta, section.rows);
+      const suffix = isAnnexMapFilterActive() ? "_filtered" : "";
+      const filename = `ISO27001_2022_${ANNEX_MAP_META.slug}${suffix}.csv`;
+      triggerCsvDownload(csvContent, filename, controls.length, isAnnexMapFilterActive());
+    }
+
+    // =========================================================================
+    // 6. TOAST & UI EVENT HANDLERS
+    // =========================================================================
+
+    let toastTimer = null;
+    function showToast(message, isWarning = false) {
+      const toast = document.getElementById("toast");
+      toast.textContent = (isWarning ? "⚠️ " : "✅ ") + message;
+      toast.classList.toggle("warning", isWarning);
+      toast.classList.add("show");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove("show");
+      }, 3400);
+    }
+
+    async function handleCopyTable(tableId) {
+      const meta = TABLE_META[tableId];
+      const rows = getFilteredRows(tableId);
+      if (rows.length === 0) {
+        showToast("ไม่มีรายการให้คัดลอกตามตัวกรองปัจจุบัน", true);
+        return;
+      }
+      const sections = [{ meta, rows }];
+      const html = buildClipboardHTML(sections);
+      const tsv = buildTSV(sections);
+      const ok = await copyRichAndPlain(html, tsv);
+      if (ok) {
+        const filterTag = isFilterActive() ? "ที่กรองอยู่ " : "";
+        const tableLabel = tableId === "table1" ? "ตารางที่ 1" : tableId === "table2" ? "ตารางที่ 2" : "ตารางที่ 3";
+        showToast(`คัดลอก${tableLabel} สำเร็จ (${filterTag}${rows.length} แถว — พร้อมวางลง Excel / Word)`);
+      } else {
+        showToast("ไม่สามารถเข้าถึงคลิปบอร์ดได้ กรุณาลากคลุมตารางและกด Ctrl+C", true);
+      }
+    }
+
+    async function handleCopyAnnexMap() {
+      const controls = getFilteredAnnexControls();
+      if (controls.length === 0) {
+        showToast("ไม่มีรายการ Annex A ให้คัดลอกตามตัวกรองปัจจุบัน", true);
+        return;
+      }
+      const section = buildAnnexMapExportSection(controls);
+      const html = buildClipboardHTML([section]);
+      const tsv = buildTSV([section]);
+      const ok = await copyRichAndPlain(html, tsv);
+      if (ok) {
+        const filterTag = isAnnexMapFilterActive() ? "ที่กรองอยู่ " : "";
+        showToast(`คัดลอกตารางเชื่อมโยง Annex A สำเร็จ (${filterTag}${controls.length} แถว — พร้อมวางลง Excel / Word)`);
+      } else {
+        showToast("ไม่สามารถเข้าถึงคลิปบอร์ดได้ กรุณาลากคลุมตารางและกด Ctrl+C", true);
+      }
+    }
+
+    async function handleCopyAll() {
+      const sections = Object.values(TABLE_META)
+        .map((meta) => ({ meta, rows: getFilteredRows(meta.id) }))
+        .filter((sec) => sec.rows.length > 0);
+
+      if (sections.length === 0) {
+        showToast("ไม่มีรายการให้คัดลอกตามตัวกรองปัจจุบัน", true);
+        return;
+      }
+
+      const totalRows = sections.reduce((sum, s) => sum + s.rows.length, 0);
+      const html = buildClipboardHTML(sections);
+      const tsv = buildTSV(sections);
+      const ok = await copyRichAndPlain(html, tsv);
+      if (ok) {
+        const filterTag = isFilterActive() ? "ที่กรองอยู่ " : "";
+        showToast(`คัดลอกทั้ง ${sections.length} ตารางสำเร็จ (${filterTag}รวม ${totalRows} แถว — พร้อมวางลง Excel / Word)`);
+      } else {
+        showToast("ไม่สามารถเข้าถึงคลิปบอร์ดได้ กรุณาลากคลุมตารางและกด Ctrl+C", true);
+      }
+    }
+
+    function setActiveView(viewId) {
+      state.view = viewId;
+      document.querySelectorAll(".tab-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.view === viewId);
+      });
+      renderAll();
+    }
+
+    function setActiveGroup(groupId) {
+      state.group = groupId;
+      document.querySelectorAll(".pill-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.group === groupId);
+      });
+      renderAll();
+    }
+
+    function populateProcessDropdown() {
+      const select = document.getElementById("processFilterSelect");
+      const options = [`<option value="all">ทุกกระบวนงาน (10 กระบวนงาน • 93 ข้อ)</option>`];
+      PROCESS_CATALOG.forEach((proc) => {
+        options.push(`<option value="${escapeHtml(proc.id)}">${escapeHtml(proc.id)}: ${escapeHtml(proc.name)} (${proc.controls.length} ข้อ)</option>`);
+      });
+      select.innerHTML = options.join("");
+    }
+
+    function resetAnnexMapFilters() {
+      state.process = "all";
+      state.newOnly = false;
+      state.selectedControl = null;
+      document.getElementById("processFilterSelect").value = "all";
+      if (state.group === "clauses") {
+        setActiveGroup("all");
+      } else {
+        renderAll();
+      }
+    }
+
+    function initApp() {
+      const searchInput = document.getElementById("searchInput");
+      const clearSearchBtn = document.getElementById("clearSearchBtn");
+      const scrollTopBtn = document.getElementById("scrollTopBtn");
+
+      populateProcessDropdown();
+
+      searchInput.addEventListener("input", () => {
+        state.query = searchInput.value;
+        clearSearchBtn.classList.toggle("visible", state.query.length > 0);
+        renderAll();
+      });
+
+      clearSearchBtn.addEventListener("click", () => {
+        searchInput.value = "";
+        state.query = "";
+        clearSearchBtn.classList.remove("visible");
+        searchInput.focus();
+        renderAll();
+      });
+
+      document.querySelectorAll(".tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => setActiveView(btn.dataset.view));
+      });
+
+      document.querySelectorAll(".pill-btn").forEach((btn) => {
+        btn.addEventListener("click", () => setActiveGroup(btn.dataset.group));
+      });
+
+      document.querySelectorAll(".summary-card").forEach((card) => {
+        card.addEventListener("click", () => {
+          const viewJump = card.dataset.viewJump;
+          if (viewJump) {
+            setActiveView(viewJump);
+            const sec = document.getElementById("sec-annex-map");
+            if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+            return;
+          }
+          const targetId = card.dataset.jump;
+          if (state.view !== "all") {
+            setActiveView("all");
+          }
+          const el = document.getElementById(targetId);
+          if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+      });
+
+      document.querySelectorAll("[data-copy-table]").forEach((btn) => {
+        btn.addEventListener("click", () => handleCopyTable(btn.dataset.copyTable));
+      });
+
+      document.querySelectorAll("[data-csv-table]").forEach((btn) => {
+        btn.addEventListener("click", () => downloadCSV(btn.dataset.csvTable));
+      });
+
+      document.getElementById("processFilterSelect").addEventListener("change", (e) => {
+        state.process = e.target.value;
+        renderAll();
+      });
+
+      document.getElementById("toggleNewOnlyBtn").addEventListener("click", () => {
+        state.newOnly = !state.newOnly;
+        renderAll();
+      });
+
+      document.getElementById("resetMapFiltersBtn").addEventListener("click", resetAnnexMapFilters);
+      document.getElementById("copyAnnexMapBtn").addEventListener("click", handleCopyAnnexMap);
+      document.getElementById("csvAnnexMapBtn").addEventListener("click", downloadAnnexMapCSV);
+
+      // Event delegation for cross-table jumps and detail drawer triggers
+      document.addEventListener("click", (e) => {
+        const openBtn = e.target.closest("[data-open-control]");
+        if (openBtn) {
+          openControlDrawer(openBtn.dataset.openControl);
+          return;
+        }
+        const jumpBtn = e.target.closest("[data-jump-table]");
+        if (jumpBtn) {
+          jumpToClauseRow(jumpBtn.dataset.jumpTable, jumpBtn.dataset.jumpClause);
+          return;
+        }
+        const mapBtn = e.target.closest("[data-focus-map]");
+        if (mapBtn) {
+          focusControlInMap(mapBtn.dataset.focusMap);
+        }
+      });
+
+      document.getElementById("drawerBackdrop").addEventListener("click", closeControlDrawer);
+      document.getElementById("drawerCloseBtn").addEventListener("click", closeControlDrawer);
+      document.getElementById("drawerPrevBtn").addEventListener("click", () => stepControlDrawer(-1));
+      document.getElementById("drawerNextBtn").addEventListener("click", () => stepControlDrawer(1));
+      document.getElementById("drawerCopyBtn").addEventListener("click", handleCopySingleControl);
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          const drawer = document.getElementById("controlDetailDrawer");
+          if (drawer.classList.contains("open")) {
+            closeControlDrawer();
+          }
+        }
+      });
+
+      document.getElementById("copyAllBtn").addEventListener("click", handleCopyAll);
+      document.getElementById("printPdfBtn").addEventListener("click", () => window.print());
+
+      window.addEventListener("scroll", () => {
+        scrollTopBtn.classList.toggle("visible", window.scrollY > 360);
+      }, { passive: true });
+
+      scrollTopBtn.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      renderAll();
+    }
+
+    if (typeof document !== "undefined") {
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initApp);
+      } else {
+        initApp();
+      }
+    }
+  </script>
+</body>
+</html>
